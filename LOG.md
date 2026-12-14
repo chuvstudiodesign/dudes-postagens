@@ -2,6 +2,15 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-14 16:24 · Lucas (Claude)
+FIM DA LINHA EP06/EP07, GRAVIDADE ZERO P3 e RAIZ P1 em 1 Criado; RAIZ passa a ser do Lucas (quem posta)
+
+- FIM DA LINHA EP07: analise → criado
+- FIM DA LINHA EP06: analise → criado
+- GRAVIDADE ZERO P3: analise → criado
+- RAIZ P1: analise → criado
+- responsaveis RAIZ: None → Lucas
+
 ## 2026-12-14 16:17 · Lucas (Claude)
 Etapas revistas pelo CEO: 11 episódios voltam para 1 Criado (sem revisão ainda); OLHO DO FURACÃO P3, ROCINHA P3 e A ÚLTIMA NOITE QUENTE P2 ficam em 2 Em análise
 

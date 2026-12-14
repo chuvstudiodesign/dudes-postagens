@@ -11,7 +11,7 @@
   "conta: em quais Instagrams a série sai vem de 'contas' (lucas = @lucas.inmotions, duardo = @duardo.odu). Um item com 'conta' próprio só aparece naquela conta (ex.: PLANTÃO, que no @lucas.inmotions está na P3 e no @duardo.odu na P14).",
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta."
  ],
- "atualizado": "2026-12-14T16:17",
+ "atualizado": "2026-12-14T16:24",
  "itens": [
   {
    "secao": "criado",
@@ -25,43 +25,43 @@
    "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep15-3d-gancho.mp4"
   },
   {
-   "secao": "analise",
+   "secao": "criado",
    "serie": "RAIZ",
    "parte": "P1",
    "titulo": "A Ponte-Jardim",
-   "estado": "refazer",
+   "estado": "criado",
    "nota": "A série vai ser refeita",
    "img": "img/raiz-p1.jpg",
    "cor": "#7FD06A",
    "video": "/Volumes/PortableSSD/Animation/raiz/out/raiz-p1v3b-ponte-jardim.mp4"
   },
   {
-   "secao": "analise",
+   "secao": "criado",
    "serie": "GRAVIDADE ZERO",
    "parte": "P3",
    "titulo": "Tentar salvar o Juca",
-   "estado": "producao",
+   "estado": "criado",
    "img": "img/gravidade-p2-capa.jpg",
    "cor": "#46C4FF",
    "nota": "Continua de TENTAR SALVAR O JUCA (escolha da P2)"
   },
   {
-   "secao": "analise",
+   "secao": "criado",
    "serie": "FIM DA LINHA",
    "parte": "EP06",
    "titulo": "A Passagem",
-   "estado": "analise",
+   "estado": "criado",
    "nota": "penúltimo episódio",
    "img": "img/fimdalinha-ep06.jpg",
    "cor": "#FF9A2E",
    "video": "/Volumes/PortableSSD/Animation/linha/out/fim-da-linha-ep06.mp4"
   },
   {
-   "secao": "analise",
+   "secao": "criado",
    "serie": "FIM DA LINHA",
    "parte": "EP07",
    "titulo": "Ponto Final",
-   "estado": "analise",
+   "estado": "criado",
    "nota": "episódio final da série",
    "img": "img/fimdalinha-ep07.jpg",
    "cor": "#FF9A2E",
@@ -1170,7 +1170,8 @@
   "ÚLTIMA CHAMADA": "Matheus",
   "O CÉU VIROU CINZAS": "Matheus",
   "O ÚLTIMO ANDAR": "Matheus",
-  "MARÉ ZERO": "Matheus"
+  "MARÉ ZERO": "Matheus",
+  "RAIZ": "Lucas"
  },
  "contas": {
   "MIGALHA": [
