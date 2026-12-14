@@ -1,6 +1,6 @@
 ---
 name: postagens
-description: Painel de postagens da DUDE'S (@lucas.inmotions e @duardo.odu). Use antes de mexer em qualquer coisa do painel - série nova em produção, episódio em análise, pronto para postar com data, postado, conta, responsável - e para saber o que outra pessoa mudou. Sempre puxa antes, registra no LOG.md e sobe.
+description: Painel de postagens da DUDE'S (@lucas.inmotions e @duardo.odu). Use antes de mexer em qualquer coisa do painel - série nova (ideia), episódio em análise, pronto para postar com data, postado, conta, responsável - e para saber o que outra pessoa mudou. Sempre puxa antes, registra no LOG.md e sobe.
 ---
 
 # Painel de postagens DUDE'S
@@ -33,8 +33,8 @@ Nunca edite sem registrar no LOG e nunca deixe alteração sem subir: a outra pe
 
 ## Regras do dados.json
 - `itens`: um cartão por item. Campos:
-  - `secao`: `producao` | `analise` | `prontos` | `postadas`.
-  - `estado`: `renderizando` | `producao` | `refazer` | `analise` | `pronto` | `play` | `postado`.
+  - `secao`: as 4 etapas, em ordem: `ideia` (1 · pensado, ainda não começado) → `analise` (2 · já estamos trabalhando: roteiro, produção, render, revisão) → `prontos` (3 · aprovado, com agenda) → `postadas` (4 · já no Instagram).
+  - `estado` (selo do cartão): `ideia` | `producao` | `renderizando` | `refazer` | `analise` (vídeo pronto, revisar) | `pronto` | `play` | `postado`.
   - `serie` (maiúsculas, igual ao nome em `contas`), `parte` (P1, EP06…), `titulo`, `cor` (#RRGGBB), `img` (miniatura 9:16 em `img/`, ~360 px de largura, JPG), `nota` (opcional).
   - `agenda` (prontos): `"AAAA-MM-DDTHH:MM"`. Horários padrão: 12h, 17h, 19h.
   - `postado` (postadas): `"AAAA-MM-DD"`; `postadoAprox: true` se a data é aproximada.

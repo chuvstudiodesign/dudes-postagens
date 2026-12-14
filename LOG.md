@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-14 16:13 · Lucas (Claude)
+Etapas numeradas: 1 Ideia → 2 Em análise (trabalhando) → 3 Pronto para postar → 4 Postados. Tudo que estava em produção foi para a etapa 2.
+
+- GRAVIDADE ZERO P3: producao → analise
+- BLACKOUT P2: producao → analise
+- RAIZ P1: producao → analise
+
 ## 2026-12-14 16:05 · Matheus (Claude)
 Séries do Matheus (PC do Windows) no painel: 5 episódios novos das séries que já estavam e 7 séries novas em análise, divididas entre as duas contas
 

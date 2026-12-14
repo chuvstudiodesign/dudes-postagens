@@ -1,8 +1,8 @@
 {
  "_como_editar": [
   "Edite este arquivo e recarregue a página. Não precisa gerar nada.",
-  "secao: producao | prontos | postadas.  A ordem dos itens aqui é a ordem na tela.",
-  "estado: renderizando | producao | refazer | pronto | play | postado.",
+  "secao (as 4 etapas, nesta ordem): ideia (1, pensado e ainda não começado) | analise (2, já estamos trabalhando: roteiro, produção, render, revisão) | prontos (3, aprovado, com agenda) | postadas (4, já no Instagram).",
+  "estado (o selo do cartão): ideia | producao | renderizando | refazer | analise (= vídeo pronto, revisar) | pronto | play | postado.",
   "parte: o selo grande (P4, EP06–07). titulo: uma linha curta. nota: opcional, vira o 'i' (tooltip).",
   "img: miniatura 9:16 em img/. origem: opcional, a capa original; o gerar_pagina.py cria a miniatura.",
   "cor: cor da série (#RRGGBB). Em postadas, o aviso 'P5 pronta / P5 em produção' aparece sozinho quando a mesma serie também está em producao ou prontos.",
@@ -11,7 +11,7 @@
   "conta: em quais Instagrams a série sai vem de 'contas' (lucas = @lucas.inmotions, duardo = @duardo.odu). Um item com 'conta' próprio só aparece naquela conta (ex.: PLANTÃO, que no @lucas.inmotions está na P3 e no @duardo.odu na P14).",
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta."
  ],
- "atualizado": "2026-12-14T16:05",
+ "atualizado": "2026-12-14T16:13",
  "itens": [
   {
    "secao": "analise",
@@ -25,7 +25,7 @@
    "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep15-3d-gancho.mp4"
   },
   {
-   "secao": "producao",
+   "secao": "analise",
    "serie": "RAIZ",
    "parte": "P1",
    "titulo": "A Ponte-Jardim",
@@ -36,7 +36,7 @@
    "video": "/Volumes/PortableSSD/Animation/raiz/out/raiz-p1v3b-ponte-jardim.mp4"
   },
   {
-   "secao": "producao",
+   "secao": "analise",
    "serie": "GRAVIDADE ZERO",
    "parte": "P3",
    "titulo": "Tentar salvar o Juca",
@@ -118,7 +118,7 @@
    "nota": "PC do Matheus: cercados-ep02/out/cercados-ep02.mp4"
   },
   {
-   "secao": "producao",
+   "secao": "analise",
    "serie": "BLACKOUT",
    "parte": "P2",
    "titulo": "O Elevador",
@@ -1292,5 +1292,5 @@
    "duardo"
   ]
  },
- "atualizado_por": "Matheus (Claude)"
+ "atualizado_por": "Lucas (Claude)"
 }
