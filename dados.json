@@ -11,7 +11,7 @@
   "conta: em quais Instagrams a série sai vem de 'contas' (lucas = @lucas.inmotions, duardo = @duardo.odu). Um item com 'conta' próprio só aparece naquela conta (ex.: PLANTÃO, que no @lucas.inmotions está na P3 e no @duardo.odu na P14).",
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta."
  ],
- "atualizado": "2026-12-14T16:02",
+ "atualizado": "2026-12-14T16:05",
  "itens": [
   {
    "secao": "analise",
@@ -76,6 +76,136 @@
    "img": "img/nevoa-p4.jpg",
    "cor": "#E3A24A",
    "video": "/Volumes/PortableSSD/Animation/duardo/out/nevoa-ep04-3d-leve.mp4"
+  },
+  {
+   "secao": "analise",
+   "serie": "OLHO DO FURACÃO",
+   "parte": "P3",
+   "titulo": "O Olho",
+   "estado": "analise",
+   "img": "img/furacao-p3-capa.jpg",
+   "cor": "#3FB8B0",
+   "nota": "V2 · PC do Matheus: furacao/out/furacao-ep03-v2.mp4"
+  },
+  {
+   "secao": "analise",
+   "serie": "ROCINHA",
+   "parte": "P3",
+   "titulo": "Fuga",
+   "estado": "analise",
+   "img": "img/rocinha-p3-capa.jpg",
+   "cor": "#FF6B2C",
+   "nota": "V4 · escolha ESQUERDA VIDIGAL × DIREITA GÁVEA · PC do Matheus: rocinha/out/rocinha-ep03-fuga-v4-INSTAGRAM.mp4"
+  },
+  {
+   "secao": "analise",
+   "serie": "A ÚLTIMA NOITE QUENTE",
+   "parte": "P2",
+   "titulo": "Ele Ficou Lá Fora",
+   "estado": "analise",
+   "img": "img/unq-p2-capa.jpg",
+   "cor": "#6ED6F0",
+   "nota": "V2 · PC do Matheus: ultimanoite/out/ultimanoite-ep02-v2-instagram.mp4"
+  },
+  {
+   "secao": "analise",
+   "serie": "CERCADOS PELO FOGO",
+   "parte": "P2",
+   "titulo": "Ninguém Fica Pra Trás",
+   "estado": "analise",
+   "img": "img/cercados-p2-capa.jpg",
+   "cor": "#FF4B1F",
+   "nota": "PC do Matheus: cercados-ep02/out/cercados-ep02.mp4"
+  },
+  {
+   "secao": "producao",
+   "serie": "BLACKOUT",
+   "parte": "P2",
+   "titulo": "O Elevador",
+   "estado": "producao",
+   "img": "img/blackout-p2.jpg",
+   "cor": "#6096FF",
+   "nota": "Vozes provisórias; falta trocar o nome antigo da série que aparece no vídeo · sem capa ainda (miniatura tirada do vídeo)"
+  },
+  {
+   "secao": "analise",
+   "serie": "ILHA SEM SAÍDA",
+   "parte": "P1",
+   "titulo": "Parte 1",
+   "estado": "analise",
+   "img": "img/ilha-p1.jpg",
+   "cor": "#2FD39A",
+   "nota": "Série nova · título e capa a definir (miniatura tirada do vídeo) · PC do Matheus: ilha/out/ep01-ilha-v2.mp4"
+  },
+  {
+   "secao": "analise",
+   "serie": "ILHA SEM SAÍDA",
+   "parte": "P2",
+   "titulo": "Todos Juntos de Novo",
+   "estado": "analise",
+   "img": "img/ilha-p2.jpg",
+   "cor": "#2FD39A",
+   "nota": "V3 · vozes provisórias · capa a definir (miniatura tirada do vídeo) · PC do Matheus: ilha/out/ilha-ep02-v3-nivel3.mp4"
+  },
+  {
+   "secao": "analise",
+   "serie": "O CÉU VIROU CINZAS",
+   "parte": "P1",
+   "titulo": "Não Respire",
+   "estado": "analise",
+   "img": "img/ceucinzas-p1-capa.jpg",
+   "cor": "#FF8A3D",
+   "nota": "Série nova · vulcão · escolha FICAR × FUGIR · PC do Matheus: ceucinzas/out/ceucinzas-ep01-nivel3.mp4"
+  },
+  {
+   "secao": "analise",
+   "serie": "72 HORAS PARA SOBREVIVER",
+   "parte": "P1",
+   "titulo": "O Oceano Desapareceu",
+   "estado": "analise",
+   "img": "img/72horas-p1-capa.jpg",
+   "cor": "#FF9A1F",
+   "nota": "Série nova · tsunami · PC do Matheus: 72horas/out/72horas-ep01-nivel3.mp4"
+  },
+  {
+   "secao": "analise",
+   "serie": "O ÚLTIMO ANDAR",
+   "parte": "P1",
+   "titulo": "A Água Não Para de Subir",
+   "estado": "analise",
+   "img": "img/ultimoandar-p1-capa.jpg",
+   "cor": "#35C6D6",
+   "nota": "Série nova · inundação · escolha SUBIR PARA O TERRAÇO × ALCANÇAR O PRÉDIO VIZINHO · PC do Matheus: ultimoandar/out/ultimoandar-ep01-nivel3-v2.mp4"
+  },
+  {
+   "secao": "analise",
+   "serie": "FLORESTA",
+   "parte": "P1",
+   "titulo": "Ele Copia Seus Passos",
+   "estado": "analise",
+   "img": "img/floresta-p1-capa.jpg",
+   "cor": "#FFA31A",
+   "nota": "Série nova · PC do Matheus: passos/out/floresta-ep01-v4.mp4"
+  },
+  {
+   "secao": "analise",
+   "serie": "MARÉ ZERO",
+   "parte": "P1",
+   "titulo": "O Começo do Fim",
+   "estado": "analise",
+   "img": "img/marezero-p1-capa.jpg",
+   "cor": "#3CC6C9",
+   "nota": "Série nova · tsunami · PC do Matheus: marezero/out/marezero-ep01-v2-gemini.mp4"
+  },
+  {
+   "secao": "analise",
+   "serie": "ÚLTIMA CHAMADA",
+   "parte": "P1",
+   "titulo": "O Quinto Passageiro",
+   "estado": "analise",
+   "img": "img/ultimachamada-p1-capa.jpg",
+   "cor": "#F5C518",
+   "nota": "Série nova · PC do Matheus: ultimachamada/out/ep01-ultimachamada-v2.mp4"
   },
   {
    "secao": "postadas",
@@ -1033,7 +1163,14 @@
   "A ÚLTIMA NOITE QUENTE": "Matheus",
   "CERCADOS PELO FOGO": "Matheus",
   "NATAL SOMBRIO": "Matheus",
-  "BATATINHA": "Lucas"
+  "BATATINHA": "Lucas",
+  "ILHA SEM SAÍDA": "Matheus",
+  "72 HORAS PARA SOBREVIVER": "Matheus",
+  "FLORESTA": "Matheus",
+  "ÚLTIMA CHAMADA": "Matheus",
+  "O CÉU VIROU CINZAS": "Matheus",
+  "O ÚLTIMO ANDAR": "Matheus",
+  "MARÉ ZERO": "Matheus"
  },
  "contas": {
   "MIGALHA": [
@@ -1132,7 +1269,28 @@
   ],
   "PIPA SEM LINHA": [
    "duardo"
+  ],
+  "ILHA SEM SAÍDA": [
+   "lucas"
+  ],
+  "72 HORAS PARA SOBREVIVER": [
+   "lucas"
+  ],
+  "FLORESTA": [
+   "lucas"
+  ],
+  "ÚLTIMA CHAMADA": [
+   "lucas"
+  ],
+  "O CÉU VIROU CINZAS": [
+   "duardo"
+  ],
+  "O ÚLTIMO ANDAR": [
+   "duardo"
+  ],
+  "MARÉ ZERO": [
+   "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)"
+ "atualizado_por": "Matheus (Claude)"
 }

@@ -2,6 +2,40 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-14 16:05 · Matheus (Claude)
+Séries do Matheus (PC do Windows) no painel: 5 episódios novos das séries que já estavam e 7 séries novas em análise, divididas entre as duas contas
+
+- novo: OLHO DO FURACÃO P3 em analise
+- novo: ROCINHA P3 em analise
+- novo: A ÚLTIMA NOITE QUENTE P2 em analise
+- novo: CERCADOS PELO FOGO P2 em analise
+- novo: BLACKOUT P2 em producao
+- novo: ILHA SEM SAÍDA P1 em analise
+- novo: ILHA SEM SAÍDA P2 em analise
+- novo: O CÉU VIROU CINZAS P1 em analise
+- novo: 72 HORAS PARA SOBREVIVER P1 em analise
+- novo: O ÚLTIMO ANDAR P1 em analise
+- novo: FLORESTA P1 em analise
+- novo: MARÉ ZERO P1 em analise
+- novo: ÚLTIMA CHAMADA P1 em analise
+- contas 72 HORAS PARA SOBREVIVER: None → ['lucas']
+- contas FLORESTA: None → ['lucas']
+- contas ILHA SEM SAÍDA: None → ['lucas']
+- contas MARÉ ZERO: None → ['duardo']
+- contas O CÉU VIROU CINZAS: None → ['duardo']
+- contas O ÚLTIMO ANDAR: None → ['duardo']
+- contas ÚLTIMA CHAMADA: None → ['lucas']
+- responsaveis 72 HORAS PARA SOBREVIVER: None → Matheus
+- responsaveis FLORESTA: None → Matheus
+- responsaveis ILHA SEM SAÍDA: None → Matheus
+- responsaveis MARÉ ZERO: None → Matheus
+- responsaveis O CÉU VIROU CINZAS: None → Matheus
+- responsaveis O ÚLTIMO ANDAR: None → Matheus
+- responsaveis ÚLTIMA CHAMADA: None → Matheus
+# Histórico do painel de postagens
+
+O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
+
 ## 2026-12-14 16:02 · Lucas (Claude)
 Filtro novo por quem posta (Todos, Lucas, Matheus)
 
