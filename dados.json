@@ -11,7 +11,7 @@
   "conta: em quais Instagrams a série sai vem de 'contas' (lucas = @lucas.inmotions, duardo = @duardo.odu). Um item com 'conta' próprio só aparece naquela conta (ex.: PLANTÃO, que no @lucas.inmotions está na P3 e no @duardo.odu na P14).",
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta."
  ],
- "atualizado": "2026-12-14T15:45",
+ "atualizado": "2026-12-14T16:02",
  "itens": [
   {
    "secao": "analise",
@@ -601,7 +601,7 @@
    "estado": "postado",
    "nota": "Cópia do @duardo.odu. P4 a P14 vão sair 1 por dia às 17h (15 a 25/12), pela API.",
    "img": "img/plantao-p3-lucas.jpg",
-   "origem": "plantao/DUDES PLANTAO/capas/PLANTAO Ep03 - A Viatura - capa.jpg",
+   "origem": "capas/padrao-novo/finais/duardo.odu/02-plantao-p03-a-viatura.jpg",
    "cor": "#39FF88",
    "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep03 - A Viatura.mp4",
    "eps": [

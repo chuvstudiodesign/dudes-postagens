@@ -147,6 +147,14 @@ footer{padding:32px 0 48px;color:var(--tx2);font-size:12px}
 .contas button[aria-pressed=true]{color:var(--tx);border-color:var(--red);background:#2a1016;box-shadow:3px 3px 0 var(--sh)}
 .contas button[aria-pressed=true] b{background:var(--red)}
 .contas button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.quemf{display:flex;align-items:center;gap:6px;padding:0 0 10px;flex-wrap:wrap}
+.quemf span{font:700 11px/1 Inter;letter-spacing:.06em;text-transform:uppercase;color:var(--tx2);margin-right:2px}
+.quemf button{display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border-radius:999px;border:1px solid var(--ln);background:var(--s1);color:var(--tx2);font:800 12px/1 Inter}
+.quemf button b{font:800 11px/1 Inter;color:var(--tx);background:var(--s2);border-radius:999px;padding:3px 6px}
+.quemf button[aria-pressed=true]{color:var(--tx);border-color:var(--tx2);background:var(--s2)}
+.quemf button.q-lucas[aria-pressed=true]{border-color:#EE1844;background:#3A0D16;color:#FFC9D3}
+.quemf button.q-matheus[aria-pressed=true]{border-color:#2E6EEB;background:#13233F;color:#BFD3FF}
+.quemf button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 </style>
 </head>
 <body>
@@ -156,6 +164,7 @@ footer{padding:32px 0 48px;color:var(--tx2);font-size:12px}
     <div class="data" id="data"></div>
   </div>
   <div class="contas" id="contas" role="group" aria-label="Conta do Instagram"></div>
+  <div class="quemf" id="quemf" role="group" aria-label="Filtrar por responsável"></div>
   <nav class="abas" id="abas"></nav>
 </div></header>
 <main class="wrap" id="main"></main>
@@ -276,16 +285,24 @@ let RESP = {}, CONTAS = {};
 const NOMES_CONTA = {lucas: "@lucas.inmotions", duardo: "@duardo.odu"};
 let CONTA = (new URLSearchParams(location.search).get("conta")) || localStorage.getItem("conta") || "duardo";
 if (!NOMES_CONTA[CONTA]) CONTA = "duardo";
+let QUEM = (new URLSearchParams(location.search).get("quem")) || localStorage.getItem("quem") || "todos";
+const doQuem = (it, q) => q === "todos" || chave(RESP[chave(it.serie)] || "").toLowerCase() === q;
 const daConta = (it, c) => it.conta ? it.conta === c : (CONTAS[chave(it.serie)] || ["duardo"]).includes(c);
 let ULTIMO = null;
 function montar(d) {
   ULTIMO = d;
   CONTAS = Object.fromEntries(Object.entries(d.contas || {}).map(([k, v]) => [chave(k), v]));
+  RESP = Object.fromEntries(Object.entries(d.responsaveis || {}).map(([k, v]) => [chave(k), v]));
   const todosItens = d.itens || [];
-  const itens = todosItens.filter(x => daConta(x, CONTA));
+  const daContaItens = todosItens.filter(x => daConta(x, CONTA));
+  const pessoas = [...new Set(Object.values(RESP))].sort();
+  const ids = ["todos", ...pessoas.map(p => chave(p).toLowerCase())];
+  if (!ids.includes(QUEM)) QUEM = "todos";
+  document.getElementById("quemf").innerHTML = `<span>Quem posta</span>` + [["todos", "Todos"], ...pessoas.map(p => [chave(p).toLowerCase(), p])].map(([q, n]) =>
+    `<button type="button" class="q-${q}" data-quem="${q}" aria-pressed="${q === QUEM}">${esc(n)}<b>${daContaItens.filter(x => doQuem(x, q)).length}</b></button>`).join("");
+  const itens = daContaItens.filter(x => doQuem(x, QUEM));
   document.getElementById("contas").innerHTML = Object.entries(NOMES_CONTA).map(([c, n]) =>
     `<button type="button" data-conta="${c}" aria-pressed="${c === CONTA}">${n}<b>${todosItens.filter(x => daConta(x, c)).length}</b></button>`).join("");
-  RESP = Object.fromEntries(Object.entries(d.responsaveis || {}).map(([k, v]) => [chave(k), v]));
   document.getElementById("data").innerHTML = `${svg("relogio", 13)}<a href="LOG.md" target="_blank" rel="noopener" style="color:inherit">Atualizado ${esc((d.atualizado || "").replace("T", " "))}${d.atualizado_por ? " · " + esc(d.atualizado_por) : ""}</a>`;
   document.getElementById("abas").innerHTML = SECOES.map((s, i) =>
     `<a href="#${s.id}"${i === 0 ? ' class="ativa"' : ""}><span class="lg">${s.nome}</span><span class="ct">${s.curto}</span><b>${itens.filter(x => x.secao === s.id).length}</b></a>`).join("");
@@ -299,6 +316,14 @@ function montar(d) {
 
   if (window.__ouvintes) { onScrollAtual(); return; }
   window.__ouvintes = true;
+  // filtro por responsável
+  document.addEventListener("click", e => {
+    const b = e.target.closest("[data-quem]");
+    if (!b || b.dataset.quem === QUEM) return;
+    QUEM = b.dataset.quem; localStorage.setItem("quem", QUEM);
+    const u = new URL(location.href); u.searchParams.set("quem", QUEM); history.replaceState(null, "", u);
+    montar(ULTIMO);
+  });
   // troca de conta
   document.addEventListener("click", e => {
     const b = e.target.closest("[data-conta]");
