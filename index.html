@@ -316,7 +316,7 @@ function montar(d) {
     const lista = itens.filter(x => x.secao === s.id);
     if (s.id === "prontos") lista.sort((a, b) => (a.agenda || "9999").localeCompare(b.agenda || "9999"));
     if (s.id === "postadas") lista.sort((a, b) => (b.postado || "").localeCompare(a.postado || ""));
-    return `<section id="${s.id}" class="${s.id}"><h2><i class="nst">${s.n}</i>${s.nome}<small>${lista.length}</small></h2><p class="desc">Etapa ${s.n} de 4 · ${s.desc}</p>
+    return `<section id="${s.id}" class="${s.id}"><h2><i class="nst">${s.n}</i>${s.nome}<small>${lista.length}</small></h2>
       ${lista.length ? `<div class="grade">${lista.map(x => cartao(x, itens, todosItens.indexOf(x))).join("")}</div>` : `<p class="vazio">Nada aqui agora.</p>`}</section>`;
   }).join("");
 

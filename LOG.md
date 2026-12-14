@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-14 16:15 · Lucas (Claude)
+Layout: tirada a linha de explicação embaixo do nome de cada etapa
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-14 16:14 · Lucas (Claude)
 Etapa 1 agora é 'Criado' (gerado, sem revisão nem ajuste pedido); etapa 2 'Em análise' é quando já estamos lapidando. PLANTÃO P15 O Gancho foi para a etapa 1.
 
