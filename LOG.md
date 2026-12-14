@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-14 17:17 · Lucas (Claude)
+PLANTÃO P4 postado no @lucas.inmotions pela API; P5–P14 agendados 1/dia 17h até 24/12
+
+- novo: PLANTÃO P4 [lucas] em postadas
+- saiu: PLANTÃO P3 [lucas] (estava em postadas)
+
 ## 2026-12-14 16:24 · Lucas (Claude)
 FIM DA LINHA EP06/EP07, GRAVIDADE ZERO P3 e RAIZ P1 em 1 Criado; RAIZ passa a ser do Lucas (quem posta)
 
