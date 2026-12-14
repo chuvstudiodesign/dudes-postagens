@@ -1,6 +1,6 @@
 ---
 name: postagens
-description: Painel de postagens da DUDE'S (@lucas.inmotions e @duardo.odu). Use antes de mexer em qualquer coisa do painel - série nova (ideia), episódio em análise, pronto para postar com data, postado, conta, responsável - e para saber o que outra pessoa mudou. Sempre puxa antes, registra no LOG.md e sobe.
+description: Painel de postagens da DUDE'S (@lucas.inmotions e @duardo.odu). Use antes de mexer em qualquer coisa do painel - episódio novo criado, episódio em análise, pronto para postar com data, postado, conta, responsável - e para saber o que outra pessoa mudou. Sempre puxa antes, registra no LOG.md e sobe.
 ---
 
 # Painel de postagens DUDE'S
@@ -31,10 +31,16 @@ Este repositório tem **só** o painel de postagens. Mais de uma pessoa (e mais 
 
 Nunca edite sem registrar no LOG e nunca deixe alteração sem subir: a outra pessoa só vê o que está no GitHub.
 
+## Quando mudar de etapa
+- Episódio gerado (primeira versão pronta) → etapa 1 `criado`.
+- O CEO pediu o primeiro ajuste ou melhoria → etapa 2 `analise` (e continua nela enquanto houver lapidação).
+- O CEO aprovou e marcou dia e hora → etapa 3 `prontos` com `agenda`.
+- Postou → etapa 4 `postadas`.
+
 ## Regras do dados.json
 - `itens`: um cartão por item. Campos:
-  - `secao`: as 4 etapas, em ordem: `ideia` (1 · pensado, ainda não começado) → `analise` (2 · já estamos trabalhando: roteiro, produção, render, revisão) → `prontos` (3 · aprovado, com agenda) → `postadas` (4 · já no Instagram).
-  - `estado` (selo do cartão): `ideia` | `producao` | `renderizando` | `refazer` | `analise` (vídeo pronto, revisar) | `pronto` | `play` | `postado`.
+  - `secao`: as 4 etapas, em ordem: `criado` (1 · já foi gerado, mas ninguém revisou nem pediu ajuste; ex.: "faça o episódio 3" e o vídeo saiu) → `analise` (2 · revisando e lapidando: o CEO já pediu ajuste ou melhoria) → `prontos` (3 · aprovado, com agenda) → `postadas` (4 · já no Instagram).
+  - `estado` (selo do cartão): `criado` | `producao` | `renderizando` | `refazer` | `analise` (vídeo pronto, revisar) | `pronto` | `play` | `postado`.
   - `serie` (maiúsculas, igual ao nome em `contas`), `parte` (P1, EP06…), `titulo`, `cor` (#RRGGBB), `img` (miniatura 9:16 em `img/`, ~360 px de largura, JPG), `nota` (opcional).
   - `agenda` (prontos): `"AAAA-MM-DDTHH:MM"`. Horários padrão: 12h, 17h, 19h.
   - `postado` (postadas): `"AAAA-MM-DD"`; `postadoAprox: true` se a data é aproximada.

@@ -1,8 +1,8 @@
 {
  "_como_editar": [
   "Edite este arquivo e recarregue a página. Não precisa gerar nada.",
-  "secao (as 4 etapas, nesta ordem): ideia (1, pensado e ainda não começado) | analise (2, já estamos trabalhando: roteiro, produção, render, revisão) | prontos (3, aprovado, com agenda) | postadas (4, já no Instagram).",
-  "estado (o selo do cartão): ideia | producao | renderizando | refazer | analise (= vídeo pronto, revisar) | pronto | play | postado.",
+  "secao (as 4 etapas, nesta ordem): criado (1, já foi gerado, mas ninguém revisou nem pediu ajuste) | analise (2, revisando e lapidando: ajustes e melhorias pedidos) | prontos (3, aprovado, com agenda) | postadas (4, já no Instagram).",
+  "estado (o selo do cartão): criado | producao | renderizando | refazer | analise (= vídeo pronto, revisar) | pronto | play | postado.",
   "parte: o selo grande (P4, EP06–07). titulo: uma linha curta. nota: opcional, vira o 'i' (tooltip).",
   "img: miniatura 9:16 em img/. origem: opcional, a capa original; o gerar_pagina.py cria a miniatura.",
   "cor: cor da série (#RRGGBB). Em postadas, o aviso 'P5 pronta / P5 em produção' aparece sozinho quando a mesma serie também está em producao ou prontos.",
@@ -11,14 +11,14 @@
   "conta: em quais Instagrams a série sai vem de 'contas' (lucas = @lucas.inmotions, duardo = @duardo.odu). Um item com 'conta' próprio só aparece naquela conta (ex.: PLANTÃO, que no @lucas.inmotions está na P3 e no @duardo.odu na P14).",
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta."
  ],
- "atualizado": "2026-12-14T16:13",
+ "atualizado": "2026-12-14T16:14",
  "itens": [
   {
-   "secao": "analise",
+   "secao": "criado",
    "serie": "PLANTÃO",
    "parte": "P15",
    "titulo": "O Gancho",
-   "estado": "analise",
+   "estado": "criado",
    "img": "img/plantao-p15-capa.jpg",
    "cor": "#39FF88",
    "nota": "V1 · escolha VOLTAR PRA REPRESA × POUSAR NO AEROCLUBE · 118 s · clímax 30 s pouco legível",

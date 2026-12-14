@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-14 16:14 · Lucas (Claude)
+Etapa 1 agora é 'Criado' (gerado, sem revisão nem ajuste pedido); etapa 2 'Em análise' é quando já estamos lapidando. PLANTÃO P15 O Gancho foi para a etapa 1.
+
+- PLANTÃO P15: analise → criado
+
 ## 2026-12-14 16:13 · Lucas (Claude)
 Etapas numeradas: 1 Ideia → 2 Em análise (trabalhando) → 3 Pronto para postar → 4 Postados. Tudo que estava em produção foi para a etapa 2.
 

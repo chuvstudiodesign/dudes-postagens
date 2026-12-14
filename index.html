@@ -36,7 +36,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .abas a.ativa .nst{background:var(--red);border-color:var(--red)}
 h2 .nst{width:.95em;height:.95em;font-size:1em;align-self:center;background:var(--red);border:0;color:#fff;font-size:inherit;line-height:1;padding-top:.06em}
 .desc{margin-top:6px;color:var(--tx2);font:500 13px/1.4 Inter}
-.e-ideia{--c:#C9B8FF}
+.e-criado{--c:#C9B8FF}
 @media(max-width:560px){.abas .lg{display:none}.abas .ct{display:inline}.abas a{flex:1;justify-content:center;padding:8px;font-size:12px;letter-spacing:.04em}}
 
 /* seções */
@@ -184,13 +184,13 @@ footer{padding:32px 0 48px;color:var(--tx2);font-size:12px}
 
 <script>
 const SECOES = [
-  {id: "ideia", n: 1, nome: "Ideia", curto: "Ideia", desc: "Série ou episódio pensado, ainda não começamos"},
-  {id: "analise", n: 2, nome: "Em análise", curto: "Análise", desc: "Já estamos trabalhando: roteiro, produção, render, revisão"},
+  {id: "criado", n: 1, nome: "Criado", curto: "Criado", desc: "Já foi gerado, mas ainda não revisamos nem pedimos nenhum ajuste"},
+  {id: "analise", n: 2, nome: "Em análise", curto: "Análise", desc: "Estamos revisando e lapidando: ajustes e melhorias pedidos"},
   {id: "prontos", n: 3, nome: "Pronto para postar", curto: "Prontos", desc: "Aprovado, com data e hora para sair"},
   {id: "postadas", n: 4, nome: "Postados", curto: "Postados", desc: "Já está no Instagram"}
 ];
 const IC = {
-  ideia: '<path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.6 10.8c.7.5 1.1 1.3 1.1 2.2h5c0-.9.4-1.7 1.1-2.2A6 6 0 0012 3z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>',
+  criado: '<path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.6 10.8c.7.5 1.1 1.3 1.1 2.2h5c0-.9.4-1.7 1.1-2.2A6 6 0 0012 3z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>',
   renderizando: '<path d="M12 3.5a8.5 8.5 0 1 1-8.5 8.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>',
   producao: '<path d="M4 20l1-4.5L15.5 5a2.1 2.1 0 013 3L8 18.5 4 20z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>',
   refazer: '<path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3M4.5 4v4h4" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>',
@@ -207,7 +207,7 @@ const IC = {
   relogio: '<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>'
 };
 const ESTADO = {
-  ideia: "Ideia", renderizando: "Renderizando", producao: "Em produção", refazer: "A refazer",
+  criado: "Criado", renderizando: "Renderizando", producao: "Em produção", refazer: "A refazer",
   analise: "Revisar vídeo", pronto: "Pronto", play: "No Play", postado: "Postado"
 };
 const svg = (n, px = 14) => `<svg viewBox="0 0 24 24" width="${px}" height="${px}" aria-hidden="true">${IC[n] || ""}</svg>`;
@@ -222,8 +222,8 @@ function proxima(it, todos) {
   if (pr) return {txt: `${pr.parte} pronta`, cls: "pr"};
   const an = todos.find(o => o.secao === "analise" && chave(o.serie) === k);
   if (an) return {txt: `${an.parte} em análise`, cls: "ep"};
-  const ep = todos.find(o => o.secao === "ideia" && chave(o.serie) === k);
-  if (ep) return {txt: `${ep.parte} em ideia`, cls: "ep"};
+  const ep = todos.find(o => o.secao === "criado" && chave(o.serie) === k);
+  if (ep) return {txt: `${ep.parte} criada`, cls: "ep"};
   return null;
 }
 
