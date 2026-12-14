@@ -2,6 +2,21 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-14 16:17 · Lucas (Claude)
+Etapas revistas pelo CEO: 11 episódios voltam para 1 Criado (sem revisão ainda); OLHO DO FURACÃO P3, ROCINHA P3 e A ÚLTIMA NOITE QUENTE P2 ficam em 2 Em análise
+
+- O ÚLTIMO ANDAR P1: analise → criado
+- MARÉ ZERO P1: analise → criado
+- A NÉVOA P4: analise → criado
+- FLORESTA P1: analise → criado
+- BLACKOUT P2: analise → criado
+- O CÉU VIROU CINZAS P1: analise → criado
+- ÚLTIMA CHAMADA P1: analise → criado
+- ILHA SEM SAÍDA P2: analise → criado
+- ILHA SEM SAÍDA P1: analise → criado
+- CERCADOS PELO FOGO P2: analise → criado
+- 72 HORAS PARA SOBREVIVER P1: analise → criado
+
 ## 2026-12-14 16:15 · Lucas (Claude)
 Layout: tirada a linha de explicação embaixo do nome de cada etapa
 
