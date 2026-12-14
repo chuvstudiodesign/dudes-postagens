@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Postagens DUDE’S</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- Página dinâmica: tudo vem de dados.json (veja o campo _como_editar lá dentro). -->
+<style>
+:root{--bg:#0b0809;--s1:#181114;--s2:#22181b;--ln:#3a282d;--tx:#F4ECE8;--tx2:#b8aba6;--red:#EE1844;--sh:#6E0C20;
+  --amb:#F4A63A;--ok:#4FD67A;--r:14px;--r2:8px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{background:var(--bg);color:var(--tx);font:400 15px/1.45 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:1440px;margin:0 auto;padding:0 16px}
+
+/* cabeçalho + abas */
+.topo{position:sticky;top:0;z-index:10;background:rgba(11,8,9,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+.linha1{display:flex;align-items:center;justify-content:space-between;height:48px}
+.logo{font:400 22px/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em;display:flex;align-items:center;gap:8px}
+.logo i{width:10px;height:10px;border-radius:3px;background:var(--red)}
+.logo span{color:var(--tx2)}
+.data{font:600 12px Inter;color:var(--tx2);letter-spacing:.04em;display:flex;align-items:center;gap:6px}
+.abas{display:flex;gap:8px;padding:0 0 12px;overflow-x:auto;scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.abas a{flex:none;display:flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--ln);border-radius:var(--r2);
+  color:var(--tx2);text-decoration:none;font:700 13px Inter;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.abas a b{font:400 16px/1 Anton,Impact,sans-serif;letter-spacing:.02em;color:var(--tx);background:var(--s2);border-radius:6px;padding:3px 7px 2px;min-width:26px;text-align:center}
+.abas a.ativa{color:var(--tx);border-color:var(--red);background:var(--s1);box-shadow:3px 3px 0 var(--sh)}
+.abas a.ativa b{background:var(--red)}
+.abas .ct{display:none}
+@media(max-width:560px){.abas .lg{display:none}.abas .ct{display:inline}.abas a{flex:1;justify-content:center;padding:8px;font-size:12px;letter-spacing:.04em}}
+
+/* seções */
+section{padding:40px 0 16px}
+h2{font:400 clamp(30px,5vw,44px)/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;display:flex;align-items:baseline;gap:12px}
+h2 small{font:400 .6em/1 Anton,Impact,sans-serif;color:var(--red)}
+.grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px;margin-top:24px}
+@media(min-width:640px){.grade{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 16px}}
+@media(min-width:900px){.grade{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:1160px){.grade{grid-template-columns:repeat(5,minmax(0,1fr));gap:32px 24px}}
+@media(min-width:1400px){.grade{grid-template-columns:repeat(6,minmax(0,1fr))}}
+
+/* cartão */
+.card{display:flex;flex-direction:column;background:var(--s1);border:1px solid var(--ln);border-radius:var(--r);box-shadow:4px 4px 0 var(--sh);overflow:hidden;min-width:0}
+.th{position:relative;aspect-ratio:9/16;background:#000;border-bottom:3px solid var(--cor)}
+.th img{width:100%;height:100%;object-fit:cover}
+.th::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.7));pointer-events:none}
+.selo{position:absolute;z-index:1;left:8px;bottom:8px;font:400 26px/1 Anton,Impact,sans-serif;letter-spacing:.01em;color:#0b0809;background:var(--cor);
+  border-radius:var(--r2);padding:6px 9px 5px;box-shadow:3px 3px 0 #000}
+.postadas .selo{font-size:36px;padding:7px 11px 6px}
+.prox{position:absolute;z-index:1;top:8px;right:8px;left:8px;display:flex;justify-content:flex-end}
+.prox span{display:inline-flex;align-items:center;gap:5px;font:800 11px/1 Inter;letter-spacing:.04em;text-transform:uppercase;border-radius:6px;padding:6px 8px;box-shadow:2px 2px 0 #000}
+.prox .pr{background:var(--ok);color:#0b0809}
+.prox .ep{background:var(--amb);color:#0b0809}
+.corpo{display:flex;flex-direction:column;gap:4px;padding:12px 12px 12px;flex:1}
+.nome{display:flex;align-items:flex-start;gap:6px}
+.nome h3{flex:1;min-width:0;font:400 19px/1.1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;overflow-wrap:anywhere}
+.tit{font:500 13px/1.35 Inter;color:var(--tx2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:1.35em}
+.chip{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:6px;font:700 12px/1 Inter;letter-spacing:.02em;
+  padding:6px 9px;border-radius:var(--r2);background:var(--s2);border:1px solid var(--ln);color:var(--c,var(--tx2))}
+.corpo .tit+.chip{margin-top:8px}
+.chip svg{flex:none}
+.e-renderizando{--c:var(--amb)} .e-producao{--c:#E9D8D1} .e-refazer{--c:#FF5577} .e-analise{--c:#F4A63A} .e-pronto{--c:var(--ok)} .e-play{--c:#6FE0D6} .e-postado{--c:var(--tx2)}
+.e-refazer.chip{border-color:#6E0C20;background:#2a1016}
+.e-renderizando svg{animation:gira 2.4s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.e-renderizando svg{animation:none}}
+
+/* nota (i) */
+.info{position:relative;flex:none;width:22px;height:22px;border-radius:50%;border:1px solid var(--ln);color:var(--tx2);display:grid;place-items:center;margin-top:-1px}
+.info:hover,.info:focus-visible,.info[aria-expanded=true]{color:var(--tx);border-color:var(--red);outline:none}
+.tip{display:none;position:absolute;z-index:5;right:-4px;top:28px;width:max-content;max-width:200px;text-align:left;
+  font:500 12px/1.4 Inter;color:var(--tx);background:var(--s2);border:1px solid var(--ln);border-radius:var(--r2);padding:8px 10px;box-shadow:3px 3px 0 var(--sh)}
+.info:hover .tip,.info:focus-visible .tip,.info[aria-expanded=true] .tip{display:block}
+
+.vazio{color:var(--tx2);margin-top:16px}
+.erro{margin:40px 0;padding:16px;border:1px solid var(--red);border-radius:var(--r);background:var(--s1);font:500 14px/1.5 Inter}
+.erro code{display:block;margin-top:8px;color:#FF8FA6;white-space:pre-wrap}
+/* vídeo: play no cartão, botão Finder e modal */
+.card.tem-video{cursor:pointer}
+.card.tem-video:hover{border-color:var(--red)}
+.card.tem-video:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.play{position:absolute;z-index:2;left:8px;top:8px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(11,8,9,.72);border:2px solid var(--red);color:var(--tx);box-shadow:3px 3px 0 var(--sh);opacity:.85;transition:opacity .15s,transform .15s}
+.play svg{margin-left:2px}
+.card.tem-video:hover .play{opacity:1;transform:scale(1.06);background:var(--red)}
+.rodape{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.rodape .chip{margin-top:0}
+.corpo .tit+.rodape{margin-top:8px}
+.finder{flex:none;display:inline-flex;align-items:center;gap:5px;font:700 11px/1 Inter;letter-spacing:.03em;padding:6px 8px;border-radius:var(--r2);
+  border:1px solid var(--ln);background:var(--s2);color:var(--tx2)}
+.finder:hover,.finder:focus-visible{color:var(--tx);border-color:var(--red);outline:none}
+.finder.ok{color:var(--ok);border-color:var(--ok)}.finder.falhou{color:#FF5577;border-color:#FF5577}
+.modal{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(5,3,4,.92)}
+.modal.aberto{display:flex}
+.caixa{position:relative;display:flex;flex-direction:column;gap:10px;width:min(100%,calc((100vh - 84px) * 9 / 16))}
+.caixa .cab{display:flex;align-items:center;gap:10px;min-width:0}
+.caixa .cab h4{flex:1;min-width:0;font:400 22px/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.caixa .cab h4 span{color:var(--red);margin-right:8px}
+.fechar{flex:none;width:36px;height:36px;border-radius:var(--r2);display:grid;place-items:center;background:var(--s2);border:1px solid var(--ln);color:var(--tx)}
+.fechar:hover,.fechar:focus-visible{border-color:var(--red);outline:none}
+.caixa video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:contain;background:#000;
+  border:1px solid var(--ln);border-radius:var(--r);box-shadow:6px 6px 0 var(--sh)}
+.aviso{font:500 12px/1.4 Inter;color:#FF8FA6}.aviso:empty{display:none}
+footer{padding:32px 0 48px;color:var(--tx2);font-size:12px}
+@media(max-width:420px){.corpo{padding:10px}.nome h3{font-size:17px}.selo{font-size:22px}.postadas .selo{font-size:30px}}
+
+.rodape .dir{display:inline-flex;align-items:center;gap:6px;margin-left:auto}
+.quando{display:flex;align-items:center;gap:6px;margin:2px 0 10px;padding:7px 10px;border-radius:10px;background:#2A1A06;border:1px solid #F4A63A;color:#FFE2B5;font:800 12px/1.2 Inter;letter-spacing:.02em}
+.quando b{color:#F4A63A;font-weight:900}
+.quem{display:inline-flex;align-items:center;gap:5px;font:800 11px/1 Inter;letter-spacing:.03em;padding:6px 8px;border-radius:999px;background:#1b1b22;border:1px solid #3a3a48;color:#EDEDF2}
+.quem.q-matheus{background:#13233F;border-color:#2E6EEB;color:#BFD3FF}
+.quem.q-lucas{background:#3A0D16;border-color:#EE1844;color:#FFC9D3}
+.postadas .grade{align-items:start}
+.eps{margin-top:10px;border-top:1px solid #2a2a34;padding-top:8px}
+.eps summary{list-style:none;display:flex;align-items:center;gap:6px;cursor:pointer;font:700 11.5px/1 Inter;color:#C9C9D4;padding:6px 2px;border-radius:8px;user-select:none}
+.eps summary::-webkit-details-marker{display:none}
+.eps summary:hover{color:#fff}
+.eps summary:focus-visible{outline:2px solid #34E58A;outline-offset:2px}
+.eps .st{margin-right:auto;white-space:nowrap}
+.eps .rs{white-space:nowrap;padding:4px 6px;border-radius:999px;background:#22222b;color:#9a9aa8;font:800 10.5px/1 Inter}
+.eps .rs.ok{background:#0f2a1d;color:#34E58A}
+.eps .sv{flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:6px;background:#22222b;color:#fff;transition:transform .2s,background .2s}
+.eps summary:hover .sv{background:var(--red)}
+.eps[open] .sv{transform:rotate(45deg);background:var(--red)}
+.eps .tab{margin-top:6px;display:flex;flex-direction:column;gap:2px;max-height:220px;overflow-y:auto}
+.eps .lin{display:grid;grid-template-columns:34px 1fr 36px 46px;align-items:center;gap:6px;padding:6px 4px;border-radius:6px;font:600 12px/1.2 Inter;color:#E6E6EE}
+.eps .lin:nth-child(odd):not(.cab){background:#18181f}
+.eps .lin.cab{font:800 10px/1 Inter;letter-spacing:.06em;text-transform:uppercase;color:#7c7c8a;padding-bottom:2px}
+.eps .lin.cab span:nth-child(n+3){text-align:center}
+.eps .lin b{font:800 12px/1 Inter;color:var(--cor)}
+.eps .lin .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#BDBDC8}
+.eps .mk{justify-self:center;width:18px;height:18px;border-radius:50%;border:1.6px dashed #5b5b68;display:inline-flex;align-items:center;justify-content:center}
+.eps .mk.ok{border:none;background:#34E58A;color:#06100F}
+@media (prefers-reduced-motion:reduce){.eps .sv{transition:none}}
+.eps .lin.atual{outline:1px solid var(--cor)}
+.corpo .eps{margin-top:10px}
+/* contas */
+.contas{display:flex;gap:8px;padding:0 0 10px}
+.contas button{flex:1;max-width:300px;display:flex;align-items:center;justify-content:center;gap:8px;padding:10px 12px;border-radius:10px;border:1px solid var(--ln);
+  background:var(--s1);color:var(--tx2);font:800 14px/1 Inter;letter-spacing:.01em}
+.contas button b{font:400 16px/1 Anton,Impact,sans-serif;background:var(--s2);color:var(--tx);border-radius:6px;padding:3px 7px 2px}
+.contas button[aria-pressed=true]{color:var(--tx);border-color:var(--red);background:#2a1016;box-shadow:3px 3px 0 var(--sh)}
+.contas button[aria-pressed=true] b{background:var(--red)}
+.contas button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="wrap">
+  <div class="linha1">
+    <div class="logo"><i></i>DUDE’S <span>Postagens</span></div>
+    <div class="data" id="data"></div>
+  </div>
+  <div class="contas" id="contas" role="group" aria-label="Conta do Instagram"></div>
+  <nav class="abas" id="abas"></nav>
+</div></header>
+<main class="wrap" id="main"></main>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="vtit">
+  <div class="caixa">
+    <div class="cab"><h4 id="vtit"></h4><button class="fechar" id="vfechar" type="button" aria-label="Fechar (Esc)"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button></div>
+    <video id="vid" controls autoplay playsinline preload="metadata"></video>
+    <p class="aviso" id="vaviso"></p>
+  </div>
+</div>
+<footer class="wrap">Dados: dados.json · <a href="LOG.md" target="_blank" rel="noopener" style="color:inherit">histórico de alterações (LOG.md)</a></footer>
+
+<script>
+const SECOES = [
+  {id: "producao", nome: "Em produção", curto: "Produção"},
+  {id: "analise", nome: "Em análise", curto: "Análise"},
+  {id: "prontos", nome: "Prontos para postar", curto: "Prontos"},
+  {id: "postadas", nome: "Postadas", curto: "Postadas"}
+];
+const IC = {
+  renderizando: '<path d="M12 3.5a8.5 8.5 0 1 1-8.5 8.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>',
+  producao: '<path d="M4 20l1-4.5L15.5 5a2.1 2.1 0 013 3L8 18.5 4 20z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>',
+  refazer: '<path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3M4.5 4v4h4" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>',
+  analise: '<circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15 15l4.5 4.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>',
+  pronto: '<path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>',
+  play: '<path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/>',
+  postado: '<rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="16.8" cy="7.2" r="1.2" fill="currentColor"/>',
+  pasta: '<path d="M3.5 7.5a2 2 0 012-2h4l2 2.2h7a2 2 0 012 2V17a2 2 0 01-2 2h-13a2 2 0 01-2-2z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>',
+  x: '<path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>',
+  info: '<path d="M12 10.5v6" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="7" r="1.6" fill="currentColor"/>',
+  seta: '<path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>',
+  pessoa: '<circle cx="12" cy="8.5" r="3.8" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M4.5 20c1.2-3.8 4-5.6 7.5-5.6s6.3 1.8 7.5 5.6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>',
+  mais: '<path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>',
+  relogio: '<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>'
+};
+const ESTADO = {
+  renderizando: "Renderizando", producao: "Em produção", refazer: "A refazer",
+  analise: "Em análise", pronto: "Pronto", play: "No Play", postado: "Postado"
+};
+const svg = (n, px = 14) => `<svg viewBox="0 0 24 24" width="${px}" height="${px}" aria-hidden="true">${IC[n] || ""}</svg>`;
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const chave = s => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toUpperCase().trim();
+
+function proxima(it, todos) {
+  // Postadas: mostra "P5 pronta" / "P5 em produção" se a série tem item em prontos/produção.
+  if (it.proxima) return {txt: it.proxima, cls: /pront/i.test(it.proxima) ? "pr" : "ep"};
+  const k = chave(it.serie);
+  const pr = todos.find(o => o.secao === "prontos" && chave(o.serie) === k);
+  if (pr) return {txt: `${pr.parte} pronta`, cls: "pr"};
+  const an = todos.find(o => o.secao === "analise" && chave(o.serie) === k);
+  if (an) return {txt: `${an.parte} em análise`, cls: "ep"};
+  const ep = todos.find(o => o.secao === "producao" && chave(o.serie) === k && o.estado !== "refazer");
+  if (ep) return {txt: `${ep.parte} em produção`, cls: "ep"};
+  return null;
+}
+
+function cartao(it, todos, idx) {
+  const est = ESTADO[it.estado] ? it.estado : "producao";
+  const prox = it.secao === "postadas" ? proxima(it, todos) : null;
+  const nota = it.nota ? `<button class="info" type="button" aria-label="Nota" aria-expanded="false">${svg("info", 14)}<span class="tip" role="tooltip">${esc(it.nota)}</span></button>` : "";
+  const vid = !!it.video && LOCAL; // vídeo/Finder só no servidor.py do Mac do estúdio
+  const quem = (RESP[chave(it.serie)] || "");
+  const resp = quem ? `<span class="quem q-${chave(quem).toLowerCase()}" title="Quem posta">${svg("pessoa", 12)}${esc(quem)}</span>` : "";
+  const estChip = `<span class="chip e-${est}">${svg(est)}${ESTADO[est]}</span>`;
+  const eps = listaEps(epsDo(it, todos), it.secao === "postadas" ? null : it.parte);
+  const finder = vid ? `<button class="finder" type="button" data-finder="${idx}" title="Mostrar o arquivo no Finder" aria-label="Mostrar no Finder">${svg("pasta", 13)}Finder</button>` : "";
+  return `<article class="card${vid ? " tem-video" : ""}" style="--cor:${esc(it.cor || "#EE1844")}"${vid ? ` data-video="${idx}" tabindex="0" role="button" aria-label="Tocar ${esc(it.serie)} ${esc(it.parte)}"` : ""}>
+    <div class="th">
+      ${it.img ? `<img src="${esc(it.img)}" alt="${esc(it.serie)} ${esc(it.parte)}" loading="lazy">` : ""}
+      ${prox ? `<div class="prox"><span class="${prox.cls}">${svg(prox.cls === "pr" ? "pronto" : "relogio", 12)}${esc(prox.txt)}</span></div>` : ""}
+      ${vid ? `<span class="play" aria-hidden="true">${svg("play", 16)}</span>` : ""}
+      <span class="selo">${esc(it.parte)}</span>
+    </div>
+    <div class="corpo">
+      <div class="nome"><h3>${esc(it.serie)}</h3>${nota}</div>
+      <p class="tit">${esc(it.titulo) || "&nbsp;"}</p>
+      ${it.postado && it.secao === "postadas" ? `<p class="quando">${svg("relogio", 13)}<span>Postado <b>${it.postadoAprox ? "~" : ""}${esc(dia(it.postado))}</b></span></p>` : ""}
+      ${it.agenda && it.secao !== "postadas" ? `<p class="quando">${svg("relogio", 13)}<span>Postar <b>${esc(quando(it.agenda))}</b></span></p>` : ""}
+      <div class="rodape">${estChip}<span class="dir">${resp}${finder}</span></div>
+      ${eps}
+    </div>
+  </article>`;
+}
+
+
+function epsDo(it, todos) {
+  // a lista vem do próprio cartão ou do cartão postado da mesma série nesta conta; a parte do cartão entra se faltar
+  let base = it.eps && it.eps.length ? it.eps : ((todos.find(o => o.secao === "postadas" && chave(o.serie) === chave(it.serie)) || {}).eps || []);
+  base = base.map(e => ({...e}));
+  if (it.parte && !base.some(e => e.parte === it.parte)) base.push({parte: it.parte, titulo: it.titulo, insta: it.secao === "postadas", dudes: false});
+  return base;
+}
+function listaEps(eps, atual) {
+  if (!eps.length) return "";
+  const ig = eps.filter(e => e.insta).length, du = eps.filter(e => e.dudes).length, n = eps.length;
+  const marca = (ok, onde) => `<span class="mk${ok ? " ok" : ""}" role="img" aria-label="${onde}: ${ok ? "postado" : "falta postar"}">${ok ? svg("pronto", 11) : ""}</span>`;
+  const resumo = (k, tot, nome) => `<span class="rs${k === tot ? " ok" : ""}">${nome} ${k}/${tot}</span>`;
+  return `<details class="eps">
+    <summary><span class="st">${n} ep.</span>${resumo(ig, n, "Insta")}${resumo(du, n, "DUDE’S")}<span class="sv" aria-label="Ver episódios">${svg("mais", 12)}</span></summary>
+    <div class="tab">
+      <div class="lin cab"><span>Ep.</span><span></span><span>Insta</span><span>DUDE’S</span></div>
+      ${eps.map(e => `<div class="lin${e.parte === atual ? " atual" : ""}"><b>${esc(e.parte)}</b><span class="t">${esc(e.titulo) || "&nbsp;"}</span>${marca(e.insta, "Instagram")}${marca(e.dudes, "DUDE’S Play")}</div>`).join("")}
+    </div>
+  </details>`;
+}
+const DIAS = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
+function dia(p) {   // "2026-12-09" → "qua 09/12"
+  const [a, m, dd] = p.split("-").map(Number);
+  return `${DIAS[new Date(a, m - 1, dd).getDay()]} ${String(dd).padStart(2, "0")}/${String(m).padStart(2, "0")}`;
+}
+function quando(a) {   // "2026-12-09T12:00" → "qua 09/12 · 12h"
+  const [d, h] = a.split("T"); const [Y, M, D] = d.split("-").map(Number);
+  const [hh, mm] = (h || "00:00").split(":");
+  return `${DIAS[new Date(Y, M - 1, D).getDay()]} ${String(D).padStart(2, "0")}/${String(M).padStart(2, "0")} · ${Number(hh)}h${mm !== "00" ? mm : ""}`;
+}
+const LOCAL = /^(127\.0\.0\.1|localhost)$/.test(location.hostname) && location.port === "5420";
+let RESP = {}, CONTAS = {};
+const NOMES_CONTA = {lucas: "@lucas.inmotions", duardo: "@duardo.odu"};
+let CONTA = (new URLSearchParams(location.search).get("conta")) || localStorage.getItem("conta") || "duardo";
+if (!NOMES_CONTA[CONTA]) CONTA = "duardo";
+const daConta = (it, c) => it.conta ? it.conta === c : (CONTAS[chave(it.serie)] || ["duardo"]).includes(c);
+let ULTIMO = null;
+function montar(d) {
+  ULTIMO = d;
+  CONTAS = Object.fromEntries(Object.entries(d.contas || {}).map(([k, v]) => [chave(k), v]));
+  const todosItens = d.itens || [];
+  const itens = todosItens.filter(x => daConta(x, CONTA));
+  document.getElementById("contas").innerHTML = Object.entries(NOMES_CONTA).map(([c, n]) =>
+    `<button type="button" data-conta="${c}" aria-pressed="${c === CONTA}">${n}<b>${todosItens.filter(x => daConta(x, c)).length}</b></button>`).join("");
+  RESP = Object.fromEntries(Object.entries(d.responsaveis || {}).map(([k, v]) => [chave(k), v]));
+  document.getElementById("data").innerHTML = `${svg("relogio", 13)}<a href="LOG.md" target="_blank" rel="noopener" style="color:inherit">Atualizado ${esc((d.atualizado || "").replace("T", " "))}${d.atualizado_por ? " · " + esc(d.atualizado_por) : ""}</a>`;
+  document.getElementById("abas").innerHTML = SECOES.map((s, i) =>
+    `<a href="#${s.id}"${i === 0 ? ' class="ativa"' : ""}><span class="lg">${s.nome}</span><span class="ct">${s.curto}</span><b>${itens.filter(x => x.secao === s.id).length}</b></a>`).join("");
+  document.getElementById("main").innerHTML = SECOES.map(s => {
+    const lista = itens.filter(x => x.secao === s.id);
+    if (s.id === "prontos") lista.sort((a, b) => (a.agenda || "9999").localeCompare(b.agenda || "9999"));
+    if (s.id === "postadas") lista.sort((a, b) => (b.postado || "").localeCompare(a.postado || ""));
+    return `<section id="${s.id}" class="${s.id}"><h2>${s.nome}<small>${lista.length}</small></h2>
+      ${lista.length ? `<div class="grade">${lista.map(x => cartao(x, itens, todosItens.indexOf(x))).join("")}</div>` : `<p class="vazio">Nada aqui agora.</p>`}</section>`;
+  }).join("");
+
+  if (window.__ouvintes) { onScrollAtual(); return; }
+  window.__ouvintes = true;
+  // troca de conta
+  document.addEventListener("click", e => {
+    const b = e.target.closest("[data-conta]");
+    if (!b || b.dataset.conta === CONTA) return;
+    CONTA = b.dataset.conta; localStorage.setItem("conta", CONTA);
+    const u = new URL(location.href); u.searchParams.set("conta", CONTA); history.replaceState(null, "", u);
+    montar(ULTIMO); scrollTo(0, 0);
+  });
+  document.addEventListener("click", e => { if (e.target.closest(".eps")) e.stopPropagation(); }, true);
+  // "i" abre no toque (celular) e fecha ao tocar fora
+  document.addEventListener("click", e => {
+    const b = e.target.closest(".info");
+    document.querySelectorAll('.info[aria-expanded="true"]').forEach(x => { if (x !== b) x.setAttribute("aria-expanded", "false"); });
+    if (b) b.setAttribute("aria-expanded", b.getAttribute("aria-expanded") === "true" ? "false" : "true");
+  });
+
+  // vídeo: cartão abre o modal; botão Finder chama o servidor
+  document.addEventListener("click", e => {
+    const f = e.target.closest("[data-finder]");
+    if (f) { e.stopPropagation(); abrirFinder(f); return; }
+    if (e.target.closest(".info")) return;
+    const c = e.target.closest("[data-video]");
+    if (c) tocar(+c.dataset.video, ULTIMO.itens[+c.dataset.video]);
+  });
+  document.addEventListener("keydown", e => {
+    if ((e.key === "Enter" || e.key === " ") && e.target.matches && e.target.matches(".card[data-video]")) {
+      e.preventDefault(); tocar(+e.target.dataset.video, ULTIMO.itens[+e.target.dataset.video]);
+    }
+  });
+
+  // aba ativa conforme a rolagem
+  addEventListener("scroll", () => onScrollAtual(), {passive: true});
+  onScrollAtual();
+}
+function onScrollAtual() {
+  const abas = [...document.querySelectorAll(".abas a")];
+  const marcar = id => abas.forEach(a => a.classList.toggle("ativa", a.getAttribute("href") === "#" + id));
+  {
+    let atual = SECOES[0].id;
+    for (const s of SECOES) { const el = document.getElementById(s.id); if (el && el.getBoundingClientRect().top < 140) atual = s.id; }
+    if (innerHeight + scrollY >= document.body.scrollHeight - 4) atual = SECOES[SECOES.length - 1].id;
+    marcar(atual);
+  }
+}
+
+// modal do vídeo
+const modal = document.getElementById("modal"), vidEl = document.getElementById("vid");
+let voltarFoco = null;
+function tocar(idx, it) {
+  if (!it) return;
+  voltarFoco = document.activeElement;
+  document.getElementById("vtit").innerHTML = `<span>${esc(it.parte)}</span>${esc(it.serie)}`;
+  document.getElementById("vaviso").textContent = "";
+  vidEl.src = `/video?id=${idx}`;
+  modal.classList.add("aberto");
+  document.body.style.overflow = "hidden";
+  vidEl.play().catch(() => {});
+  document.getElementById("vfechar").focus({preventScroll: true});
+}
+function fechar() {
+  if (!modal.classList.contains("aberto")) return;
+  vidEl.pause(); vidEl.removeAttribute("src"); vidEl.load();
+  modal.classList.remove("aberto");
+  document.body.style.overflow = "";
+  if (voltarFoco && voltarFoco.focus) voltarFoco.focus({preventScroll: true});
+}
+vidEl.addEventListener("error", () => {
+  if (vidEl.getAttribute("src")) document.getElementById("vaviso").textContent = "Não consegui abrir o vídeo. A página precisa estar aberta pelo servidor.py.";
+});
+modal.addEventListener("click", e => { if (e.target === modal) fechar(); });
+document.getElementById("vfechar").addEventListener("click", fechar);
+document.addEventListener("keydown", e => { if (e.key === "Escape") fechar(); });
+function abrirFinder(b) {
+  b.classList.remove("ok", "falhou");
+  fetch(`/abrir?id=${b.dataset.finder}`, {method: "POST"})
+    .then(r => { b.classList.add(r.ok ? "ok" : "falhou"); })
+    .catch(() => b.classList.add("falhou"))
+    .finally(() => setTimeout(() => b.classList.remove("ok", "falhou"), 1600));
+}
+
+// atualização em tempo real: relê o dados.json a cada 5 s e só remonta se mudou (não mexe com vídeo aberto)
+let ultimoTexto = "";
+function carregar() {
+  fetch("dados.json", {cache: "no-store"})
+    .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.text(); })
+    .then(t => {
+      if (t === ultimoTexto) return;
+      const modalAberto = document.querySelector(".modal.aberto, .modal[open], dialog[open]");
+      if (modalAberto && ultimoTexto) return; // espera fechar o vídeo
+      const y = window.scrollY;
+      ultimoTexto = t; montar(JSON.parse(t));
+      window.scrollTo(0, y);
+    })
+    .catch(err => {
+      if (ultimoTexto) return; // mantém a última versão boa
+      document.getElementById("main").innerHTML = `<div class="erro">Não consegui ler o dados.json. Confira vírgulas e aspas (ou abra pelo servidor, não pelo arquivo).<code>${esc(err.message)}</code></div>`;
+    });
+}
+carregar();
+setInterval(carregar, 5000);
+</script>
+</body>
+</html>

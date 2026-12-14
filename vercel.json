@@ -1,0 +1,1 @@
+{ "cleanUrls": true, "headers": [ { "source": "/(dados.json|LOG.md)", "headers": [ { "key": "Cache-Control", "value": "no-store" } ] }, { "source": "/LOG.md", "headers": [ { "key": "Content-Type", "value": "text/plain; charset=utf-8" } ] }, { "source": "/(.*)", "headers": [ { "key": "X-Robots-Tag", "value": "noindex, nofollow" } ] } ] }
