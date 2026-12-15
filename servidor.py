@@ -28,15 +28,32 @@ PORTA = int(sys.argv[1]) if len(sys.argv) > 1 else 5420
 BLOCO = 1024 * 512
 
 
+def video_por_parte(itens, serie, parte):
+    """Vídeo de um episódio (série + parte): cartão com essa parte ou o episódio no "+"."""
+    for it in itens:
+        if it.get("serie") == serie and it.get("parte") == parte and it.get("video"):
+            return it["video"]
+    for it in itens:
+        if it.get("serie") != serie:
+            continue
+        for e in it.get("eps") or []:
+            if e.get("parte") == parte and e.get("video"):
+                return e["video"]
+    return None
+
+
 def caminho_do_item(qs):
-    """Devolve o caminho real do vídeo do item pedido, ou None."""
+    """Devolve o caminho real do vídeo pedido (?id=<n> ou ?s=<série>&p=<parte>), ou None."""
     try:
-        n = int(qs.get("id", [""])[0])
         with open(DADOS, encoding="utf-8") as f:
             itens = json.load(f).get("itens", [])
-        if n < 0 or n >= len(itens):
-            return None
-        v = itens[n].get("video")
+        if "s" in qs:
+            v = video_por_parte(itens, qs["s"][0], qs.get("p", [""])[0])
+        else:
+            n = int(qs.get("id", [""])[0])
+            if n < 0 or n >= len(itens):
+                return None
+            v = itens[n].get("video")
         if not isinstance(v, str) or not os.path.isabs(v):
             return None
         real = os.path.realpath(v)

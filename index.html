@@ -86,7 +86,7 @@ h2 small{font:400 .6em/1 Anton,Impact,sans-serif;color:var(--red)}
 .erro{margin:40px 0;padding:16px;border:1px solid var(--red);border-radius:var(--r);background:var(--s1);font:500 14px/1.5 Inter}
 .erro code{display:block;margin-top:8px;color:#FF8FA6;white-space:pre-wrap}
 /* vídeo: play no cartão, botão Finder e modal */
-.card.tem-video{cursor:pointer}
+.card.tem-video .th{cursor:pointer}
 .card.tem-video:hover{border-color:var(--red)}
 .card.tem-video:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 .play{position:absolute;z-index:2;left:8px;top:8px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;
@@ -143,6 +143,16 @@ footer{padding:32px 0 48px;color:var(--tx2);font-size:12px}
 .eps .mk.ok{border:none;background:#34E58A;color:#06100F}
 @media (prefers-reduced-motion:reduce){.eps .sv{transition:none}}
 .eps .lin.atual{outline:1px solid var(--cor)}
+.eps .lin.tem-v{cursor:pointer}
+.eps .lin.tem-v:hover{background:#26262f}
+.eps .lin.tem-v b svg{margin-right:3px;vertical-align:-1px}
+.eps .lin.tocando{background:var(--cor)!important}
+.eps .lin.tocando b,.eps .lin.tocando .t{color:#0b0809}
+.th[data-tocar]{cursor:pointer}
+.th video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000;z-index:3}
+.th.tocando .play{display:none}
+.th.tocando .selo{z-index:4;pointer-events:none;top:8px;bottom:auto}
+.th.tocando .prox{display:none}
 .corpo .eps{margin-top:10px}
 /* contas */
 .contas{display:flex;gap:8px;padding:0 0 10px}
@@ -231,14 +241,14 @@ function cartao(it, todos, idx) {
   const est = ESTADO[it.estado] ? it.estado : "producao";
   const prox = it.secao === "postadas" ? proxima(it, todos) : null;
   const nota = it.nota ? `<button class="info" type="button" aria-label="Nota" aria-expanded="false">${svg("info", 14)}<span class="tip" role="tooltip">${esc(it.nota)}</span></button>` : "";
-  const vid = !!it.video && LOCAL; // vídeo/Finder só no servidor.py do Mac do estúdio
+  const vid = !!fonte(it.serie, it.parte, it); // toca na capa (Mac do estúdio ou link "web")
   const quem = (RESP[chave(it.serie)] || "");
   const resp = quem ? `<span class="quem q-${chave(quem).toLowerCase()}" title="Quem posta">${svg("pessoa", 12)}${esc(quem)}</span>` : "";
   const estChip = `<span class="chip e-${est}">${svg(est)}${ESTADO[est]}</span>`;
-  const eps = listaEps(epsDo(it, todos), it.secao === "postadas" ? null : it.parte);
-  const finder = vid ? `<button class="finder" type="button" data-finder="${idx}" title="Mostrar o arquivo no Finder" aria-label="Mostrar no Finder">${svg("pasta", 13)}Finder</button>` : "";
-  return `<article class="card${vid ? " tem-video" : ""}" style="--cor:${esc(it.cor || "#EE1844")}"${vid ? ` data-video="${idx}" tabindex="0" role="button" aria-label="Tocar ${esc(it.serie)} ${esc(it.parte)}"` : ""}>
-    <div class="th">
+  const eps = listaEps(epsDo(it, todos), it.parte, it.serie);
+  const finder = vid && LOCAL ? `<button class="finder" type="button" data-finder="${idx}" title="Mostrar o arquivo no Finder" aria-label="Mostrar no Finder">${svg("pasta", 13)}Finder</button>` : "";
+  return `<article class="card${vid ? " tem-video" : ""}" style="--cor:${esc(it.cor || "#EE1844")}" data-serie="${esc(it.serie)}" data-parte="${esc(it.parte)}">
+    <div class="th"${vid ? ` data-tocar="${esc(it.parte)}" tabindex="0" role="button" aria-label="Tocar ${esc(it.serie)} ${esc(it.parte)}"` : ""}>
       ${it.img ? `<img src="${esc(it.img)}" alt="${esc(it.serie)} ${esc(it.parte)}" loading="lazy">` : ""}
       ${prox ? `<div class="prox"><span class="${prox.cls}">${svg(prox.cls === "pr" ? "pronto" : "relogio", 12)}${esc(prox.txt)}</span></div>` : ""}
       ${vid ? `<span class="play" aria-hidden="true">${svg("play", 16)}</span>` : ""}
@@ -260,10 +270,12 @@ function epsDo(it, todos) {
   // a lista vem do próprio cartão ou do cartão postado da mesma série nesta conta; a parte do cartão entra se faltar
   let base = it.eps && it.eps.length ? it.eps : ((todos.find(o => o.secao === "postadas" && chave(o.serie) === chave(it.serie)) || {}).eps || []);
   base = base.map(e => ({...e}));
-  if (it.parte && !base.some(e => e.parte === it.parte)) base.push({parte: it.parte, titulo: it.titulo, insta: it.secao === "postadas", dudes: false});
+  if (it.parte && !base.some(e => e.parte === it.parte)) base.push({parte: it.parte, titulo: it.titulo, insta: it.secao === "postadas", dudes: false, video: it.video, web: it.web});
+  const meu = base.find(e => e.parte === it.parte);
+  if (meu && !meu.video && it.video) meu.video = it.video;
   return base;
 }
-function listaEps(eps, atual) {
+function listaEps(eps, atual, serie) {
   if (!eps.length) return "";
   const ig = eps.filter(e => e.insta).length, du = eps.filter(e => e.dudes).length, n = eps.length;
   const marca = (ok, onde) => `<span class="mk${ok ? " ok" : ""}" role="img" aria-label="${onde}: ${ok ? "postado" : "falta postar"}">${ok ? svg("pronto", 11) : ""}</span>`;
@@ -272,7 +284,8 @@ function listaEps(eps, atual) {
     <summary><span class="st">${n} ep.</span>${resumo(ig, n, "Insta")}${resumo(du, n, "DUDE’S")}<span class="sv" aria-label="Ver episódios">${svg("mais", 12)}</span></summary>
     <div class="tab">
       <div class="lin cab"><span>Ep.</span><span></span><span>Insta</span><span>DUDE’S</span></div>
-      ${eps.map(e => `<div class="lin${e.parte === atual ? " atual" : ""}"><b>${esc(e.parte)}</b><span class="t">${esc(e.titulo) || "&nbsp;"}</span>${marca(e.insta, "Instagram")}${marca(e.dudes, "DUDE’S Play")}</div>`).join("")}
+      ${eps.map(e => { const v = !!fonte(serie, e.parte, e);
+        return `<div class="lin${e.parte === atual ? " atual" : ""}${v ? " tem-v" : ""}"${v ? ` data-tocar="${esc(e.parte)}" tabindex="0" role="button" aria-label="Assistir ${esc(e.parte)}"` : ""}><b>${v ? svg("play", 9) : ""}${esc(e.parte)}</b><span class="t">${esc(e.titulo) || "&nbsp;"}</span>${marca(e.insta, "Instagram")}${marca(e.dudes, "DUDE’S Play")}</div>`; }).join("")}
     </div>
   </details>`;
 }
@@ -287,6 +300,12 @@ function quando(a) {   // "2026-12-09T12:00" → "qua 09/12 · 12h"
   return `${DIAS[new Date(Y, M - 1, D).getDay()]} ${String(D).padStart(2, "0")}/${String(M).padStart(2, "0")} · ${Number(hh)}h${mm !== "00" ? mm : ""}`;
 }
 const LOCAL = /^(127\.0\.0\.1|localhost)$/.test(location.hostname) && location.port === "5420";
+// de onde vem o vídeo de um episódio: no Mac do estúdio pelo servidor.py; online só se tiver "web" (link público)
+function fonte(serie, parte, e) {
+  if (e && e.web) return e.web;
+  if (LOCAL && e && e.video) return `/video?s=${encodeURIComponent(serie)}&p=${encodeURIComponent(parte)}`;
+  return null;
+}
 let RESP = {}, CONTAS = {};
 const NOMES_CONTA = {lucas: "@lucas.inmotions", duardo: "@duardo.odu"};
 let CONTA = (new URLSearchParams(location.search).get("conta")) || localStorage.getItem("conta") || "duardo";
@@ -338,7 +357,12 @@ function montar(d) {
     const u = new URL(location.href); u.searchParams.set("conta", CONTA); history.replaceState(null, "", u);
     montar(ULTIMO); scrollTo(0, 0);
   });
-  document.addEventListener("click", e => { if (e.target.closest(".eps")) e.stopPropagation(); }, true);
+  document.addEventListener("click", e => {
+    if (!e.target.closest(".eps")) return;
+    e.stopPropagation();
+    const l = e.target.closest(".lin[data-tocar]");
+    if (l) tocarNoCard(l.closest(".card"), l.dataset.tocar);
+  }, true);
   // "i" abre no toque (celular) e fecha ao tocar fora
   document.addEventListener("click", e => {
     const b = e.target.closest(".info");
@@ -350,13 +374,13 @@ function montar(d) {
   document.addEventListener("click", e => {
     const f = e.target.closest("[data-finder]");
     if (f) { e.stopPropagation(); abrirFinder(f); return; }
-    if (e.target.closest(".info")) return;
-    const c = e.target.closest("[data-video]");
-    if (c) tocar(+c.dataset.video, ULTIMO.itens[+c.dataset.video]);
+    if (e.target.closest(".info") || e.target.closest(".th video")) return;
+    const t = e.target.closest(".th[data-tocar]");
+    if (t) tocarNoCard(t.closest(".card"), t.dataset.tocar);
   });
   document.addEventListener("keydown", e => {
-    if ((e.key === "Enter" || e.key === " ") && e.target.matches && e.target.matches(".card[data-video]")) {
-      e.preventDefault(); tocar(+e.target.dataset.video, ULTIMO.itens[+e.target.dataset.video]);
+    if ((e.key === "Enter" || e.key === " ") && e.target.matches && e.target.matches("[data-tocar]")) {
+      e.preventDefault(); tocarNoCard(e.target.closest(".card"), e.target.dataset.tocar);
     }
   });
 
@@ -373,6 +397,37 @@ function onScrollAtual() {
     if (innerHeight + scrollY >= document.body.scrollHeight - 4) atual = SECOES[SECOES.length - 1].id;
     marcar(atual);
   }
+}
+
+// vídeo dentro da capa: um cartão por vez; ao tocar outro, o anterior volta para a capa do último episódio
+let TOCANDO = null;
+function acharEp(serie, parte) {
+  for (const it of ULTIMO.itens) if (it.serie === serie && it.parte === parte && (it.video || it.web)) return it;
+  for (const it of ULTIMO.itens) if (it.serie === serie) { const e = (it.eps || []).find(x => x.parte === parte && (x.video || x.web)); if (e) return e; }
+  return null;
+}
+function restaurar(card) {
+  if (!card) return;
+  const th = card.querySelector(".th"), v = th.querySelector("video");
+  if (v) { v.pause(); v.removeAttribute("src"); v.load(); v.remove(); }
+  th.classList.remove("tocando");
+  const selo = th.querySelector(".selo"); if (selo) selo.textContent = card.dataset.parte;
+  card.querySelectorAll(".lin.tocando").forEach(l => l.classList.remove("tocando"));
+  if (TOCANDO === card) TOCANDO = null;
+}
+function tocarNoCard(card, parte) {
+  if (!card) return;
+  const serie = card.dataset.serie, src = fonte(serie, parte, acharEp(serie, parte));
+  if (!src) return;
+  if (TOCANDO && TOCANDO !== card) restaurar(TOCANDO);
+  const th = card.querySelector(".th");
+  let v = th.querySelector("video");
+  if (!v) { v = document.createElement("video"); v.controls = true; v.playsInline = true; v.setAttribute("playsinline", ""); th.appendChild(v); }
+  v.src = src; v.play().catch(() => {});
+  th.classList.add("tocando");
+  const selo = th.querySelector(".selo"); if (selo) selo.textContent = parte;
+  card.querySelectorAll(".lin").forEach(l => l.classList.toggle("tocando", l.dataset.tocar === parte));
+  TOCANDO = card;
 }
 
 // modal do vídeo

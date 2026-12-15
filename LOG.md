@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-15 19:56 · Lucas (Claude)
+Player na capa: clicar na capa toca o vídeo; no + dá para assistir qualquer episódio; ao tocar outro cartão, o anterior volta para a capa do último episódio (por enquanto só no Mac do estúdio, servidor.py)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-14 17:17 · Lucas (Claude)
 PLANTÃO P4 postado no @lucas.inmotions pela API; P5–P14 agendados 1/dia 17h até 24/12
 
