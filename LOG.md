@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-15 20:14 · Agendador do Mac
+PLANTÃO P5 postado no @lucas.inmotions (agendador)
+
+- novo: PLANTÃO P5 [lucas] em postadas
+- saiu: PLANTÃO P4 [lucas] (estava em postadas)
+
 ## 2026-12-15 19:56 · Lucas (Claude)
 Player na capa: clicar na capa toca o vídeo; no + dá para assistir qualquer episódio; ao tocar outro cartão, o anterior volta para a capa do último episódio (por enquanto só no Mac do estúdio, servidor.py)
 

@@ -11,7 +11,7 @@
   "conta: em quais Instagrams a série sai vem de 'contas' (lucas = @lucas.inmotions, duardo = @duardo.odu). Um item com 'conta' próprio só aparece naquela conta (ex.: PLANTÃO, que no @lucas.inmotions está na P3 e no @duardo.odu na P14).",
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta."
  ],
- "atualizado": "2026-12-15T19:56",
+ "atualizado": "2026-12-15T20:14",
  "itens": [
   {
    "secao": "criado",
@@ -774,14 +774,14 @@
   {
    "secao": "postadas",
    "serie": "PLANTÃO",
-   "parte": "P4",
-   "titulo": "A Lanterna",
+   "parte": "P5",
+   "titulo": "A Laje",
    "estado": "postado",
-   "nota": "Pela API (agendador do Mac). P5 a P14 saem 1 por dia às 17h, de 15 a 24/12. Legenda: Plantão Epi: NN #fyp #pov #viralreels.",
-   "img": "img/plantao-p4-lucas.jpg",
-   "origem": "capas/padrao-novo/finais/duardo.odu/13-plantao-p04-a-lanterna.jpg",
+   "nota": "Pela API (agendador do Mac), 1 por dia às 17h até a P14 em 24/12. Legenda: Plantão Epi: NN #fyp #pov #viralreels.",
+   "img": "img/plantao-p5-lucas.jpg",
+   "origem": "capas/padrao-novo/finais/duardo.odu/11-plantao-p05-a-laje.jpg",
    "cor": "#39FF88",
-   "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep04 - A Lanterna.mp4",
+   "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep05 - A Laje.mp4",
    "eps": [
     {
      "parte": "P1",
@@ -814,7 +814,7 @@
     {
      "parte": "P5",
      "titulo": "A Laje",
-     "insta": false,
+     "insta": true,
      "dudes": true,
      "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep05 - A Laje.mp4"
     },
@@ -882,7 +882,7 @@
      "video": "/Volumes/PortableSSD/Animation/plantao/out/PLANTÃO Ep14 V5.mp4"
     }
    ],
-   "postado": "2026-12-14",
+   "postado": "2026-12-15",
    "conta": "lucas"
   },
   {
@@ -1377,5 +1377,5 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)"
+ "atualizado_por": "Agendador do Mac"
 }
