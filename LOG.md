@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-15 20:27 · Lucas (Claude)
+GRAVIDADE ZERO P3: vídeo ligado ao cartão (parque/out/gravidade-ep03.mp4, 07/12)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-15 20:14 · Agendador do Mac
 PLANTÃO P5 postado no @lucas.inmotions (agendador)
 

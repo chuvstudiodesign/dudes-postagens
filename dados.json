@@ -11,7 +11,7 @@
   "conta: em quais Instagrams a série sai vem de 'contas' (lucas = @lucas.inmotions, duardo = @duardo.odu). Um item com 'conta' próprio só aparece naquela conta (ex.: PLANTÃO, que no @lucas.inmotions está na P3 e no @duardo.odu na P14).",
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta."
  ],
- "atualizado": "2026-12-15T20:14",
+ "atualizado": "2026-12-15T20:27",
  "itens": [
   {
    "secao": "criado",
@@ -43,7 +43,8 @@
    "estado": "criado",
    "img": "img/gravidade-p2-capa.jpg",
    "cor": "#46C4FF",
-   "nota": "Continua de TENTAR SALVAR O JUCA (escolha da P2)"
+   "nota": "Continua de TENTAR SALVAR O JUCA (escolha da P2)",
+   "video": "/Volumes/PortableSSD/Animation/parque/out/gravidade-ep03.mp4"
   },
   {
    "secao": "criado",
@@ -1377,5 +1378,5 @@
    "duardo"
   ]
  },
- "atualizado_por": "Agendador do Mac"
+ "atualizado_por": "Lucas (Claude)"
 }
