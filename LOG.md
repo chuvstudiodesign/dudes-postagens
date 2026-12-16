@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 18:12 · Claude
+GRAVIDADE ZERO P3 → roteiro: P3 A BORDA: roteiro do arco ÓRBITA, falas e tempos
+
+- GRAVIDADE ZERO P3: estado 'codigo' → 'roteiro'
+
+## 2026-12-16 18:12 · Claude
 ÚLTIMA SESSÃO P2 → roteiro: Ep02 reprovado, recriando roteiro
 
 - ÚLTIMA SESSÃO P2: estado 'analise' → 'roteiro'
