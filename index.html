@@ -163,6 +163,10 @@ footer{padding:32px 0 48px;color:var(--tx2);font-size:12px}
 .th.tocando .play{display:none}
 .th.tocando .selo{z-index:4;pointer-events:none;top:8px;bottom:auto}
 .th.tocando .prox{display:none}
+.vbt{position:absolute;z-index:6;top:8px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(11,8,9,.8);border:2px solid var(--red);color:#fff;cursor:pointer;padding:0}
+.vbt:hover,.vbt:focus-visible{background:var(--red);outline:none}
+.vbt.cheia{right:48px}.vbt.sair{right:8px}
 .corpo .eps{margin-top:10px}
 /* contas */
 .contas{display:flex;gap:8px;padding:0 0 10px}
@@ -418,12 +422,12 @@ function montar(d) {
   document.addEventListener("click", e => {
     const f = e.target.closest("[data-finder]");
     if (f) { e.stopPropagation(); abrirFinder(f); return; }
-    if (e.target.closest(".info") || e.target.closest(".th video")) return;
+    if (e.target.closest(".info") || e.target.closest(".th video") || e.target.closest(".th.tocando")) return;
     const t = e.target.closest(".th[data-tocar]");
     if (t) tocarNoCard(t.closest(".card"), t.dataset.tocar);
   });
   document.addEventListener("keydown", e => {
-    if ((e.key === "Enter" || e.key === " ") && e.target.matches && e.target.matches("[data-tocar]")) {
+    if ((e.key === "Enter" || e.key === " ") && e.target.matches && e.target.matches("[data-tocar]") && !e.target.classList.contains("tocando")) {
       e.preventDefault(); tocarNoCard(e.target.closest(".card"), e.target.dataset.tocar);
     }
   });
@@ -457,7 +461,9 @@ function restaurar(card) {
   th.classList.remove("tocando");
   const selo = th.querySelector(".selo"); if (selo) selo.textContent = card.dataset.parte;
   card.querySelectorAll(".lin.tocando").forEach(l => l.classList.remove("tocando"));
+  th.querySelectorAll(".vbt").forEach(b => b.remove());
   if (TOCANDO === card) TOCANDO = null;
+  setTimeout(aplicarPendente, 0);
 }
 function tocarNoCard(card, parte) {
   if (!card) return;
@@ -466,14 +472,40 @@ function tocarNoCard(card, parte) {
   if (TOCANDO && TOCANDO !== card) restaurar(TOCANDO);
   const th = card.querySelector(".th");
   let v = th.querySelector("video");
-  if (!v) { v = document.createElement("video"); v.controls = true; v.playsInline = true; v.setAttribute("playsinline", ""); th.appendChild(v); }
-  v.src = src; v.play().catch(() => {});
+  if (v && TOCANDO === card && v.dataset.src === src) return; // já está tocando este: não reinicia
+  if (!v) {
+    v = document.createElement("video"); v.controls = true; v.playsInline = true; v.setAttribute("playsinline", "");
+    v.addEventListener("click", e => e.stopPropagation());
+    v.addEventListener("dblclick", e => { e.stopPropagation(); telaCheia(v); });
+    th.appendChild(v);
+    const bt = (cls, rot, svg, fn) => { const b = document.createElement("button"); b.type = "button"; b.className = "vbt " + cls; b.setAttribute("aria-label", rot); b.title = rot; b.innerHTML = svg; b.addEventListener("click", e => { e.stopPropagation(); e.preventDefault(); fn(); }); th.appendChild(b); };
+    bt("cheia", "Tela cheia", '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>', () => telaCheia(v));
+    bt("sair", "Fechar vídeo", '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>', () => restaurar(card));
+  }
+  v.dataset.src = src; v.src = src; v.play().catch(() => {});
   th.classList.add("tocando");
   const selo = th.querySelector(".selo"); if (selo) selo.textContent = parte;
   card.querySelectorAll(".lin").forEach(l => l.classList.toggle("tocando", l.dataset.tocar === parte));
   TOCANDO = card;
 }
 
+function telaCheia(v) {
+  if (v.requestFullscreen) v.requestFullscreen().catch(() => { if (v.webkitEnterFullscreen) v.webkitEnterFullscreen(); });
+  else if (v.webkitRequestFullscreen) v.webkitRequestFullscreen();
+  else if (v.webkitEnterFullscreen) v.webkitEnterFullscreen();
+}
+// enquanto um vídeo está aberto (no cartão, no modal ou em tela cheia) a página NÃO remonta;
+// a atualização fica guardada e entra quando o vídeo fecha
+let PENDENTE = null;
+function videoAberto() {
+  return !!(TOCANDO || document.querySelector(".modal.aberto") || document.fullscreenElement || document.webkitFullscreenElement ||
+    [...document.querySelectorAll("video")].some(v => v.webkitDisplayingFullscreen || (v.webkitPresentationMode && v.webkitPresentationMode !== "inline")));
+}
+function aplicarPendente() {
+  if (!PENDENTE || videoAberto()) return;
+  const t = PENDENTE; PENDENTE = null;
+  const y = window.scrollY; ultimoTexto = t; montar(JSON.parse(t)); window.scrollTo(0, y);
+}
 // modal do vídeo
 const modal = document.getElementById("modal"), vidEl = document.getElementById("vid");
 let voltarFoco = null;
@@ -494,6 +526,7 @@ function fechar() {
   modal.classList.remove("aberto");
   document.body.style.overflow = "";
   if (voltarFoco && voltarFoco.focus) voltarFoco.focus({preventScroll: true});
+  setTimeout(aplicarPendente, 0);
 }
 vidEl.addEventListener("error", () => {
   if (vidEl.getAttribute("src")) document.getElementById("vaviso").textContent = "Não consegui abrir o vídeo. A página precisa estar aberta pelo servidor.py.";
@@ -516,8 +549,7 @@ function carregar() {
     .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.text(); })
     .then(t => {
       if (t === ultimoTexto) return;
-      const modalAberto = document.querySelector(".modal.aberto, .modal[open], dialog[open]");
-      if (modalAberto && ultimoTexto) return; // espera fechar o vídeo
+      if (ultimoTexto && videoAberto()) { PENDENTE = t; return; } // espera fechar o vídeo
       const y = window.scrollY;
       ultimoTexto = t; montar(JSON.parse(t));
       window.scrollTo(0, y);
@@ -527,6 +559,7 @@ function carregar() {
       document.getElementById("main").innerHTML = `<div class="erro">Não consegui ler o dados.json. Confira vírgulas e aspas (ou abra pelo servidor, não pelo arquivo).<code>${esc(err.message)}</code></div>`;
     });
 }
+["fullscreenchange","webkitfullscreenchange"].forEach(n => document.addEventListener(n, () => setTimeout(aplicarPendente, 300)));
 carregar();
 setInterval(carregar, 5000);
 </script>
