@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 18:07 · Lucas (Claude)
+ÚLTIMA SESSÃO passa a ser do Lucas
+
+- responsaveis ÚLTIMA SESSÃO: Matheus → Lucas
+
+## 2026-12-16 18:07 · Lucas (Claude)
 ZUMBIDO Ep08 v2 e Ep09 v3 em análise com vídeo; ÚLTIMA SESSÃO P2 'A Onda' com vídeo; ZUMBIDO passa a ser do Lucas
 
 - novo: ZUMBIDO EP09 em analise
