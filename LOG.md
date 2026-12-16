@@ -2,6 +2,16 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 11:33 · Lucas (Claude)
+GRAVIDADE ZERO P3 'O Cinto' (refeita), P4 'O Topo', P5 'Queda Livre' (final): títulos e capas novas; esperando vozes
+
+- GRAVIDADE ZERO P5: titulo '' → 'Queda Livre'
+- GRAVIDADE ZERO P5: img 'img/gravidade-p2-capa.jpg' → 'img/gravidade-p5.jpg'
+- GRAVIDADE ZERO P4: titulo '' → 'O Topo'
+- GRAVIDADE ZERO P4: img 'img/gravidade-p2-capa.jpg' → 'img/gravidade-p4.jpg'
+- GRAVIDADE ZERO P3: titulo 'Tentar salvar o Juca' → 'O Cinto'
+- GRAVIDADE ZERO P3: img 'img/gravidade-p2-capa.jpg' → 'img/gravidade-p3.jpg'
+
 ## 2026-12-16 11:28 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
