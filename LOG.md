@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 11:57 · Claude
+PONTO CEGO P4 → som: corrigindo 4 camadas de efeito fracas
+
+- PONTO CEGO P5: estado 'renderizando' → 'esperando'
+
 ## 2026-12-16 11:57 · Lucas (Claude)
 PONTO CEGO P4 → som: Parou às 10h18 na conferência do som (4 efeitos fracos); corrigindo e renderizando de novo
 

@@ -1337,7 +1337,7 @@
    "cor": "#FFC21A",
    "img": "img/pontocego-ep03-capa.jpg",
    "estado": "som",
-   "fazendo": "Parou às 10h18 na conferência do som (4 efeitos fracos); corrigindo e renderizando de novo",
+   "fazendo": "corrigindo 4 camadas de efeito fracas",
    "desde": "2026-12-16T11:57"
   },
   {
@@ -1347,9 +1347,9 @@
    "titulo": "KM 417",
    "cor": "#FFC21A",
    "img": "img/pontocego-ep03-capa.jpg",
-   "estado": "renderizando",
-   "fazendo": "24 vozes prontas; som e render na fila",
-   "desde": "2026-12-16T10:17"
+   "estado": "esperando",
+   "fazendo": "Renderiza depois da P4",
+   "desde": "2026-12-16T11:57"
   },
   {
    "secao": "prontos",
@@ -1573,7 +1573,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
