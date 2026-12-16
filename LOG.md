@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 02:18 · Matheus (Claude)
+Nova etapa 4 Agendado (já agendado no publicador do Mac); Pronto para postar = aprovado, ainda sem agendar. A NÉVOA P4 → Agendado; A ÚLTIMA NOITE QUENTE P2 volta para Pronto (vídeo vai para o Mac amanhã)
+
+- A ÚLTIMA NOITE QUENTE P2: agenda '2026-12-16T17:00' → ''
+- A ÚLTIMA NOITE QUENTE P2: nota 'V3.1 aprovada (16/12) · @duardo.odu hoje 17h · legenda: A Última Noite Quente epi:02 #fyp #pov #viralreels · vídeo no PC do Matheus: ultimanoite/out/ultimanoite-ep02-v3-1-instagram.mp4 + ultimanoite-ep02-v3-1-capa.png (precisa chegar ao publicador)' → 'V3.1 aprovada (16/12) · falta agendar: o vídeo ainda está só no PC do Matheus (vai para o Mac em 17/12) · legenda: A Última Noite Quente epi:02 #fyp #pov #viralreels · ultimanoite/out/ultimanoite-ep02-v3-1-instagram.mp4 + ultimanoite-ep02-v3-1-capa.png'
+- A NÉVOA P4: prontos → agendado
+
 ## 2026-12-16 02:11 · Matheus (Claude)
 A ÚLTIMA NOITE QUENTE P2 'O Cinema' aprovada → Pronto para postar, @duardo.odu 16/12 17h
 

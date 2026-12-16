@@ -73,7 +73,7 @@ h2 small{font:400 .6em/1 Anton,Impact,sans-serif;color:var(--red)}
   padding:6px 9px;border-radius:var(--r2);background:var(--s2);border:1px solid var(--ln);color:var(--c,var(--tx2))}
 .corpo .tit+.chip{margin-top:8px}
 .chip svg{flex:none}
-.e-renderizando{--c:var(--amb)} .e-producao{--c:#E9D8D1} .e-refazer{--c:#FF5577} .e-analise{--c:#F4A63A} .e-pronto{--c:var(--ok)} .e-play{--c:#6FE0D6} .e-postado{--c:var(--tx2)}
+.e-renderizando{--c:var(--amb)} .e-producao{--c:#E9D8D1} .e-refazer{--c:#FF5577} .e-analise{--c:#F4A63A} .e-pronto{--c:var(--ok)} .e-agendado{--c:#7FB2FF} .e-play{--c:#6FE0D6} .e-postado{--c:var(--tx2)}
 .e-refazer.chip{border-color:#6E0C20;background:#2a1016}
 .e-renderizando svg{animation:gira 2.4s linear infinite}
 @keyframes gira{to{transform:rotate(360deg)}}
@@ -200,8 +200,9 @@ footer{padding:32px 0 48px;color:var(--tx2);font-size:12px}
 const SECOES = [
   {id: "criado", n: 1, nome: "Criado", curto: "Criado", desc: "Já foi gerado, mas ainda não revisamos nem pedimos nenhum ajuste"},
   {id: "analise", n: 2, nome: "Em análise", curto: "Análise", desc: "Estamos revisando e lapidando: ajustes e melhorias pedidos"},
-  {id: "prontos", n: 3, nome: "Pronto para postar", curto: "Prontos", desc: "Aprovado, com data e hora para sair"},
-  {id: "postadas", n: 4, nome: "Postados", curto: "Postados", desc: "Já está no Instagram"}
+  {id: "prontos", n: 3, nome: "Pronto para postar", curto: "Prontos", desc: "Aprovado e pronto, mas ainda não está agendado no publicador do Mac"},
+  {id: "agendado", n: 4, nome: "Agendado", curto: "Agendado", desc: "Já está agendado no publicador do Mac, com data e hora para sair"},
+  {id: "postadas", n: 5, nome: "Postados", curto: "Postados", desc: "Já está no Instagram"}
 ];
 const IC = {
   criado: '<path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.6 10.8c.7.5 1.1 1.3 1.1 2.2h5c0-.9.4-1.7 1.1-2.2A6 6 0 0012 3z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>',
@@ -218,11 +219,12 @@ const IC = {
   seta: '<path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>',
   pessoa: '<circle cx="12" cy="8.5" r="3.8" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M4.5 20c1.2-3.8 4-5.6 7.5-5.6s6.3 1.8 7.5 5.6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>',
   mais: '<path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>',
+  agendado: '<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>',
   relogio: '<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>'
 };
 const ESTADO = {
   criado: "Criado", renderizando: "Renderizando", producao: "Em produção", refazer: "A refazer",
-  analise: "Revisar vídeo", pronto: "Pronto", play: "No Play", postado: "Postado"
+  analise: "Revisar vídeo", pronto: "Pronto", agendado: "Agendado", play: "No Play", postado: "Postado"
 };
 const svg = (n, px = 14) => `<svg viewBox="0 0 24 24" width="${px}" height="${px}" aria-hidden="true">${IC[n] || ""}</svg>`;
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
@@ -232,6 +234,8 @@ function proxima(it, todos) {
   // Postadas: mostra "P5 pronta" / "P5 em produção" se a série tem item em prontos/produção.
   if (it.proxima) return {txt: it.proxima, cls: /pront/i.test(it.proxima) ? "pr" : "ep"};
   const k = chave(it.serie);
+  const ag = todos.find(o => o.secao === "agendado" && chave(o.serie) === k);
+  if (ag) return {txt: `${ag.parte} agendada`, cls: "pr"};
   const pr = todos.find(o => o.secao === "prontos" && chave(o.serie) === k);
   if (pr) return {txt: `${pr.parte} pronta`, cls: "pr"};
   const an = todos.find(o => o.secao === "analise" && chave(o.serie) === k);
@@ -337,7 +341,7 @@ function montar(d) {
     `<a href="#${s.id}"${i === 0 ? ' class="ativa"' : ""}><i class="nst">${s.n}</i><span class="lg">${s.nome}</span><span class="ct">${s.curto}</span><b>${itens.filter(x => x.secao === s.id).length}</b></a>`).join("");
   document.getElementById("main").innerHTML = SECOES.map(s => {
     const lista = itens.filter(x => x.secao === s.id);
-    if (s.id === "prontos") lista.sort((a, b) => (a.agenda || "9999").localeCompare(b.agenda || "9999"));
+    if (s.id === "prontos" || s.id === "agendado") lista.sort((a, b) => (a.agenda || "9999").localeCompare(b.agenda || "9999"));
     if (s.id === "postadas") lista.sort((a, b) => (b.postado || "").localeCompare(a.postado || ""));
     return `<section id="${s.id}" class="${s.id}"><h2><i class="nst">${s.n}</i>${s.nome}<small>${lista.length}</small></h2>
       ${lista.length ? `<div class="grade">${lista.map(x => cartao(x, itens, todosItens.indexOf(x))).join("")}</div>` : `<p class="vazio">Nada aqui agora.</p>`}</section>`;

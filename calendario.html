@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <!-- Calendário de postagens: lê dados.json → "calendario" (Instagram + agendas do publicador, via plantao/conexoes/calendario.py)
-     e os cartões em "Pronto para postar" que têm "agenda". Horários fixos: 12h, 17h e 19h. -->
+     e os cartões em "Agendado" (ou "Pronto para postar" com "agenda"). Horários fixos: 12h, 17h e 19h. -->
 <style>
 :root{--bg:#0b0809;--s1:#181114;--s2:#22181b;--ln:#3a282d;--tx:#F4ECE8;--tx2:#b8aba6;--red:#EE1844;--sh:#6E0C20;
   --amb:#F4A63A;--ok:#4FD67A;--lu:#F4A63A;--du:#EE1844;--r:14px;--r2:8px}
@@ -103,9 +103,9 @@ function juntar(d) {
   const contas = Object.fromEntries(Object.entries(d.contas || {}).map(([k, v]) => [chave(k), v]));
   const ev = (d.calendario || []).map(c => ({...c}));
   const ja = new Set(ev.map(c => `${c.conta}|${chave(c.serie)}|${c.parte}`));
-  // cartões em "Pronto para postar" com agenda (planejamento feito à mão no painel)
+  // cartões em "Agendado" (e, por compatibilidade, "Pronto para postar" com agenda): planejamento feito à mão no painel
   for (const it of d.itens || []) {
-    if (it.secao !== "prontos" || !it.agenda) continue;
+    if (!["agendado", "prontos"].includes(it.secao) || !it.agenda) continue;
     const cs = it.conta ? [it.conta] : (contas[chave(it.serie)] || ["duardo"]);
     for (const conta of cs) {
       if (ja.has(`${conta}|${chave(it.serie)}|${it.parte}`)) continue;
