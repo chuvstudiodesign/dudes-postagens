@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 11:53 · Lucas (Claude)
+A ÚLTIMA NOITE QUENTE P2: capa refeita no padrão v2
+
+- A ÚLTIMA NOITE QUENTE P2 [duardo]: nota 'V3.1 aprovada · baixada do Drive PARA POSTAR (16/12) · AGENDADO pela API no @duardo.odu: 17/12 às 12h (Play 11h) · capa provisória ampliada da miniatura: trocar pela capa original do Matheus antes do horário' → 'V3.1 aprovada · baixada do Drive PARA POSTAR (16/12) · AGENDADO pela API no @duardo.odu: 17/12 às 12h (Play 11h) · capa refeita no padrão v2 (O CINEMA, azul #69D8F0)'
+- A ÚLTIMA NOITE QUENTE P2 [duardo]: img 'img/ultimanoite-p2-capa-v31.jpg' → 'img/ultimanoite-p2-capa-v4.jpg'
+
 ## 2026-12-16 11:45 · Claude
 GRAVIDADE ZERO P4 → esperando: P4 pronta no 3D; esperando a cota do Gemini para 17 vozes
 

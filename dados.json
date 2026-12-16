@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T11:45",
+ "atualizado": "2026-12-16T11:53",
  "itens": [
   {
    "secao": "criado",
@@ -86,9 +86,9 @@
    "parte": "P2",
    "titulo": "O Cinema",
    "estado": "pronto",
-   "img": "img/ultimanoite-p2-capa-v31.jpg",
+   "img": "img/ultimanoite-p2-capa-v4.jpg",
    "cor": "#6ED6F0",
-   "nota": "V3.1 aprovada · baixada do Drive PARA POSTAR (16/12) · AGENDADO pela API no @duardo.odu: 17/12 às 12h (Play 11h) · capa provisória ampliada da miniatura: trocar pela capa original do Matheus antes do horário",
+   "nota": "V3.1 aprovada · baixada do Drive PARA POSTAR (16/12) · AGENDADO pela API no @duardo.odu: 17/12 às 12h (Play 11h) · capa refeita no padrão v2 (O CINEMA, azul #69D8F0)",
    "agenda": "2026-12-17T12:00",
    "conta": "duardo",
    "video": "/Volumes/PortableSSD/Animation/novas-drive/ultima-noite-quente/drive-1612/ep02.mp4"
@@ -1573,7 +1573,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
