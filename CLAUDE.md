@@ -50,3 +50,9 @@ Nunca edite sem registrar no LOG e nunca deixe alteração sem subir: a outra pe
 
 ## Local (só no Mac do estúdio)
 `python3 servidor.py` abre em http://127.0.0.1:5420 com play do vídeo e botão Finder (usa o campo `video`, caminho do SSD). Online esses botões não aparecem.
+
+## Painel AO VIVO (regra do CEO 16/12)
+Toda sessão atualiza o cartão do episódio no painel a CADA troca de etapa, para o CEO ver em tempo real o que está acontecendo:
+`python3 /Volumes/PortableSSD/Animation/postagens-dudes/status.py "<SÉRIE>" <PARTE> <etapa> "<frase curta>"`
+Etapas: roteiro · vozes · codigo (cena 3D) · som · doublecheck · renderizando · capa · esperando (diga o quê) · criado/analise (entregou; limpa a linha ao vivo).
+Ao entregar: `... analise "" --video <mp4>` (ou `criado` se for a 1ª versão). Nunca deixar o cartão dizendo "renderizando" depois que acabou.
