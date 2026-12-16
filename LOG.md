@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 18:11 · Claude
+GRAVIDADE ZERO P4 → esperando: roteiro e tempos prontos; vozes e render esperando o CEO aprovar a P3
+
+- GRAVIDADE ZERO P4: estado 'roteiro' → 'esperando'
+
 ## 2026-12-16 18:09 · Claude
 GRAVIDADE ZERO P5 → esperando: roteiro e tempos prontos (docs/08, tempos-o5.json); vozes e render esperando o CEO aprovar a P3
 
