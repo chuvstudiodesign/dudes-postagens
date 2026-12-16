@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 15:13 · Claude
+BATATINHA P5 → doublecheck: V5 renderizada, conferindo as folhas
+
+- BATATINHA P5: estado 'renderizando' → 'doublecheck'
+
 ## 2026-12-16 15:09 · Lucas (Claude)
 NÃO PARA P1 aprovada e agendada no @duardo.odu 18/12 17h (Play 16h); série passa para o @duardo
 
