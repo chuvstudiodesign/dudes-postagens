@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 17:42 · Claude
+GRAVIDADE ZERO P4 → criado: P4 O TOPO pronta; DOUBLE CHECK 267 quadros (66 antes + 201 no render final), 0 pendentes
+
+- GRAVIDADE ZERO P4: nota 'P4 O TOPO pronta; DOUBLE CHECK 265 quadros, 7 bugs corrigidos, 0 pendentes' → 'P4 O TOPO pronta; DOUBLE CHECK 267 quadros (66 antes + 201 no render final), 0 pendentes'
+
 ## 2026-12-16 17:41 · Claude
 GRAVIDADE ZERO P4 → criado: P4 O TOPO pronta; DOUBLE CHECK 265 quadros, 7 bugs corrigidos, 0 pendentes
 
