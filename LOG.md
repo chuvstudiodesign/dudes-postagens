@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 09:59 · Claude
+NÃO PARA P1 → vozes: Gerando as vozes do Igor, da Mel e do Seu Juvenal
+
+- NÃO PARA P1: estado 'roteiro' → 'vozes'
+
 ## 2026-12-16 09:59 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 

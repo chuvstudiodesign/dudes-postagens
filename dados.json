@@ -1380,9 +1380,9 @@
    "titulo": "",
    "cor": "#EE1844",
    "img": "",
-   "estado": "roteiro",
-   "fazendo": "Lendo a referência e escrevendo a premissa",
-   "desde": "2026-12-16T09:57"
+   "estado": "vozes",
+   "fazendo": "Gerando as vozes do Igor, da Mel e do Seu Juvenal",
+   "desde": "2026-12-16T09:59"
   }
  ],
  "responsaveis": {
@@ -1543,7 +1543,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
