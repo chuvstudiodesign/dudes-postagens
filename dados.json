@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T14:32",
+ "atualizado": "2026-12-16T14:36",
  "itens": [
   {
    "secao": "criado",
@@ -1386,9 +1386,11 @@
    "titulo": "MEIO-DIA",
    "cor": "#EE1844",
    "img": "",
-   "estado": "criado",
+   "estado": "roteiro",
    "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep01-v1.mp4",
-   "nota": "Ep01 MEIO-DIA v1 · DOUBLE CHECK ok · escolha MEL NAS COSTAS × PULAR NO ESTRADO"
+   "nota": "Ep01 MEIO-DIA v1 · DOUBLE CHECK ok · escolha MEL NAS COSTAS × PULAR NO ESTRADO",
+   "fazendo": "v2: final novo — Kombi do Juvenal passa boiando no rio e o poste tomba virando ponte faiscando: PULAR NA KOMBI × CORRER PELO POSTE",
+   "desde": "2026-12-16T14:36"
   },
   {
    "secao": "criado",

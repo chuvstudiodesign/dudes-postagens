@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 14:36 · Claude
+NÃO PARA P1 → roteiro: v2: final novo — Kombi do Juvenal passa boiando no rio e o poste tomba virando ponte faiscando: PULAR NA KOMBI × CORRER PELO POSTE
+
+- NÃO PARA P1: estado 'criado' → 'roteiro'
+
 ## 2026-12-16 14:32 · Claude
 BATATINHA P5 → codigo: V5: montanhas e céu caprichados, poucas árvores detalhadas
 
