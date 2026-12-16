@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 18:55 · Claude
+GRAVIDADE ZERO P3 → som: A BORDA: mix 360° (carro, piscadas, gôndola caindo) pronta
+
+- GRAVIDADE ZERO P3: estado 'doublecheck' → 'som'
+
 ## 2026-12-16 18:49 · Lucas (Claude)
 ÚLTIMA SESSÃO P2 'O Desabamento' v3 com vídeo no painel
 
