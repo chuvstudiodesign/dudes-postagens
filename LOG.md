@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 15:23 · Claude
+MIGALHA P6 → analise: V7 · mais dinâmica (1:23)
+
+- MIGALHA P6: estado 'renderizando' → 'analise'
+- MIGALHA P6: nota 'V6 · cabeça reta' → 'V7 · mais dinâmica (1:23)'
+
 ## 2026-12-16 15:17 · Claude
 GRAVIDADE ZERO P5 → esperando: P5 pronta no 3D; esperando a cota do Gemini para 1 vozes
 
