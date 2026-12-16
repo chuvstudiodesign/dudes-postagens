@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 00:46 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- novo: BATATINHA P2 em criado
+
 ## 2026-12-16 00:46 · Matheus (Claude)
 Capas no padrão v2 (kit) nos 15 episódios do PC do Matheus; ROCINHA P3 (V6) e A ÚLTIMA NOITE QUENTE P2 (V3.1) renderizando
 
