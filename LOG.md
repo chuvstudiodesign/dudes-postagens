@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 00:49 · Matheus (Claude)
+A ÚLTIMA NOITE QUENTE P2: título da V3 (Lá Embaixo) e capa corrigida
+
+- A ÚLTIMA NOITE QUENTE P2: titulo 'Ele Ficou Lá Fora' → 'Lá Embaixo'
+- A ÚLTIMA NOITE QUENTE P2: nota 'V3.1 renderizando (V3 pronta) · PC do Matheus: ultimanoite/out/ultimanoite-ep02-v3-instagram.mp4 · capa padrão v2 (título na capa: LÁ FORA)' → 'V3.1 renderizando (V3 pronta) · PC do Matheus: ultimanoite/out/ultimanoite-ep02-v3-instagram.mp4 · capa padrão v2 (título na capa: LÁ EMBAIXO)'
+
 ## 2026-12-16 00:46 · Lucas (Claude)
 BATATINHA P2 v2 'Cair Não Era Morrer' na etapa 1 Criado (miniatura) + calendário sincronizado
 

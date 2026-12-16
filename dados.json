@@ -11,7 +11,7 @@
   "conta: em quais Instagrams a série sai vem de 'contas' (lucas = @lucas.inmotions, duardo = @duardo.odu). Um item com 'conta' próprio só aparece naquela conta (ex.: PLANTÃO, que no @lucas.inmotions está na P3 e no @duardo.odu na P14).",
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta."
  ],
- "atualizado": "2026-12-16T00:46",
+ "atualizado": "2026-12-16T00:49",
  "itens": [
   {
    "secao": "criado",
@@ -103,11 +103,11 @@
    "secao": "analise",
    "serie": "A ÚLTIMA NOITE QUENTE",
    "parte": "P2",
-   "titulo": "Ele Ficou Lá Fora",
+   "titulo": "Lá Embaixo",
    "estado": "renderizando",
    "img": "img/ultimanoite-p2-capa-v2.jpg",
    "cor": "#6ED6F0",
-   "nota": "V3.1 renderizando (V3 pronta) · PC do Matheus: ultimanoite/out/ultimanoite-ep02-v3-instagram.mp4 · capa padrão v2 (título na capa: LÁ FORA)"
+   "nota": "V3.1 renderizando (V3 pronta) · PC do Matheus: ultimanoite/out/ultimanoite-ep02-v3-instagram.mp4 · capa padrão v2 (título na capa: LÁ EMBAIXO)"
   },
   {
    "secao": "criado",
@@ -1397,7 +1397,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Matheus (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
