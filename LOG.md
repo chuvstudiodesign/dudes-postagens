@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 17:44 · Claude
+ZUMBIDO EP08 → renderizando: refeito final: Ep08 v2 + Ep09 v3 com todas as vozes
+
+- ZUMBIDO EP08: estado 'esperando' → 'renderizando'
+
 ## 2026-12-16 17:42 · Claude
 GRAVIDADE ZERO P4 → criado: P4 O TOPO pronta; DOUBLE CHECK 267 quadros (66 antes + 201 no render final), 0 pendentes
 
