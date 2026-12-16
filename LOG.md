@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 18:18 · Claude
+GRAVIDADE ZERO P3 → vozes: P3 A BORDA: vozes saindo (roteiro novo ÓRBITA); depois cena 3D na roda-gigante
+
+- GRAVIDADE ZERO P3: estado 'roteiro' → 'vozes'
+
 ## 2026-12-16 18:17 · Claude
 A NÉVOA P6 → renderizando: Render final em andamento
 
