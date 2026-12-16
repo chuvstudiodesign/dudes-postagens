@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T15:23",
+ "atualizado": "2026-12-16T15:25",
  "itens": [
   {
    "secao": "criado",
@@ -371,17 +371,17 @@
    "conta": "lucas"
   },
   {
-   "secao": "analise",
+   "secao": "prontos",
    "serie": "BATATINHA",
    "parte": "P5",
    "titulo": "Lá Fora",
-   "estado": "esperando",
-   "img": "img/batatinha-p5.jpg",
+   "estado": "pronto",
+   "img": "img/batatinha-p5-v3.jpg",
    "cor": "#6BFF4F",
-   "nota": "V5 · serra, céu e árvores caprichados",
-   "video": "/Volumes/PortableSSD/Animation/batatinha/batatinha/out/batatinha-ep05-v5.mp4",
-   "fazendo": "V5 aprovada · agendada 18/12 19h (@lucas.inmotions)",
-   "desde": "2026-12-16T15:23"
+   "nota": "V5 aprovada · AGENDADO pela API no @lucas.inmotions: 18/12 às 19h (legenda: Batatinha Epi: 05 #fyp #pov #viralreels)",
+   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep05-v5.mp4",
+   "agenda": "2026-12-18T19:00",
+   "conta": "lucas"
   },
   {
    "secao": "prontos",
@@ -1592,7 +1592,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",

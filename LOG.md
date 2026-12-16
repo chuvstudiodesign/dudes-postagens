@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 15:25 · Lucas (Claude)
+BATATINHA P5 v5 aprovada e agendada 18/12 19h (capa nova)
+
+- novo: BATATINHA P5 [lucas] em prontos
+- saiu: BATATINHA P5 (estava em analise)
+
 ## 2026-12-16 15:23 · Claude
 BATATINHA P5 → esperando: V5 aprovada · agendada 18/12 19h (@lucas.inmotions)
 
