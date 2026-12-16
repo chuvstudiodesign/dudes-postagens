@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 15:08 · Claude
+GRAVIDADE ZERO P4 → esperando: P4 pronta no 3D; esperando a cota do Gemini para 5 vozes
+
+- (sem mudança nos itens; só texto ou ordem)
+
+## 2026-12-16 15:08 · Claude
 MIGALHA P6 → renderizando: V7 · ~1:23, picada e final novos
 
 - MIGALHA P6: estado 'doublecheck' → 'renderizando'
