@@ -1608,7 +1608,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
@@ -2227,6 +2227,18 @@
    "origem": "agenda",
    "id": "furacao-p03",
    "img": "img/cal-furacao-p03.jpg"
+  },
+  {
+   "quando": "2026-12-20T12:00",
+   "conta": "lucas",
+   "serie": "MIGALHA",
+   "parte": "P6",
+   "titulo": "A Colônia",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "migalha-p06",
+   "img": "img/cal-migalha-p06.jpg"
   },
   {
    "quando": "2026-12-20T17:00",
