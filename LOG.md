@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 16:49 · Lucas (Claude)
+NÃO PARA P1 @duardo: 18/12 17h → 18/12 19h
+
+- NÃO PARA P1 [duardo]: agenda '2026-12-18T17:00' → '2026-12-18T19:00'
+
 ## 2026-12-16 16:45 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 

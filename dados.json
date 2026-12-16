@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T16:45",
+ "atualizado": "2026-12-16T16:49",
  "itens": [
   {
    "secao": "criado",
@@ -1409,7 +1409,7 @@
    "estado": "pronto",
    "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep01-v2.mp4",
    "nota": "V2 aprovada (16/12): personagens no estilo RAIZ, 56 s, PULAR NA KOMBI × CORRER PELO POSTE · AGENDADO pela API no @duardo.odu: 18/12 às 17h · Play 16h",
-   "agenda": "2026-12-18T17:00",
+   "agenda": "2026-12-18T19:00",
    "conta": "duardo"
   },
   {
@@ -1676,7 +1676,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
