@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 11:57 · Lucas (Claude)
+PONTO CEGO P4 → som: Parou às 10h18 na conferência do som (4 efeitos fracos); corrigindo e renderizando de novo
+
+- PONTO CEGO P4: estado 'renderizando' → 'som'
+
 ## 2026-12-16 11:56 · Claude
 GRAVIDADE ZERO P5 → esperando: P5 pronta no 3D; esperando a cota do Gemini para 19 vozes
 
