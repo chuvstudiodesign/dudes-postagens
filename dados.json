@@ -1573,7 +1573,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
@@ -2003,6 +2003,17 @@
    "link": null,
    "origem": "agenda",
    "id": "batatinha-p02"
+  },
+  {
+   "quando": "2026-12-17T12:00",
+   "conta": "duardo",
+   "serie": "A ÚLTIMA NOITE QUENTE",
+   "parte": "P2",
+   "titulo": "O Cinema",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "noitequente-p02"
   },
   {
    "quando": "2026-12-17T12:00",
