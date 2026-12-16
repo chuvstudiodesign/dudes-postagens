@@ -2,6 +2,16 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 09:44 · Lucas (Claude)
+BATATINHA P3 v4, P4 v4 e MIGALHA P6 em Em análise
+
+- BATATINHA P3: criado → analise
+- BATATINHA P3: nota 'V3 · continua de APITAR' → 'V4 · continua de APITAR'
+- MIGALHA P6: criado → analise
+- MIGALHA P6: nota 'V2 · FINAL da série · VOCÊ VENCEU + pista + TEMPORADA 2? · DOUBLE CHECK em andamento' → 'V2 · V3 em produção: cabeça do gigante reta (CEO 16/12) · FINAL da série com TEMPORADA 2?'
+- BATATINHA P4: criado → analise
+- BATATINHA P4: nota 'V3 · continua de GIRAR ATÉ O FIM · escolha SAIR PRO RIO × FICAR E SOLTAR O BIEL' → 'V4 · continua de GIRAR ATÉ O FIM · escolha SAIR PRO RIO × FICAR E SOLTAR O BIEL'
+
 ## 2026-12-16 09:43 · Lucas (Claude)
 Aba Agendado removida: Pronto para postar = agendado; A ÚLTIMA NOITE QUENTE P2 (sem agenda) volta para Em análise
 

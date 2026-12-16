@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T09:43",
+ "atualizado": "2026-12-16T09:44",
  "itens": [
   {
    "secao": "criado",
@@ -234,14 +234,14 @@
    "conta": "lucas"
   },
   {
-   "secao": "criado",
+   "secao": "analise",
    "serie": "MIGALHA",
    "parte": "P6",
    "titulo": "A Colônia",
-   "estado": "criado",
+   "estado": "producao",
    "img": "img/migalha-p6.jpg",
    "cor": "#FFB627",
-   "nota": "V2 · FINAL da série · VOCÊ VENCEU + pista + TEMPORADA 2? · DOUBLE CHECK em andamento",
+   "nota": "V2 · V3 em produção: cabeça do gigante reta (CEO 16/12) · FINAL da série com TEMPORADA 2?",
    "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep06-v2.mp4"
   },
   {
@@ -256,26 +256,26 @@
    "video": "/Volumes/PortableSSD/Animation/gelo/out/alto-falante-ep02-a-rua-vai-fechar-v1.mp4"
   },
   {
-   "secao": "criado",
+   "secao": "analise",
    "serie": "BATATINHA",
    "parte": "P3",
    "titulo": "Vinte Segundos",
-   "estado": "criado",
+   "estado": "analise",
    "img": "img/batatinha-p3.jpg",
    "cor": "#6BFF4F",
-   "nota": "V3 · continua de APITAR",
-   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep03-v3.mp4"
+   "nota": "V4 · continua de APITAR",
+   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep03-v4.mp4"
   },
   {
-   "secao": "criado",
+   "secao": "analise",
    "serie": "BATATINHA",
    "parte": "P4",
    "titulo": "O Cano",
-   "estado": "criado",
+   "estado": "analise",
    "img": "img/batatinha-p4.jpg",
    "cor": "#6BFF4F",
-   "nota": "V3 · continua de GIRAR ATÉ O FIM · escolha SAIR PRO RIO × FICAR E SOLTAR O BIEL",
-   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep04-v3.mp4"
+   "nota": "V4 · continua de GIRAR ATÉ O FIM · escolha SAIR PRO RIO × FICAR E SOLTAR O BIEL",
+   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep04-v4.mp4"
   },
   {
    "secao": "criado",
