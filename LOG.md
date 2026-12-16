@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 18:13 · Claude
+A NÉVOA P5 → som: Vozes prontas, mixando o som
+
+- A NÉVOA P5: estado 'vozes' → 'som'
+
 ## 2026-12-16 18:12 · Claude
 GRAVIDADE ZERO P3 → roteiro: P3 A BORDA: roteiro do arco ÓRBITA, falas e tempos
 
