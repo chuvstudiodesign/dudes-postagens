@@ -1576,7 +1576,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
@@ -1962,8 +1962,8 @@
    "serie": "MIGALHA",
    "parte": "P5",
    "titulo": "O Túnel Velho",
-   "status": "erro",
-   "link": null,
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DhA5T9gvy8f/",
    "origem": "agenda",
    "id": "migalha-p05",
    "img": "img/cal-migalha-p05.jpg"
