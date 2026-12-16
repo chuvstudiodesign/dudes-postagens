@@ -1427,11 +1427,11 @@
    "titulo": "QUEDA LIVRE",
    "cor": "#46C4FF",
    "img": "img/gravidade-p5.jpg",
-   "estado": "codigo",
+   "estado": "esperando",
    "video": "/Volumes/PortableSSD/Animation/parque/out/gravidade-p5-leve.mp4",
    "nota": "P5 QUEDA LIVRE (final) pronta: VOCÊ VENCEU + pista + TEMPORADA 2?; DOUBLE CHECK 254 quadros (58 antes + 196 no render final), 0 pendentes",
-   "fazendo": "roteiro novo ÓRBITA pronto (docs/08-arco-orbita.md); montando cena nova",
-   "desde": "2026-12-16T18:08"
+   "fazendo": "roteiro e tempos prontos (docs/08, tempos-o5.json); vozes e render esperando o CEO aprovar a P3",
+   "desde": "2026-12-16T18:09"
   },
   {
    "secao": "prontos",
