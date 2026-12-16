@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T14:46",
+ "atualizado": "2026-12-16T14:47",
  "itens": [
   {
    "secao": "criado",
@@ -135,14 +135,16 @@
    "nota": "No Instagram 16/12 12:05 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhA4gd9Myvc/)"
   },
   {
-   "secao": "analise",
+   "secao": "prontos",
    "serie": "OLHO DO FURACÃO",
    "parte": "P3",
    "titulo": "O Olho",
-   "estado": "analise",
-   "img": "img/furacao-p3-capa-v3.jpg",
+   "estado": "pronto",
+   "img": "img/furacao-p3-capa-v4.jpg",
    "cor": "#3FB8B0",
-   "nota": "V3.1 pronta (16/12, 02:20): lado de fora refeito · PC do Matheus: furacao/out/furacao-ep03-v3.1.mp4 · capa padrão: furacao/out/capa-ep03-v3-padrao.jpg"
+   "nota": "V3.1 do Drive PARA POSTAR (16/12) · capa padrão v2 \"O OLHO\" · AGENDADO NOS DOIS (@lucas.inmotions 18h55 e @duardo.odu 19h) em 19/12 · Play 18h · escolha VOCÊ VAI COM A LIS × NINGUÉM SE SEPARA",
+   "agenda": "2026-12-19T19:00",
+   "video": "/Volumes/PortableSSD/Animation/novas-drive/furacao/drive-1612/ep03.mp4"
   },
   {
    "secao": "prontos",
@@ -1415,6 +1417,19 @@
    "estado": "esperando",
    "fazendo": "P5 pronta no 3D; esperando a cota do Gemini para 5 vozes",
    "desde": "2026-12-16T14:29"
+  },
+  {
+   "secao": "prontos",
+   "estado": "pronto",
+   "serie": "OLHO DO FURACÃO",
+   "parte": "P2",
+   "titulo": "O Porão",
+   "cor": "#3FB8B0",
+   "img": "img/furacao-p2-capa.jpg",
+   "conta": "lucas",
+   "agenda": "2026-12-19T12:00",
+   "video": "/Volumes/PortableSSD/Animation/furacao/out/olho-do-furacao-ep02.mp4",
+   "nota": "Só no @lucas.inmotions (no @duardo já saiu em 08/12) · AGENDADO 19/12 12h (sai 11h55) · antes da P3"
   }
  ],
  "responsaveis": {
@@ -1579,7 +1594,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",

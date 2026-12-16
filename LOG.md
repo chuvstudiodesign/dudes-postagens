@@ -2,6 +2,15 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 14:47 · Lucas (Claude)
+OLHO DO FURACÃO: P2 no @lucas 19/12 12h; P3 nos dois 19/12 19h (Play 18h), capa nova
+
+- novo: OLHO DO FURACÃO P2 [lucas] em prontos
+- OLHO DO FURACÃO P3: analise → prontos
+- OLHO DO FURACÃO P3: agenda '' → '2026-12-19T19:00'
+- OLHO DO FURACÃO P3: nota 'V3.1 pronta (16/12, 02:20): lado de fora refeito · PC do Matheus: furacao/out/furacao-ep03-v3.1.mp4 · capa padrão: furacao/out/capa-ep03-v3-padrao.jpg' → 'V3.1 do Drive PARA POSTAR (16/12) · capa padrão v2 "O OLHO" · AGENDADO NOS DOIS (@lucas.inmotions 18h55 e @duardo.odu 19h) em 19/12 · Play 18h · escolha VOCÊ VAI COM A LIS × NINGUÉM SE SEPARA'
+- OLHO DO FURACÃO P3: img 'img/furacao-p3-capa-v3.jpg' → 'img/furacao-p3-capa-v4.jpg'
+
 ## 2026-12-16 14:46 · Claude
 NÃO PARA P1 → doublecheck: v2: double check do rascunho
 
