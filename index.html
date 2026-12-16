@@ -167,6 +167,9 @@ footer{padding:32px 0 48px;color:var(--tx2);font-size:12px}
   background:rgba(11,8,9,.8);border:2px solid var(--red);color:#fff;cursor:pointer;padding:0}
 .vbt:hover,.vbt:focus-visible{background:var(--red);outline:none}
 .vbt.cheia{right:48px}.vbt.sair{right:8px}
+/* tela cheia: vídeo inteiro em 9:16, sem cortar (fundo preto dos lados) */
+.th video:fullscreen{object-fit:contain!important;width:100%;height:100%;background:#000}
+.th video:-webkit-full-screen{object-fit:contain!important;width:100%;height:100%;background:#000}
 .corpo .eps{margin-top:10px}
 /* contas */
 .contas{display:flex;gap:8px;padding:0 0 10px}
