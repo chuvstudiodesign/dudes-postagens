@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 14:55 · Claude
+NÃO PARA P1 → criado: v2 56 s: personagens molde RAIZ, final novo PULAR NA KOMBI × CORRER PELO POSTE; capa naopara-p01-v2.jpg
+
+- NÃO PARA P1: estado 'capa' → 'criado'
+- NÃO PARA P1: nota 'Ep01 MEIO-DIA v1 · DOUBLE CHECK ok · escolha MEL NAS COSTAS × PULAR NO ESTRADO' → 'v2 56 s: personagens molde RAIZ, final novo PULAR NA KOMBI × CORRER PELO POSTE; capa naopara-p01-v2.jpg'
+
 ## 2026-12-16 14:54 · Claude
 NÃO PARA P1 → capa: v2: capa MEIO-DIA com a Mel no molde RAIZ
 
