@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 14:47 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-16 14:47 · Lucas (Claude)
 OLHO DO FURACÃO: P2 no @lucas 19/12 12h; P3 nos dois 19/12 19h (Play 18h), capa nova
 

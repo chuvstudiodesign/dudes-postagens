@@ -1594,7 +1594,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
@@ -2143,6 +2143,18 @@
    "img": "img/cal-plantao-p08.jpg"
   },
   {
+   "quando": "2026-12-19T12:00",
+   "conta": "lucas",
+   "serie": "OLHO DO FURACÃO",
+   "parte": "P2",
+   "titulo": "O Porão",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "furacao-p02",
+   "img": "img/cal-furacao-p02.jpg"
+  },
+  {
    "quando": "2026-12-19T17:00",
    "conta": "lucas",
    "serie": "PLANTÃO",
@@ -2153,6 +2165,30 @@
    "origem": "agenda",
    "id": "plantao-p09",
    "img": "img/cal-plantao-p09.jpg"
+  },
+  {
+   "quando": "2026-12-19T19:00",
+   "conta": "duardo",
+   "serie": "OLHO DO FURACÃO",
+   "parte": "P3",
+   "titulo": "O Olho",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "furacao-p03",
+   "img": "img/cal-furacao-p03.jpg"
+  },
+  {
+   "quando": "2026-12-19T19:00",
+   "conta": "lucas",
+   "serie": "OLHO DO FURACÃO",
+   "parte": "P3",
+   "titulo": "O Olho",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "furacao-p03",
+   "img": "img/cal-furacao-p03.jpg"
   },
   {
    "quando": "2026-12-20T17:00",
