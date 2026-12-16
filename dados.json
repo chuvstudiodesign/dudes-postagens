@@ -1491,30 +1491,41 @@
    "desde": "2026-12-16T18:07"
   },
   {
-   "secao": "criado",
+   "secao": "analise",
    "serie": "ZUMBIDO",
    "parte": "EP08",
-   "titulo": "",
+   "titulo": "O Rádio",
    "cor": "#E8323C",
-   "img": "img/zumbido-ep07-capa.jpg",
-   "estado": "esperando",
-   "fazendo": "refeito FINAL entregue: Ep08 v2 + Ep09 v3 (aguardando ok do CEO)",
-   "desde": "2026-12-16T17:49"
+   "img": "img/zumbido-ep08-capa.jpg",
+   "estado": "analise",
+   "video": "/Volumes/PortableSSD/Animation/zumbido/out/zumbido-ep08-v2.mp4",
+   "nota": "v2 refeito 16/12: cópias imitando vocês; esperando ok do CEO"
+  },
+  {
+   "secao": "analise",
+   "serie": "ZUMBIDO",
+   "parte": "EP09",
+   "titulo": "O Sol",
+   "cor": "#E8323C",
+   "img": "img/zumbido-ep09-capa.jpg",
+   "estado": "analise",
+   "video": "/Volumes/PortableSSD/Animation/zumbido/out/zumbido-ep09-v3.mp4",
+   "nota": "v3 FINAL refeito 16/12; esperando ok do CEO"
   },
   {
    "secao": "criado",
    "serie": "ÚLTIMA SESSÃO",
    "parte": "P2",
-   "titulo": "",
+   "titulo": "A Onda",
    "cor": "#D9483B",
    "img": "img/ultima-capa.jpg",
-   "estado": "esperando",
-   "fazendo": "Ep02 A Onda v1 pronto, esperando ok do CEO",
-   "desde": "2026-12-16T17:26"
+   "estado": "analise",
+   "video": "/Volumes/PortableSSD/Animation/cinema/out/ultima-sessao-ep02-a-onda-v1.mp4",
+   "nota": "v1 16/12: ENTRAR NA PORTA × SUBIR A ESCADA; esperando ok do CEO"
   }
  ],
  "responsaveis": {
-  "ZUMBIDO": "Matheus",
+  "ZUMBIDO": "Lucas",
   "ALTO-FALANTE": "Matheus",
   "BOIA": "Matheus",
   "GRAVIDADE ZERO": "Lucas",
@@ -1675,7 +1686,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",

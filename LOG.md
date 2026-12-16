@@ -2,6 +2,19 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 18:07 · Lucas (Claude)
+ZUMBIDO Ep08 v2 e Ep09 v3 em análise com vídeo; ÚLTIMA SESSÃO P2 'A Onda' com vídeo; ZUMBIDO passa a ser do Lucas
+
+- novo: ZUMBIDO EP09 em analise
+- ZUMBIDO EP08: criado → analise
+- ZUMBIDO EP08: titulo '' → 'O Rádio'
+- ZUMBIDO EP08: nota '' → 'v2 refeito 16/12: cópias imitando vocês; esperando ok do CEO'
+- ZUMBIDO EP08: img 'img/zumbido-ep07-capa.jpg' → 'img/zumbido-ep08-capa.jpg'
+- ÚLTIMA SESSÃO P2: titulo '' → 'A Onda'
+- ÚLTIMA SESSÃO P2: estado 'esperando' → 'analise'
+- ÚLTIMA SESSÃO P2: nota '' → 'v1 16/12: ENTRAR NA PORTA × SUBIR A ESCADA; esperando ok do CEO'
+- responsaveis ZUMBIDO: Matheus → Lucas
+
 ## 2026-12-16 18:07 · Claude
 A NÉVOA P6 → esperando: Imagem, som e capa prontos; faltam vozes (1ª chave não serve para voz; rodada das 5h05 armada)
 
