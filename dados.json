@@ -1377,12 +1377,12 @@
    "secao": "criado",
    "serie": "NÃO PARA",
    "parte": "P1",
-   "titulo": "",
+   "titulo": "MEIO-DIA",
    "cor": "#EE1844",
    "img": "",
-   "estado": "doublecheck",
-   "fazendo": "Double check pós-render",
-   "desde": "2026-12-16T10:32"
+   "estado": "criado",
+   "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep01-v1.mp4",
+   "nota": "Ep01 MEIO-DIA v1 · DOUBLE CHECK ok · escolha MEL NAS COSTAS × PULAR NO ESTRADO"
   },
   {
    "secao": "criado",
@@ -1432,7 +1432,8 @@
   "O CÉU VIROU CINZAS": "Matheus",
   "O ÚLTIMO ANDAR": "Matheus",
   "MARÉ ZERO": "Matheus",
-  "RAIZ": "Lucas"
+  "RAIZ": "Lucas",
+  "NÃO PARA": "Lucas"
  },
  "contas": {
   "MIGALHA": [
@@ -1552,6 +1553,9 @@
   ],
   "MARÉ ZERO": [
    "duardo"
+  ],
+  "NÃO PARA": [
+   "lucas"
   ]
  },
  "atualizado_por": "Claude",

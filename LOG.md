@@ -3,6 +3,15 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 10:32 · Claude
+NÃO PARA P1 → criado: Ep01 MEIO-DIA v1 · DOUBLE CHECK ok · escolha MEL NAS COSTAS × PULAR NO ESTRADO
+
+- NÃO PARA P1: titulo '' → 'MEIO-DIA'
+- NÃO PARA P1: estado 'doublecheck' → 'criado'
+- NÃO PARA P1: nota '' → 'Ep01 MEIO-DIA v1 · DOUBLE CHECK ok · escolha MEL NAS COSTAS × PULAR NO ESTRADO'
+- contas NÃO PARA: None → ['lucas']
+- responsaveis NÃO PARA: None → Lucas
+
+## 2026-12-16 10:32 · Claude
 NÃO PARA P1 → doublecheck: Double check pós-render
 
 - NÃO PARA P1: estado 'capa' → 'doublecheck'
