@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 10:12 · Claude
+PONTO CEGO P4 → vozes: gerando as vozes que faltavam (Dona Cema)
+
+- PONTO CEGO P4: estado 'esperando' → 'vozes'
+
 ## 2026-12-16 10:11 · Claude
 ALTO-FALANTE P2 → analise: V2 · carro e rua refeitos
 
