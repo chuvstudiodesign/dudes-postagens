@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 11:16 · Claude
+GRAVIDADE ZERO P4 → esperando: P4 O TOPO pronta (3D, som, capa); faltam as vozes — o script renderiza sozinho depois da P3 quando a cota do Gemini voltar
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-16 11:15 · Claude
 GRAVIDADE ZERO P5 → esperando: P5 pronta no 3D; esperando a cota do Gemini para 25 vozes
 
