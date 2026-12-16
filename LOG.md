@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 12:51 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-16 12:51 · Lucas (Claude)
 PONTO CEGO P4 (17/12 19h) e P5 final (18/12 12h) aprovados e agendados no @duardo.odu; Play 1 h antes
 

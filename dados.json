@@ -1574,7 +1574,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
@@ -2064,6 +2064,18 @@
   },
   {
    "quando": "2026-12-17T19:00",
+   "conta": "duardo",
+   "serie": "PONTO CEGO",
+   "parte": "P4",
+   "titulo": "O Mural",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "pontocego-p04",
+   "img": "img/cal-pontocego-p04.jpg"
+  },
+  {
+   "quando": "2026-12-17T19:00",
    "conta": "lucas",
    "serie": "BATATINHA",
    "parte": "P4",
@@ -2073,6 +2085,18 @@
    "origem": "agenda",
    "id": "batatinha-p04",
    "img": "img/cal-batatinha-p04.jpg"
+  },
+  {
+   "quando": "2026-12-18T12:00",
+   "conta": "duardo",
+   "serie": "PONTO CEGO",
+   "parte": "P5",
+   "titulo": "KM 417",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "pontocego-p05",
+   "img": "img/cal-pontocego-p05.jpg"
   },
   {
    "quando": "2026-12-18T12:00",
