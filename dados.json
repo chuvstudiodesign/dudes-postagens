@@ -11,7 +11,7 @@
   "conta: em quais Instagrams a série sai vem de 'contas' (lucas = @lucas.inmotions, duardo = @duardo.odu). Um item com 'conta' próprio só aparece naquela conta (ex.: PLANTÃO, que no @lucas.inmotions está na P3 e no @duardo.odu na P14).",
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta."
  ],
- "atualizado": "2026-12-16T01:35",
+ "atualizado": "2026-12-16T01:36",
  "itens": [
   {
    "secao": "criado",
@@ -84,30 +84,30 @@
    "serie": "OLHO DO FURACÃO",
    "parte": "P3",
    "titulo": "O Olho",
-   "estado": "analise",
+   "estado": "renderizando",
    "img": "img/furacao-p3-capa-v2.jpg",
    "cor": "#3FB8B0",
-   "nota": "V2 · PC do Matheus: furacao/out/furacao-ep03-v2.mp4 · capa padrão v2 (título na capa: O OLHO)"
+   "nota": "V3 renderizando (16/12) · PC do Matheus: furacao/out/furacao-ep03-v3.mp4 · capa padrão v2 (título na capa: O OLHO)"
   },
   {
    "secao": "analise",
    "serie": "ROCINHA",
    "parte": "P3",
    "titulo": "Fuga",
-   "estado": "renderizando",
+   "estado": "analise",
    "img": "img/rocinha-p3-capa-v2.jpg",
    "cor": "#FF6B2C",
-   "nota": "V6 renderizando (V5 pronta) · escolha ESQUERDA VIDIGAL × DIREITA GÁVEA · PC do Matheus: rocinha/out/rocinha-ep03-fuga-v5-INSTAGRAM.mp4 · capa padrão v2 (título na capa: FUGA)"
+   "nota": "V6 pronta (16/12) · escolha ESQUERDA VIDIGAL × DIREITA GÁVEA · PC do Matheus: rocinha/out/rocinha-ep03-fuga-v6-INSTAGRAM.mp4 · capa padrão v2 (título na capa: FUGA)"
   },
   {
    "secao": "analise",
    "serie": "A ÚLTIMA NOITE QUENTE",
    "parte": "P2",
    "titulo": "Lá Embaixo",
-   "estado": "renderizando",
+   "estado": "analise",
    "img": "img/ultimanoite-p2-capa-v2.jpg",
    "cor": "#6ED6F0",
-   "nota": "V3.1 renderizando (V3 pronta) · PC do Matheus: ultimanoite/out/ultimanoite-ep02-v3-instagram.mp4 · capa padrão v2 (título na capa: LÁ EMBAIXO)"
+   "nota": "V3.1 pronta (16/12) · PC do Matheus: ultimanoite/out/ultimanoite-ep02-v3-1-instagram.mp4 · capa padrão v2 (título na capa: LÁ EMBAIXO)"
   },
   {
    "secao": "criado",
@@ -183,11 +183,11 @@
    "secao": "criado",
    "serie": "FLORESTA",
    "parte": "P1",
-   "titulo": "Ele Copia Seus Passos",
-   "estado": "criado",
+   "titulo": "A Caverna",
+   "estado": "renderizando",
    "img": "img/floresta-p1-capa-v2.jpg",
    "cor": "#FFA31A",
-   "nota": "Série nova · PC do Matheus: passos/out/floresta-ep01-v4.mp4 · capa padrão v2 (título na capa: SEUS PASSOS)"
+   "nota": "V5 \"A Caverna\" renderizando (16/12): roteiro novo · escolha ENTRAR NA CAVERNA × CONFIAR NO HOMEM · capa no padrão v2 a refazer com o título novo · PC do Matheus: passos/out/floresta-ep01-a-caverna.mp4"
   },
   {
    "secao": "criado",
@@ -377,9 +377,9 @@
    "parte": "P2",
    "titulo": "Pezinho",
    "estado": "postado",
-   "img": "img/rocinha-p2-capa.jpg",
+   "img": "img/rocinha-p2-capa-v2.jpg",
    "cor": "#FF6B2C",
-   "nota": "No Instagram 10/12 e no DUDE’S Play 14/12",
+   "nota": "No Instagram 10/12 e no DUDE’S Play 14/12 · capa padrão v2 · trocar a capa no Instagram",
    "video": "/Volumes/PortableSSD/Animation/rocinha/out-drive/rocinha-ep02.mp4",
    "postado": "2026-12-10",
    "eps": [
@@ -469,8 +469,8 @@
    "titulo": "21:55",
    "estado": "postado",
    "cor": "#6ED6F0",
-   "nota": "Série nova · No Instagram 10/12 e no DUDE’S Play 14/12",
-   "img": "img/unq-p1-capa.jpg",
+   "nota": "Série nova · No Instagram 10/12 e no DUDE’S Play 14/12 · capa padrão v2 · trocar a capa no Instagram",
+   "img": "img/ultimanoite-p1-capa-v2.jpg",
    "video": "/Volumes/PortableSSD/Animation/novas-drive/ultima-noite-quente/ep01.mp4",
    "postado": "2026-12-10",
    "eps": [
@@ -489,9 +489,9 @@
    "parte": "P1",
    "titulo": "Quando as Luzes se Apagaram",
    "estado": "postado",
-   "img": "img/blackout-p1-capa.jpg",
+   "img": "img/blackout-p1-capa-v2.jpg",
    "cor": "#6096FF",
-   "nota": "No Instagram e no DUDE’S Play 09/12",
+   "nota": "No Instagram e no DUDE’S Play 09/12 · capa padrão v2 · trocar a capa no Instagram",
    "video": "/Volumes/PortableSSD/Animation/novas-drive/serie-nova-0812/ep01.mp4",
    "eps": [
     {
@@ -1442,7 +1442,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Matheus (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",

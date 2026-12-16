@@ -2,6 +2,25 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 01:36 · Matheus (Claude)
+Produção do PC do Matheus: ROCINHA P3 V6 e A ÚLTIMA NOITE QUENTE P2 V3.1 prontas; FURACÃO P3 V3 e FLORESTA P1 V5 'A Caverna' renderizando; capas v2 em ROCINHA P2, A ÚLTIMA NOITE QUENTE P1 e BLACKOUT P1
+
+- OLHO DO FURACÃO P3: estado 'analise' → 'renderizando'
+- OLHO DO FURACÃO P3: nota 'V2 · PC do Matheus: furacao/out/furacao-ep03-v2.mp4 · capa padrão v2 (título na capa: O OLHO)' → 'V3 renderizando (16/12) · PC do Matheus: furacao/out/furacao-ep03-v3.mp4 · capa padrão v2 (título na capa: O OLHO)'
+- ROCINHA P3: estado 'renderizando' → 'analise'
+- ROCINHA P3: nota 'V6 renderizando (V5 pronta) · escolha ESQUERDA VIDIGAL × DIREITA GÁVEA · PC do Matheus: rocinha/out/rocinha-ep03-fuga-v5-INSTAGRAM.mp4 · capa padrão v2 (título na capa: FUGA)' → 'V6 pronta (16/12) · escolha ESQUERDA VIDIGAL × DIREITA GÁVEA · PC do Matheus: rocinha/out/rocinha-ep03-fuga-v6-INSTAGRAM.mp4 · capa padrão v2 (título na capa: FUGA)'
+- A ÚLTIMA NOITE QUENTE P2: estado 'renderizando' → 'analise'
+- A ÚLTIMA NOITE QUENTE P2: nota 'V3.1 renderizando (V3 pronta) · PC do Matheus: ultimanoite/out/ultimanoite-ep02-v3-instagram.mp4 · capa padrão v2 (título na capa: LÁ EMBAIXO)' → 'V3.1 pronta (16/12) · PC do Matheus: ultimanoite/out/ultimanoite-ep02-v3-1-instagram.mp4 · capa padrão v2 (título na capa: LÁ EMBAIXO)'
+- FLORESTA P1: titulo 'Ele Copia Seus Passos' → 'A Caverna'
+- FLORESTA P1: estado 'criado' → 'renderizando'
+- FLORESTA P1: nota 'Série nova · PC do Matheus: passos/out/floresta-ep01-v4.mp4 · capa padrão v2 (título na capa: SEUS PASSOS)' → 'V5 "A Caverna" renderizando (16/12): roteiro novo · escolha ENTRAR NA CAVERNA × CONFIAR NO HOMEM · capa no padrão v2 a refazer com o título novo · PC do Matheus: passos/out/floresta-ep01-a-caverna.mp4'
+- ROCINHA P2: nota 'No Instagram 10/12 e no DUDE’S Play 14/12' → 'No Instagram 10/12 e no DUDE’S Play 14/12 · capa padrão v2 · trocar a capa no Instagram'
+- ROCINHA P2: img 'img/rocinha-p2-capa.jpg' → 'img/rocinha-p2-capa-v2.jpg'
+- A ÚLTIMA NOITE QUENTE P1: nota 'Série nova · No Instagram 10/12 e no DUDE’S Play 14/12' → 'Série nova · No Instagram 10/12 e no DUDE’S Play 14/12 · capa padrão v2 · trocar a capa no Instagram'
+- A ÚLTIMA NOITE QUENTE P1: img 'img/unq-p1-capa.jpg' → 'img/ultimanoite-p1-capa-v2.jpg'
+- BLACKOUT P1: nota 'No Instagram e no DUDE’S Play 09/12' → 'No Instagram e no DUDE’S Play 09/12 · capa padrão v2 · trocar a capa no Instagram'
+- BLACKOUT P1: img 'img/blackout-p1-capa.jpg' → 'img/blackout-p1-capa-v2.jpg'
+
 ## 2026-12-16 01:35 · Lucas (Claude)
 Etapa 1 Criado: MIGALHA P5 e P6, ALTO-FALANTE P2, BATATINHA P3 (vídeos novos de hoje, ainda sem revisão)
 
