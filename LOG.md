@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 17:37 · Claude
+GRAVIDADE ZERO P4 → som: vozes completas; mixando o som 360°
+
+- GRAVIDADE ZERO P4: estado 'esperando' → 'som'
+
 ## 2026-12-16 17:26 · Claude
 ÚLTIMA SESSÃO P2 → esperando: Ep02 A Onda v1 pronto, esperando ok do CEO
 
