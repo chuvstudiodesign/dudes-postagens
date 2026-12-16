@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 10:31 · Claude
+GRAVIDADE ZERO P3 → esperando: P3 pronta no 3D; esperando a cota do Gemini para 8 vozes
+
+- GRAVIDADE ZERO P3: estado 'doublecheck' → 'esperando'
+
 ## 2026-12-16 10:30 · Claude
 NÃO PARA P1 → capa: Capa MEIO-DIA pronta; render final rodando
 
