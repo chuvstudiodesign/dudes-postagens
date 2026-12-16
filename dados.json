@@ -1453,9 +1453,9 @@
    "titulo": "",
    "cor": "#E3A24A",
    "img": "img/nevoa-p4.jpg",
-   "estado": "esperando",
-   "fazendo": "Imagem, som e capa prontos; vozes às 5h, quando a cota do Gemini volta",
-   "desde": "2026-12-16T16:12"
+   "estado": "vozes",
+   "fazendo": "Gerando as vozes que faltam",
+   "desde": "2026-12-16T18:06"
   },
   {
    "secao": "criado",
