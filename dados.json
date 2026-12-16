@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T12:16",
+ "atualizado": "2026-12-16T12:17",
  "itens": [
   {
    "secao": "criado",
@@ -143,7 +143,7 @@
    "estado": "analise",
    "img": "img/furacao-p3-capa-v3.jpg",
    "cor": "#3FB8B0",
-   "nota": "V3 pronta (16/12) · PC do Matheus: furacao/out/furacao-ep03-v3.mp4 · capa padrão: furacao/out/capa-ep03-v3-padrao.jpg"
+   "nota": "V3.1 pronta (16/12, 02:20): lado de fora refeito · PC do Matheus: furacao/out/furacao-ep03-v3.1.mp4 · capa padrão: furacao/out/capa-ep03-v3-padrao.jpg"
   },
   {
    "secao": "prontos",
@@ -157,6 +157,17 @@
    "agenda": "2026-12-16T19:00",
    "conta": "duardo",
    "video": "/Volumes/PortableSSD/Animation/novas-drive/rocinha/drive-1612/ep03.mp4"
+  },
+  {
+   "secao": "criado",
+   "serie": "ROCINHA",
+   "parte": "P4",
+   "titulo": "Vidigal",
+   "estado": "producao",
+   "img": "img/rocinha-p3-capa-v3.jpg",
+   "cor": "#FF6B2C",
+   "conta": "duardo",
+   "nota": "Em produção no PC do Matheus (começou 16/12): roteiro v1 pronto, cenário em construção · continua da escolha ESQUERDA: VIDIGAL do Ep03"
   },
   {
    "secao": "criado",
@@ -1559,7 +1570,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Matheus (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",

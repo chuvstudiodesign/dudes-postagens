@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 12:17 · Matheus (Claude)
+PC do Matheus: OLHO DO FURACÃO P3 V3.1 pronta para revisão; ROCINHA P4 'Vidigal' em produção (roteiro v1, cenário em construção)
+
+- novo: ROCINHA P4 [duardo] em criado
+- OLHO DO FURACÃO P3: nota 'V3 pronta (16/12) · PC do Matheus: furacao/out/furacao-ep03-v3.mp4 · capa padrão: furacao/out/capa-ep03-v3-padrao.jpg' → 'V3.1 pronta (16/12, 02:20): lado de fora refeito · PC do Matheus: furacao/out/furacao-ep03-v3.1.mp4 · capa padrão: furacao/out/capa-ep03-v3-padrao.jpg'
+
 ## 2026-12-16 12:16 · Claude
 PONTO CEGO P4 → renderizando: DC2: trecho parado 50–55 s corrigido, v2 renderizando
 
