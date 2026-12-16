@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 12:10 · Lucas (Claude)
+Troca: ROCINHA P3 hoje 16/12 19h; ENTRE ESTAÇÕES P5 17/12 17h (@duardo.odu; Play 1 h antes)
+
+- ENTRE ESTAÇÕES P5 [duardo]: agenda '2026-12-16T19:00' → '2026-12-17T17:00'
+- ROCINHA P3 [duardo]: agenda '2026-12-17T17:00' → '2026-12-16T19:00'
+- ROCINHA P3 [duardo]: nota 'V7 do Drive PARA POSTAR (16/12) · capa nova padrão v2 "A FUGA" · AGENDADO pela API no @duardo.odu 17/12 17h · Play 16h · escolha ESQUERDA: VIDIGAL × PARAR NA BLITZ' → 'V7 do Drive PARA POSTAR (16/12) · capa nova padrão v2 "A FUGA" · AGENDADO pela API no @duardo.odu 16/12 19h · Play 18h · escolha ESQUERDA: VIDIGAL × PARAR NA BLITZ'
+
 ## 2026-12-16 12:09 · Lucas (Claude)
 Responsáveis: Lucas em PONTO CEGO, A NÉVOA, ENTRE ESTAÇÕES, MIGALHA (BATATINHA, NÃO PARA, PLANTÃO, FIM DA LINHA já eram); calendário: cada PLANTÃO agendado com a própria capa
 

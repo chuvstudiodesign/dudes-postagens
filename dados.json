@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T12:09",
+ "atualizado": "2026-12-16T12:10",
  "itens": [
   {
    "secao": "criado",
@@ -122,8 +122,8 @@
    "estado": "pronto",
    "img": "img/rocinha-p3-capa-v3.jpg",
    "cor": "#FF6B2C",
-   "nota": "V7 do Drive PARA POSTAR (16/12) · capa nova padrão v2 \"A FUGA\" · AGENDADO pela API no @duardo.odu 17/12 17h · Play 16h · escolha ESQUERDA: VIDIGAL × PARAR NA BLITZ",
-   "agenda": "2026-12-17T17:00",
+   "nota": "V7 do Drive PARA POSTAR (16/12) · capa nova padrão v2 \"A FUGA\" · AGENDADO pela API no @duardo.odu 16/12 19h · Play 18h · escolha ESQUERDA: VIDIGAL × PARAR NA BLITZ",
+   "agenda": "2026-12-16T19:00",
    "conta": "duardo",
    "video": "/Volumes/PortableSSD/Animation/novas-drive/rocinha/drive-1612/ep03.mp4"
   },
@@ -1364,7 +1364,7 @@
    "estado": "pronto",
    "video": "/Volumes/PortableSSD/Animation/metro/out/entre-estacoes-ep05-3d-v2.mp4",
    "nota": "V2 aprovada · FINAL da série · AGENDADO pela API no @duardo.odu: 16/12 às 19h",
-   "agenda": "2026-12-16T19:00",
+   "agenda": "2026-12-17T17:00",
    "conta": "duardo"
   },
   {
