@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 18:36 · Claude
+CABANA P3 → doublecheck: v2: imagens de teste enviadas, conferindo quadros
+
+- CABANA P3: estado 'codigo' → 'doublecheck'
+
 ## 2026-12-16 18:35 · Claude
 ÚLTIMA SESSÃO P2 → renderizando: v2 O Desabamento: render
 
