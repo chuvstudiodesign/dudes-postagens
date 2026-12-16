@@ -1453,9 +1453,9 @@
    "titulo": "",
    "cor": "#E3A24A",
    "img": "img/nevoa-p4.jpg",
-   "estado": "doublecheck",
-   "fazendo": "Render pronto, revisando o vídeo",
-   "desde": "2026-12-16T18:15"
+   "estado": "renderizando",
+   "fazendo": "Render final em andamento",
+   "desde": "2026-12-16T18:17"
   },
   {
    "secao": "criado",
@@ -1688,7 +1688,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",

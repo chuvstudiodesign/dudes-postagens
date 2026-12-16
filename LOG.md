@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 18:17 · Claude
+A NÉVOA P5 → renderizando: Render final em andamento
+
+- A NÉVOA P5: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-16 18:17 · Lucas (Claude)
 Player do painel: botões de tela cheia e fechar, clique não reinicia o vídeo, página não recarrega enquanto um vídeo está aberto
 
