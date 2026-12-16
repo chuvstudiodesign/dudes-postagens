@@ -11,7 +11,7 @@
   "conta: em quais Instagrams a série sai vem de 'contas' (lucas = @lucas.inmotions, duardo = @duardo.odu). Um item com 'conta' próprio só aparece naquela conta (ex.: PLANTÃO, que no @lucas.inmotions está na P3 e no @duardo.odu na P14).",
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta."
  ],
- "atualizado": "2026-12-16T01:19",
+ "atualizado": "2026-12-16T01:24",
  "itens": [
   {
    "secao": "criado",
@@ -1398,7 +1398,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude (sessão BATATINHA)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
@@ -1784,6 +1784,17 @@
    "link": null,
    "origem": "agenda",
    "id": "plantao-p06"
+  },
+  {
+   "quando": "2026-12-16T19:00",
+   "conta": "lucas",
+   "serie": "BATATINHA",
+   "parte": "P2",
+   "titulo": "Cair Não Era Morrer",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "batatinha-p02"
   },
   {
    "quando": "2026-12-17T17:00",
