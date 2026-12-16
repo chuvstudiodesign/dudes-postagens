@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 15:01 · Claude
+MIGALHA P6 → doublecheck: V7 · double check antes do render
+
+- MIGALHA P6: estado 'codigo' → 'doublecheck'
+
 ## 2026-12-16 14:55 · Claude
 NÃO PARA P1 → criado: v2 56 s: personagens molde RAIZ, final novo PULAR NA KOMBI × CORRER PELO POSTE; capa naopara-p01-v2.jpg
 
