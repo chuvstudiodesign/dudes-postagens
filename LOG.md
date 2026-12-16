@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 09:48 · Lucas (Claude)
+Tags ao vivo nos cartões (roteiro, vozes, código 3D, som, double check, renderizando, capa, parado) + status.py; capas BATATINHA P2 'A Queda' e P3 'O Apito' (título curto numa linha)
+
+- BATATINHA P3: titulo 'Vinte Segundos' → 'O Apito'
+- BATATINHA P2 [lucas]: titulo 'Cair Não Era Morrer' → 'A Queda'
+
 ## 2026-12-16 09:44 · Lucas (Claude)
 BATATINHA P3 v4, P4 v4 e MIGALHA P6 em Em análise
 
