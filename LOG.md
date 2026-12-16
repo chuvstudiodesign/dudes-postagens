@@ -2,6 +2,14 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 12:09 · Lucas (Claude)
+Responsáveis: Lucas em PONTO CEGO, A NÉVOA, ENTRE ESTAÇÕES, MIGALHA (BATATINHA, NÃO PARA, PLANTÃO, FIM DA LINHA já eram); calendário: cada PLANTÃO agendado com a própria capa
+
+- responsaveis A NÉVOA: Matheus → Lucas
+- responsaveis ENTRE ESTAÇÕES: Matheus → Lucas
+- responsaveis MIGALHA: Matheus → Lucas
+- responsaveis PONTO CEGO: Matheus → Lucas
+
 ## 2026-12-16 12:08 · Lucas (Claude)
 ROCINHA P3 A Fuga: capa nova e agendada 17/12 17h (@duardo.odu), Play 16h
 

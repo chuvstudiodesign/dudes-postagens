@@ -354,7 +354,7 @@ function comAgendados(d) {
     const base = (d.itens || []).filter(o => chave(o.serie) === chave(c.serie) && contasDe(o).includes(c.conta)).find(o => o.secao === "postadas")
       || (d.itens || []).find(o => chave(o.serie) === chave(c.serie)) || {};
     itens.push({secao: "prontos", estado: "pronto", serie: c.serie, parte: c.parte, titulo: c.titulo || "", conta: c.conta,
-      agenda: c.quando, img: base.img, cor: base.cor, nota: "Agendado pelo publicador do Mac (vem do calendário).", _virtual: true});
+      agenda: c.quando, img: c.img || base.img, cor: base.cor, nota: "Agendado pelo publicador do Mac (vem do calendário).", _virtual: true});
   }
   return itens;
 }

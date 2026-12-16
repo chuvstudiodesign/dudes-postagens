@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T12:08",
+ "atualizado": "2026-12-16T12:09",
  "itens": [
   {
    "secao": "criado",
@@ -1421,13 +1421,13 @@
   "GRAVIDADE ZERO": "Lucas",
   "ÚLTIMA SESSÃO": "Matheus",
   "BAIRRO ALAGADO": "Lucas",
-  "PONTO CEGO": "Matheus",
+  "PONTO CEGO": "Lucas",
   "OLHO DO FURACÃO": "Matheus",
   "PLANTÃO": "Lucas",
   "FIM DA LINHA": "Lucas",
-  "MIGALHA": "Matheus",
-  "A NÉVOA": "Matheus",
-  "ENTRE ESTAÇÕES": "Matheus",
+  "MIGALHA": "Lucas",
+  "A NÉVOA": "Lucas",
+  "ENTRE ESTAÇÕES": "Lucas",
   "CABANA": "Matheus",
   "DESAPARECIDO": "Lucas",
   "PIPA SEM LINHA": "Matheus",
@@ -1917,7 +1917,8 @@
    "status": "publicado",
    "link": "https://www.instagram.com/reel/Dg8SnoETBrI/",
    "origem": "agenda",
-   "id": "plantao-p04"
+   "id": "plantao-p04",
+   "img": "img/cal-plantao-p04.jpg"
   },
   {
    "quando": "2026-12-15T17:00",
@@ -1928,7 +1929,8 @@
    "status": "publicado",
    "link": "https://www.instagram.com/reel/Dg_LuXuhXKA/",
    "origem": "agenda",
-   "id": "plantao-p05"
+   "id": "plantao-p05",
+   "img": "img/cal-plantao-p05.jpg"
   },
   {
    "quando": "2026-12-15T20:45",
@@ -1939,7 +1941,8 @@
    "status": "publicado",
    "link": "https://www.instagram.com/reel/Dg_RHeHu4VT/",
    "origem": "agenda",
-   "id": "nevoa-p03"
+   "id": "nevoa-p03",
+   "img": "img/cal-nevoa-p03.jpg"
   },
   {
    "quando": "2026-12-16T12:00",
@@ -1950,7 +1953,8 @@
    "status": "publicado",
    "link": "https://www.instagram.com/reel/DhA4gd9Myvc/",
    "origem": "agenda",
-   "id": "nevoa-p04"
+   "id": "nevoa-p04",
+   "img": "img/cal-nevoa-p04.jpg"
   },
   {
    "quando": "2026-12-16T12:00",
@@ -1961,7 +1965,8 @@
    "status": "erro",
    "link": null,
    "origem": "agenda",
-   "id": "migalha-p05"
+   "id": "migalha-p05",
+   "img": "img/cal-migalha-p05.jpg"
   },
   {
    "quando": "2026-12-16T17:00",
@@ -1972,7 +1977,8 @@
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "entreestacoes-p04"
+   "id": "entreestacoes-p04",
+   "img": "img/cal-entreestacoes-p04.jpg"
   },
   {
    "quando": "2026-12-16T17:00",
@@ -1983,7 +1989,8 @@
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "plantao-p06"
+   "id": "plantao-p06",
+   "img": "img/cal-plantao-p06.jpg"
   },
   {
    "quando": "2026-12-16T19:00",
@@ -1994,7 +2001,8 @@
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "entreestacoes-p05"
+   "id": "entreestacoes-p05",
+   "img": "img/cal-entreestacoes-p05.jpg"
   },
   {
    "quando": "2026-12-16T19:00",
@@ -2005,7 +2013,8 @@
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "batatinha-p02"
+   "id": "batatinha-p02",
+   "img": "img/cal-batatinha-p02.jpg"
   },
   {
    "quando": "2026-12-17T12:00",
@@ -2016,7 +2025,8 @@
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "noitequente-p02"
+   "id": "noitequente-p02",
+   "img": "img/cal-noitequente-p02.jpg"
   },
   {
    "quando": "2026-12-17T12:00",
@@ -2027,7 +2037,8 @@
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "batatinha-p03"
+   "id": "batatinha-p03",
+   "img": "img/cal-batatinha-p03.jpg"
   },
   {
    "quando": "2026-12-17T17:00",
@@ -2038,7 +2049,8 @@
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "rocinha-p03"
+   "id": "rocinha-p03",
+   "img": "img/cal-rocinha-p03.jpg"
   },
   {
    "quando": "2026-12-17T17:00",
@@ -2049,7 +2061,8 @@
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "plantao-p07"
+   "id": "plantao-p07",
+   "img": "img/cal-plantao-p07.jpg"
   },
   {
    "quando": "2026-12-17T19:00",
@@ -2060,7 +2073,8 @@
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "batatinha-p04"
+   "id": "batatinha-p04",
+   "img": "img/cal-batatinha-p04.jpg"
   },
   {
    "quando": "2026-12-18T12:00",
@@ -2071,7 +2085,8 @@
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "altofalante-p02"
+   "id": "altofalante-p02",
+   "img": "img/cal-altofalante-p02.jpg"
   },
   {
    "quando": "2026-12-18T17:00",
@@ -2082,7 +2097,8 @@
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "plantao-p08"
+   "id": "plantao-p08",
+   "img": "img/cal-plantao-p08.jpg"
   },
   {
    "quando": "2026-12-19T17:00",
@@ -2093,7 +2109,8 @@
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "plantao-p09"
+   "id": "plantao-p09",
+   "img": "img/cal-plantao-p09.jpg"
   },
   {
    "quando": "2026-12-20T17:00",
@@ -2104,7 +2121,8 @@
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "plantao-p10"
+   "id": "plantao-p10",
+   "img": "img/cal-plantao-p10.jpg"
   },
   {
    "quando": "2026-12-21T17:00",
@@ -2115,7 +2133,8 @@
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "plantao-p11"
+   "id": "plantao-p11",
+   "img": "img/cal-plantao-p11.jpg"
   },
   {
    "quando": "2026-12-22T17:00",
@@ -2126,7 +2145,8 @@
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "plantao-p12"
+   "id": "plantao-p12",
+   "img": "img/cal-plantao-p12.jpg"
   },
   {
    "quando": "2026-12-23T17:00",
@@ -2137,7 +2157,8 @@
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "plantao-p13"
+   "id": "plantao-p13",
+   "img": "img/cal-plantao-p13.jpg"
   },
   {
    "quando": "2026-12-24T17:00",
@@ -2148,7 +2169,8 @@
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "plantao-p14"
+   "id": "plantao-p14",
+   "img": "img/cal-plantao-p14.jpg"
   }
  ]
 }
