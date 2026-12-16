@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 17:01 · Claude
+GRAVIDADE ZERO P3 → criado: P3 v2 O CINTO: miolo novo (carro em quadro, faíscas, bicicleta, carrinho de pipoca, banco), Juca fora da caixa; DOUBLE CHECK 354 quadros, 9 bugs corrigidos, 0 pendentes
+
+- GRAVIDADE ZERO P3: titulo 'O Cinto' → 'O CINTO'
+- GRAVIDADE ZERO P3: estado 'renderizando' → 'criado'
+- GRAVIDADE ZERO P3: nota 'P3 nova O CINTO pronta (16/12 13h59)' → 'P3 v2 O CINTO: miolo novo (carro em quadro, faíscas, bicicleta, carrinho de pipoca, banco), Juca fora da caixa; DOUBLE CHECK 354 quadros, 9 bugs corrigidos, 0 pendentes'
+
 ## 2026-12-16 17:00 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
