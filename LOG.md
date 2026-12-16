@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 10:14 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-16 10:13 · Lucas (Claude)
 ENTRE ESTAÇÕES P4 aprovada e agendada 16/12 17h (@duardo.odu)
 
