@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 18:44 · Claude
+GRAVIDADE ZERO P3 → doublecheck: A BORDA: cena montada, primeiros quadros de teste
+
+- GRAVIDADE ZERO P3: estado 'codigo' → 'doublecheck'
+
 ## 2026-12-16 18:41 · Claude
 CABANA P3 → renderizando: v2: ambiente fundo + bicho novo, na fila do lote
 
