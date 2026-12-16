@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 16:12 · Claude
+A NÉVOA P6 → esperando: Imagem, som e capa prontos; vozes às 5h, quando a cota do Gemini volta
+
+- novo: A NÉVOA P6 em criado
+
+## 2026-12-16 16:12 · Claude
 A NÉVOA P5 → esperando: Imagem, som e capa prontos; vozes às 5h, quando a cota do Gemini volta
 
 - A NÉVOA P5: estado 'doublecheck' → 'esperando'

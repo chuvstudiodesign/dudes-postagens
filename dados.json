@@ -1479,6 +1479,17 @@
    "estado": "esperando",
    "fazendo": "pausada: DESAPARECIDO na frente",
    "desde": "2026-12-16T15:54"
+  },
+  {
+   "secao": "criado",
+   "serie": "A NÉVOA",
+   "parte": "P6",
+   "titulo": "",
+   "cor": "#E3A24A",
+   "img": "img/nevoa-p4.jpg",
+   "estado": "esperando",
+   "fazendo": "Imagem, som e capa prontos; vozes às 5h, quando a cota do Gemini volta",
+   "desde": "2026-12-16T16:12"
   }
  ],
  "responsaveis": {
