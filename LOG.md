@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 09:50 · Claude
+ENTRE ESTAÇÕES EP05 → esperando: na fila do render, depois do Ep04
+
+- ENTRE ESTAÇÕES EP05: estado 'doublecheck' → 'esperando'
+
+## 2026-12-16 09:50 · Claude
 ENTRE ESTAÇÕES EP04 → renderizando: render final na fila (DOUBLE CHECK pré-render ok)
 
 - novo: ENTRE ESTAÇÕES EP04 em criado

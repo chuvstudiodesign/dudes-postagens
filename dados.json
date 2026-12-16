@@ -1352,9 +1352,9 @@
    "titulo": "",
    "cor": "#9FB4C8",
    "img": "img/play-metro.jpg",
-   "estado": "doublecheck",
-   "fazendo": "Ep04 e Ep05 (final): vozes refeitas e DOUBLE CHECK",
-   "desde": "2026-12-16T09:48"
+   "estado": "esperando",
+   "fazendo": "na fila do render, depois do Ep04",
+   "desde": "2026-12-16T09:50"
   },
   {
    "secao": "criado",
