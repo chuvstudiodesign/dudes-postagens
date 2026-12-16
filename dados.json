@@ -1,17 +1,18 @@
 {
  "_como_editar": [
   "Edite este arquivo e recarregue a página. Não precisa gerar nada.",
-  "secao (as 5 etapas, nesta ordem): criado (1, já foi gerado, mas ninguém revisou nem pediu ajuste) | analise (2, revisando e lapidando: ajustes e melhorias pedidos) | prontos (3, aprovado e pronto, mas ainda NÃO agendado no publicador do Mac; agenda opcional = horário pretendido) | agendado (4, já agendado no publicador do Mac, com agenda obrigatória) | postadas (5, já no Instagram).",
-  "estado (o selo do cartão): criado | producao | renderizando | refazer | analise (= vídeo pronto, revisar) | pronto | agendado | play | postado.",
+  "secao (as 4 etapas, nesta ordem): criado (1, já foi gerado, mas ninguém revisou nem pediu ajuste) | analise (2, revisando e lapidando: ajustes e melhorias pedidos) | prontos (3, aprovado, com agenda) | postadas (4, já no Instagram).",
+  "estado (o selo do cartão): criado | producao | renderizando | refazer | analise (= vídeo pronto, revisar) | pronto | play | postado.",
   "parte: o selo grande (P4, EP06–07). titulo: uma linha curta. nota: opcional, vira o 'i' (tooltip).",
   "img: miniatura 9:16 em img/. origem: opcional, a capa original; o gerar_pagina.py cria a miniatura.",
   "cor: cor da série (#RRGGBB). Em postadas, o aviso 'P5 pronta / P5 em produção' aparece sozinho quando a mesma serie também está em producao ou prontos.",
-  "Ao agendar no publicador: mude de 'prontos' para 'agendado' (estado agendado, com agenda). Ao postar: mude de 'agendado' (ou 'prontos') para 'postadas' (estado postado) e apague o item antigo da série em postadas.",
+  "Ao postar: mude o item de 'prontos' para 'postadas' (estado postado) e apague o item antigo da série em postadas.",
   "video: opcional, caminho ABSOLUTO do .mp4 original no disco (dentro de /Volumes/PortableSSD/Animation). Com ele o cartão ganha play (abre o vídeo ali mesmo) e o botão Finder; sem ele, não aparece nada. Só funciona abrindo pelo servidor.py (http://127.0.0.1:5420).",
   "conta: em quais Instagrams a série sai vem de 'contas' (lucas = @lucas.inmotions, duardo = @duardo.odu). Um item com 'conta' próprio só aparece naquela conta (ex.: PLANTÃO, que no @lucas.inmotions está na P3 e no @duardo.odu na P14).",
-  "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta."
+  "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
+  "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T02:18",
+ "atualizado": "2026-12-16T02:24",
  "itens": [
   {
    "secao": "criado",
@@ -89,11 +90,11 @@
    "nota": "V3.1 aprovada (16/12) · falta agendar: o vídeo ainda está só no PC do Matheus (vai para o Mac em 17/12) · legenda: A Última Noite Quente epi:02 #fyp #pov #viralreels · ultimanoite/out/ultimanoite-ep02-v3-1-instagram.mp4 + ultimanoite-ep02-v3-1-capa.png"
   },
   {
-   "secao": "agendado",
+   "secao": "prontos",
    "serie": "A NÉVOA",
    "parte": "P4",
    "titulo": "A Espiral",
-   "estado": "agendado",
+   "estado": "pronto",
    "img": "img/nevoa-p4.jpg",
    "cor": "#E3A24A",
    "video": "/Volumes/PortableSSD/Animation/duardo/out/nevoa-ep04-3d-leve.mp4",

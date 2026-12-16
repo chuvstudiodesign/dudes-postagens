@@ -31,23 +31,21 @@ Nunca edite sem registrar no LOG e nunca deixe alteração sem subir: a outra pe
 ## Quando mudar de etapa
 - Episódio gerado (primeira versão pronta) → etapa 1 `criado`.
 - O CEO pediu o primeiro ajuste ou melhoria → etapa 2 `analise` (e continua nela enquanto houver lapidação).
-- O CEO aprovou (vídeo e capa prontos) → etapa 3 `prontos` (estado `pronto`), mesmo sem horário.
-- Foi agendado de fato no publicador do Mac (vídeo já no Mac) → etapa 4 `agendado` (estado `agendado`) com `agenda`.
-- Postou → etapa 5 `postadas`.
+- O CEO aprovou e marcou dia e hora → etapa 3 `prontos` com `agenda`.
+- Postou → etapa 4 `postadas`.
 
 ## Regras do dados.json
 - `itens`: um cartão por item. Campos:
-  - `secao`: as 5 etapas, em ordem: `criado` (1 · já foi gerado, mas ninguém revisou nem pediu ajuste; ex.: "faça o episódio 3" e o vídeo saiu) → `analise` (2 · revisando e lapidando: o CEO já pediu ajuste ou melhoria) → `prontos` (3 · aprovado e pronto, ainda não agendado no Mac) → `agendado` (4 · agendado no publicador do Mac, com agenda) → `postadas` (5 · já no Instagram).
-  - `estado` (selo do cartão): `criado` | `producao` | `renderizando` | `refazer` | `analise` (vídeo pronto, revisar) | `pronto` | `agendado` | `play` | `postado`.
+  - `secao`: as 4 etapas, em ordem: `criado` (1 · já foi gerado, mas ninguém revisou nem pediu ajuste; ex.: "faça o episódio 3" e o vídeo saiu) → `analise` (2 · revisando e lapidando: o CEO já pediu ajuste ou melhoria) → `prontos` (3 · aprovado, com agenda) → `postadas` (4 · já no Instagram).
+  - `estado` (selo do cartão): `criado` | `producao` | `renderizando` | `refazer` | `analise` (vídeo pronto, revisar) | `pronto` | `play` | `postado`.
   - `serie` (maiúsculas, igual ao nome em `contas`), `parte` (P1, EP06…), `titulo`, `cor` (#RRGGBB), `img` (miniatura 9:16 em `img/`, ~360 px de largura, JPG), `nota` (opcional).
-  - `agenda` (agendado; em prontos é opcional, só o horário pretendido): `"AAAA-MM-DDTHH:MM"`. Horários padrão: 12h, 17h, 19h.
+  - `agenda` (prontos): `"AAAA-MM-DDTHH:MM"`. Horários padrão: 12h, 17h, 19h.
   - `postado` (postadas): `"AAAA-MM-DD"`; `postadoAprox: true` se a data é aproximada.
   - `eps` (postadas): lista `{parte, titulo, insta, dudes}`. É o que aparece no botão **+** de todos os cartões da série naquela conta.
   - `conta` (opcional): `lucas` ou `duardo`. Só quando a série está nas duas contas com andamento diferente (ex.: PLANTÃO: @duardo.odu na P14, @lucas.inmotions na P3).
 - `contas`: em qual Instagram cada série sai (`lucas` = @lucas.inmotions, `duardo` = @duardo.odu). Série nova: acrescente aqui.
 - `responsaveis`: quem posta a série (aparece no cartão).
-- Ao agendar no publicador: mova de `prontos` para `agendado` (estado `agendado`, com `agenda`).
-- Ao postar: mova o item de `agendado` (ou `prontos`) para `postadas` (estado `postado`, data em `postado`), marque o episódio em `eps` e apague o cartão antigo daquela série e conta em `postadas`.
+- Ao postar: mova o item de `prontos` para `postadas` (estado `postado`, data em `postado`), marque o episódio em `eps` e apague o cartão antigo daquela série e conta em `postadas`.
 - Uma série tem no máximo um cartão em `postadas` por conta (o do último episódio postado).
 
 ## Local (só no Mac do estúdio)

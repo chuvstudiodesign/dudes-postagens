@@ -200,8 +200,8 @@ footer{padding:32px 0 48px;color:var(--tx2);font-size:12px}
 const SECOES = [
   {id: "criado", n: 1, nome: "Criado", curto: "Criado", desc: "Já foi gerado, mas ainda não revisamos nem pedimos nenhum ajuste"},
   {id: "analise", n: 2, nome: "Em análise", curto: "Análise", desc: "Estamos revisando e lapidando: ajustes e melhorias pedidos"},
-  {id: "prontos", n: 3, nome: "Pronto para postar", curto: "Prontos", desc: "Aprovado e pronto, mas ainda não está agendado no publicador do Mac"},
-  {id: "agendado", n: 4, nome: "Agendado", curto: "Agendado", desc: "Já está agendado no publicador do Mac, com data e hora para sair"},
+  {id: "prontos", n: 3, nome: "Pronto para postar", curto: "Prontos", desc: "Aprovado e pronto, mas ainda sem data e hora agendadas"},
+  {id: "agendado", n: 4, nome: "Agendado", curto: "Agendado", desc: "Já tem data e hora: agendado no publicador do Mac (aba automática, lê agenda e calendário)"},
   {id: "postadas", n: 5, nome: "Postados", curto: "Postados", desc: "Já está no Instagram"}
 ];
 const IC = {
@@ -322,11 +322,36 @@ let QUEM = (new URLSearchParams(location.search).get("quem")) || localStorage.ge
 const doQuem = (it, q) => q === "todos" || chave(RESP[chave(it.serie)] || "").toLowerCase() === q;
 const daConta = (it, c) => it.conta ? it.conta === c : (CONTAS[chave(it.serie)] || ["duardo"]).includes(c);
 let ULTIMO = null;
+// Aba "Agendado" (só visual; os dados continuam em secao "prontos", como o agendador do Mac espera):
+// cartão de "prontos" com agenda ou que aparece agendado no calendário vira "agendado" na tela,
+// e episódio agendado no calendário sem cartão ganha um cartão virtual (capa do último postado da série).
+function comAgendados(d) {
+  const contasDe = it => it.conta ? [it.conta] : (CONTAS[chave(it.serie)] || ["duardo"]);
+  const cal = (d.calendario || []).filter(c => c.status === "agendado");
+  const k = (conta, serie, parte) => `${conta}|${chave(serie)}|${parte}`;
+  const naAgenda = new Map(cal.map(c => [k(c.conta, c.serie, c.parte), c]));
+  const usados = new Set();
+  const itens = (d.itens || []).map(it => {
+    if (it.secao !== "prontos") return it;
+    const c = contasDe(it).map(ct => naAgenda.get(k(ct, it.serie, it.parte))).find(Boolean);
+    if (c) usados.add(k(c.conta, c.serie, c.parte));
+    if (!it.agenda && !c) return it;
+    return {...it, secao: "agendado", estado: "agendado", agenda: it.agenda || c.quando, _orig: it};
+  });
+  for (const c of cal) {
+    if (usados.has(k(c.conta, c.serie, c.parte))) continue;
+    const base = (d.itens || []).filter(o => chave(o.serie) === chave(c.serie) && contasDe(o).includes(c.conta)).find(o => o.secao === "postadas")
+      || (d.itens || []).find(o => chave(o.serie) === chave(c.serie)) || {};
+    itens.push({secao: "agendado", estado: "agendado", serie: c.serie, parte: c.parte, titulo: c.titulo || "", conta: c.conta,
+      agenda: c.quando, img: base.img, cor: base.cor, nota: "Agendado pelo publicador do Mac (vem do calendário).", _virtual: true});
+  }
+  return itens;
+}
 function montar(d) {
   ULTIMO = d;
   CONTAS = Object.fromEntries(Object.entries(d.contas || {}).map(([k, v]) => [chave(k), v]));
   RESP = Object.fromEntries(Object.entries(d.responsaveis || {}).map(([k, v]) => [chave(k), v]));
-  const todosItens = d.itens || [];
+  const todosItens = comAgendados(d);
   const daContaItens = todosItens.filter(x => daConta(x, CONTA));
   const pessoas = [...new Set(Object.values(RESP))].sort();
   const ids = ["todos", ...pessoas.map(p => chave(p).toLowerCase())];

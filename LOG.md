@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 02:24 · Matheus (Claude)
+Aba Agendado agora é só visual (não muda os dados): prontos com agenda ou agendados no calendário do Mac aparecem em Agendado, inclusive PLANTÃO P6–P14. A NÉVOA P4 volta a secao prontos exatamente como estava; nada muda para o agendador do Mac
+
+- A NÉVOA P4: agendado → prontos
+
 ## 2026-12-16 02:18 · Matheus (Claude)
 Nova etapa 4 Agendado (já agendado no publicador do Mac); Pronto para postar = aprovado, ainda sem agendar. A NÉVOA P4 → Agendado; A ÚLTIMA NOITE QUENTE P2 volta para Pronto (vídeo vai para o Mac amanhã)
 
