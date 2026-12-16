@@ -238,11 +238,13 @@
    "serie": "MIGALHA",
    "parte": "P6",
    "titulo": "A Colônia",
-   "estado": "producao",
+   "estado": "renderizando",
    "img": "img/migalha-p6.jpg",
    "cor": "#FFB627",
    "nota": "V2 · V3 em produção: cabeça do gigante reta (CEO 16/12) · FINAL da série com TEMPORADA 2?",
-   "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep06-v2.mp4"
+   "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep06-v2.mp4",
+   "fazendo": "V3: cabeça do gigante reta (render/stills)",
+   "desde": "2026-12-16T09:48"
   },
   {
    "secao": "analise",

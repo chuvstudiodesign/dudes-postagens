@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 09:48 · Lucas (Claude)
+MIGALHA P6 → renderizando: V3: cabeça do gigante reta (render/stills)
+
+- MIGALHA P6: estado 'producao' → 'renderizando'
+
+## 2026-12-16 09:48 · Lucas (Claude)
 Tags ao vivo nos cartões (roteiro, vozes, código 3D, som, double check, renderizando, capa, parado) + status.py; capas BATATINHA P2 'A Queda' e P3 'O Apito' (título curto numa linha)
 
 - BATATINHA P3: titulo 'Vinte Segundos' → 'O Apito'
