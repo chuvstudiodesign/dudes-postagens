@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 10:08 · Claude
+BATATINHA P5 → renderizando: V4: floresta e escritório refeitos, render na fila
+
+- BATATINHA P5: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-16 10:06 · Claude
 BATATINHA P5 → doublecheck: V4: floresta e sala refeitas, conferindo 24 quadros antes do render
 
