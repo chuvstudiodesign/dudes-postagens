@@ -2,6 +2,16 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 18:44 · Lucas (Claude)
+A NÉVOA P5 e P6: título e capa certos nos cartões
+
+- A NÉVOA P5: titulo '' → 'O Peso'
+- A NÉVOA P5: nota 'Pronta para você ver: O PESO v2' → 'v2 entregue 16/12 · 1:45 · escolha CORTAR A ESCADA × PUXAR O SÍNDICO · falta você ver'
+- A NÉVOA P5: img 'img/nevoa-p4.jpg' → 'img/nevoa-p5.jpg'
+- A NÉVOA P6: titulo '' → 'O Alto'
+- A NÉVOA P6: nota 'Pronta para você ver: O ALTO v2, final da série' → 'v2 entregue 16/12 · 1:56 · final da série (TEMPORADA 2?) · falta você ver'
+- A NÉVOA P6: img 'img/nevoa-p4.jpg' → 'img/nevoa-p6.jpg'
+
 ## 2026-12-16 18:44 · Claude
 GRAVIDADE ZERO P3 → doublecheck: A BORDA: cena montada, primeiros quadros de teste
 

@@ -1450,12 +1450,12 @@
    "secao": "criado",
    "serie": "A NÉVOA",
    "parte": "P5",
-   "titulo": "",
+   "titulo": "O Peso",
    "cor": "#E3A24A",
-   "img": "img/nevoa-p4.jpg",
+   "img": "img/nevoa-p5.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/duardo/out/nevoa-ep05-v2-3d.mp4",
-   "nota": "Pronta para você ver: O PESO v2"
+   "nota": "v2 entregue 16/12 · 1:45 · escolha CORTAR A ESCADA × PUXAR O SÍNDICO · falta você ver"
   },
   {
    "secao": "criado",
@@ -1485,12 +1485,12 @@
    "secao": "criado",
    "serie": "A NÉVOA",
    "parte": "P6",
-   "titulo": "",
+   "titulo": "O Alto",
    "cor": "#E3A24A",
-   "img": "img/nevoa-p4.jpg",
+   "img": "img/nevoa-p6.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/duardo/out/nevoa-ep06-v2-3d.mp4",
-   "nota": "Pronta para você ver: O ALTO v2, final da série"
+   "nota": "v2 entregue 16/12 · 1:56 · final da série (TEMPORADA 2?) · falta você ver"
   },
   {
    "secao": "analise",
@@ -1690,7 +1690,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
