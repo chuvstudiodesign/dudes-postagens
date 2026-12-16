@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 14:44 · Claude
+NÃO PARA P1 → codigo: v2: elenco no molde RAIZ, 56 s, Kombi solta + poste-ponte; rascunho
+
+- NÃO PARA P1: estado 'vozes' → 'codigo'
+
 ## 2026-12-16 14:41 · Claude
 MIGALHA P6 → roteiro: V7 · mais dinâmica (~1 min)
 
