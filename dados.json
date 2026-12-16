@@ -1543,7 +1543,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
@@ -1946,11 +1946,22 @@
    "conta": "lucas",
    "serie": "BATATINHA",
    "parte": "P2",
-   "titulo": "Cair Não Era Morrer",
+   "titulo": "A Queda",
    "status": "agendado",
    "link": null,
    "origem": "agenda",
    "id": "batatinha-p02"
+  },
+  {
+   "quando": "2026-12-17T12:00",
+   "conta": "lucas",
+   "serie": "BATATINHA",
+   "parte": "P3",
+   "titulo": "O Apito",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "batatinha-p03"
   },
   {
    "quando": "2026-12-17T17:00",
@@ -1962,6 +1973,17 @@
    "link": null,
    "origem": "agenda",
    "id": "plantao-p07"
+  },
+  {
+   "quando": "2026-12-17T19:00",
+   "conta": "lucas",
+   "serie": "BATATINHA",
+   "parte": "P4",
+   "titulo": "O Cano",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "batatinha-p04"
   },
   {
    "quando": "2026-12-18T17:00",
