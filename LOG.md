@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 10:09 · Claude
+NÃO PARA P1 → codigo: Vozes prontas; montando a feira 3D (rua, barracas, Kombi, piche)
+
+- NÃO PARA P1: estado 'vozes' → 'codigo'
+
 ## 2026-12-16 10:08 · Claude
 BATATINHA P5 → renderizando: V4: floresta e escritório refeitos, render na fila
 
