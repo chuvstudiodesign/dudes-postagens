@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T14:29",
+ "atualizado": "2026-12-16T14:32",
  "itens": [
   {
    "secao": "criado",
@@ -373,11 +373,13 @@
    "serie": "BATATINHA",
    "parte": "P5",
    "titulo": "Lá Fora",
-   "estado": "analise",
+   "estado": "codigo",
    "img": "img/batatinha-p5.jpg",
    "cor": "#6BFF4F",
    "nota": "V4 · floresta e escritório refeitos",
-   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep05-v4.mp4"
+   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep05-v4.mp4",
+   "fazendo": "V5: montanhas e céu caprichados, poucas árvores detalhadas",
+   "desde": "2026-12-16T14:32"
   },
   {
    "secao": "prontos",

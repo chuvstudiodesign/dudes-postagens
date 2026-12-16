@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 14:32 · Claude
+BATATINHA P5 → codigo: V5: montanhas e céu caprichados, poucas árvores detalhadas
+
+- BATATINHA P5: estado 'analise' → 'codigo'
+
 ## 2026-12-16 14:29 · Claude
 GRAVIDADE ZERO P5 → esperando: P5 pronta no 3D; esperando a cota do Gemini para 5 vozes
 
