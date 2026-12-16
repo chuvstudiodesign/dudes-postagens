@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T18:31",
+ "atualizado": "2026-12-16T18:35",
  "itens": [
   {
    "secao": "criado",
@@ -1521,11 +1521,11 @@
    "titulo": "A Onda",
    "cor": "#D9483B",
    "img": "img/ultima-capa.jpg",
-   "estado": "vozes",
+   "estado": "renderizando",
    "video": "/Volumes/PortableSSD/Animation/cinema/out/ultima-sessao-ep02-a-onda-v1.mp4",
    "nota": "v1 16/12: ENTRAR NA PORTA × SUBIR A ESCADA; esperando ok do CEO",
-   "fazendo": "Ep02 v2: roteiro novo, gerando 10 falas",
-   "desde": "2026-12-16T18:15"
+   "fazendo": "v2 O Desabamento: render",
+   "desde": "2026-12-16T18:35"
   }
  ],
  "responsaveis": {
