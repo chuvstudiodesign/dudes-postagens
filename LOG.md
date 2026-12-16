@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 15:08 · Claude
+MIGALHA P6 → renderizando: V7 · ~1:23, picada e final novos
+
+- MIGALHA P6: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-16 15:07 · Claude
 BATATINHA P5 → renderizando: V5: serra, céu e árvores caprichados
 
