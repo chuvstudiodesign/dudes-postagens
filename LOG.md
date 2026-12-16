@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 11:36 · Lucas (Claude)
+GRAVIDADE ZERO: P3 antiga tirada do painel (sem vídeo); P3, P4 e P5 novas paradas esperando vozes
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-16 11:33 · Lucas (Claude)
 GRAVIDADE ZERO P3 'O Cinto' (refeita), P4 'O Topo', P5 'Queda Livre' (final): títulos e capas novas; esperando vozes
 
