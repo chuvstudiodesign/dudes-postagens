@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 17:49 · Claude
+ZUMBIDO EP08 → esperando: refeito FINAL entregue: Ep08 v2 + Ep09 v3 (aguardando ok do CEO)
+
+- ZUMBIDO EP08: estado 'renderizando' → 'esperando'
+
 ## 2026-12-16 17:47 · Claude
 GRAVIDADE ZERO P5 → criado: P5 QUEDA LIVRE (final) pronta: VOCÊ VENCEU + pista + TEMPORADA 2?; DOUBLE CHECK 254 quadros (58 antes + 196 no render final), 0 pendentes
 
