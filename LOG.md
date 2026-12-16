@@ -2,6 +2,14 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 09:21 · Lucas (Claude)
+BATATINHA P4 e P5 em Criado; BATATINHA P3 → v3 e MIGALHA P6 → v2 (final com TEMPORADA 2?)
+
+- novo: BATATINHA P5 em criado
+- novo: BATATINHA P4 em criado
+- BATATINHA P3: nota 'V2 · continua de APITAR · P4 e P5 em produção' → 'V3 · continua de APITAR'
+- MIGALHA P6: nota 'FINAL da série · continua de MORDER O DEDO · 98 s · cartão de FIM' → 'V2 · FINAL da série · VOCÊ VENCEU + pista + TEMPORADA 2? · DOUBLE CHECK em andamento'
+
 ## 2026-12-16 02:24 · Matheus (Claude)
 Aba Agendado agora é só visual (não muda os dados): prontos com agenda ou agendados no calendário do Mac aparecem em Agendado, inclusive PLANTÃO P6–P14. A NÉVOA P4 volta a secao prontos exatamente como estava; nada muda para o agendador do Mac
 

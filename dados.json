@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T02:24",
+ "atualizado": "2026-12-16T09:21",
  "itens": [
   {
    "secao": "criado",
@@ -239,8 +239,8 @@
    "estado": "criado",
    "img": "img/migalha-p6.jpg",
    "cor": "#FFB627",
-   "nota": "FINAL da série · continua de MORDER O DEDO · 98 s · cartão de FIM",
-   "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep06.mp4"
+   "nota": "V2 · FINAL da série · VOCÊ VENCEU + pista + TEMPORADA 2? · DOUBLE CHECK em andamento",
+   "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep06-v2.mp4"
   },
   {
    "secao": "analise",
@@ -261,8 +261,30 @@
    "estado": "criado",
    "img": "img/batatinha-p3.jpg",
    "cor": "#6BFF4F",
-   "nota": "V2 · continua de APITAR · P4 e P5 em produção",
-   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep03-v2.mp4"
+   "nota": "V3 · continua de APITAR",
+   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep03-v3.mp4"
+  },
+  {
+   "secao": "criado",
+   "serie": "BATATINHA",
+   "parte": "P4",
+   "titulo": "O Cano",
+   "estado": "criado",
+   "img": "img/batatinha-p4.jpg",
+   "cor": "#6BFF4F",
+   "nota": "V3 · continua de GIRAR ATÉ O FIM · escolha SAIR PRO RIO × FICAR E SOLTAR O BIEL",
+   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep04-v3.mp4"
+  },
+  {
+   "secao": "criado",
+   "serie": "BATATINHA",
+   "parte": "P5",
+   "titulo": "Lá Fora",
+   "estado": "renderizando",
+   "img": "img/batatinha-p5.jpg",
+   "cor": "#6BFF4F",
+   "nota": "V2 · FINAL da temporada · fechando a pista + TEMPORADA 2? e o DOUBLE CHECK",
+   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep05-v2.mp4"
   },
   {
    "secao": "prontos",
@@ -1453,7 +1475,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Matheus (Claude)",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
