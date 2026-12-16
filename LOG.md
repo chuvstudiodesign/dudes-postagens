@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 15:40 · Claude
+GRAVIDADE ZERO P4 → esperando: faltam 3 vozes (b07 d16 d17); cota das chaves acabou de novo
+
+- (sem mudança nos itens; só texto ou ordem)
+
+## 2026-12-16 15:40 · Claude
 GRAVIDADE ZERO P5 → som: vozes completas e som mixado; render logo depois da P4
 
 - GRAVIDADE ZERO P5: estado 'renderizando' → 'som'
