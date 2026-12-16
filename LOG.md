@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 10:15 · Claude
+GRAVIDADE ZERO P3 → roteiro: P3 nova: continuação de SEGURAR A MÃO DA BIA
+
+- GRAVIDADE ZERO P3: estado 'criado' → 'roteiro'
+
 ## 2026-12-16 10:14 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
