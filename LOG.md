@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 11:04 · Claude
+MIGALHA P6 → codigo: V6: cabeça do gigante reta
+
+- MIGALHA P6: estado 'renderizando' → 'codigo'
+
 ## 2026-12-16 11:03 · Claude
 GRAVIDADE ZERO P4 → esperando: P4 pronta no 3D; esperando a cota do Gemini para 27 vozes
 
