@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 18:41 · Claude
+CABANA P3 → renderizando: v2: ambiente fundo + bicho novo, na fila do lote
+
+- CABANA P3: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-16 18:36 · Claude
 GRAVIDADE ZERO P3 → codigo: A BORDA: 28 vozes prontas; montando a roda e os corpos
 
