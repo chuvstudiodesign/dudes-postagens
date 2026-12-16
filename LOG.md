@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 15:55 · Claude
+GRAVIDADE ZERO P3 → esperando: P3 v2 (miolo novo) pronta no 3D; esperando a cota do Gemini para 1 vozes
+
+- GRAVIDADE ZERO P3: estado 'codigo' → 'esperando'
+
+## 2026-12-16 15:55 · Claude
 GRAVIDADE ZERO P3 → codigo: P3 v2: miolo novo (bicicleta, carrinho de pipoca, banco, faíscas do carro, carro em quadro) + Juca fora da caixa; faltam 3 vozes
 
 - GRAVIDADE ZERO P3: estado 'criado' → 'codigo'

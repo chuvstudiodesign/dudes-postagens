@@ -51,12 +51,12 @@
    "serie": "GRAVIDADE ZERO",
    "parte": "P3",
    "titulo": "O Cinto",
-   "estado": "codigo",
+   "estado": "esperando",
    "img": "img/gravidade-p3.jpg",
    "cor": "#46C4FF",
    "nota": "P3 nova O CINTO pronta (16/12 13h59)",
    "video": "/Volumes/PortableSSD/Animation/parque/out/gravidade-p3-novo.mp4",
-   "fazendo": "P3 v2: miolo novo (bicicleta, carrinho de pipoca, banco, faíscas do carro, carro em quadro) + Juca fora da caixa; faltam 3 vozes",
+   "fazendo": "P3 v2 (miolo novo) pronta no 3D; esperando a cota do Gemini para 1 vozes",
    "desde": "2026-12-16T15:55"
   },
   {
