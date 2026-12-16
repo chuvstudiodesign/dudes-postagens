@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 18:12 · Claude
+ÚLTIMA SESSÃO P2 → roteiro: Ep02 reprovado, recriando roteiro
+
+- ÚLTIMA SESSÃO P2: estado 'analise' → 'roteiro'
+
 ## 2026-12-16 18:11 · Claude
 GRAVIDADE ZERO P4 → esperando: roteiro e tempos prontos; vozes e render esperando o CEO aprovar a P3
 
