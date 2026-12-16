@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 12:16 · Claude
+PONTO CEGO P4 → renderizando: DC2: trecho parado 50–55 s corrigido, v2 renderizando
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-16 12:16 · Lucas (Claude)
 Regra: publicador move o cartão para Postados sozinho
 
