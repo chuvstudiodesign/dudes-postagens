@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 18:49 · Lucas (Claude)
+ÚLTIMA SESSÃO P2 'O Desabamento' v3 com vídeo no painel
+
+- ÚLTIMA SESSÃO P2: titulo 'A Onda' → 'O Desabamento'
+- ÚLTIMA SESSÃO P2: estado 'esperando' → 'analise'
+- ÚLTIMA SESSÃO P2: nota 'v1 16/12: ENTRAR NA PORTA × SUBIR A ESCADA; esperando ok do CEO' → 'v3 recriada 16/12: catástrofe contínua; ENTRAR NA PORTA × SUBIR A ESCADA; esperando ok do CEO'
+
 ## 2026-12-16 18:48 · Claude
 ÚLTIMA SESSÃO P2 → esperando: v3 O Desabamento entregue (-leve), aguardando ok do CEO
 
