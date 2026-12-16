@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 14:38 · Claude
+BATATINHA P5 → esperando: imagens para o CEO
+
+- BATATINHA P5: estado 'codigo' → 'esperando'
+
+## 2026-12-16 14:38 · Claude
 NÃO PARA P1 → vozes: v2: 4 falas novas (Juvenal ×2, Mel, Igor)
 
 - NÃO PARA P1: estado 'roteiro' → 'vozes'
