@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 18:13 · Claude
+A NÉVOA P6 → som: Vozes prontas, mixando o som
+
+- A NÉVOA P6: estado 'vozes' → 'som'
+
+## 2026-12-16 18:13 · Claude
 A NÉVOA P5 → som: Vozes prontas, mixando o som
 
 - A NÉVOA P5: estado 'vozes' → 'som'
