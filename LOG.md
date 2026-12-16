@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 01:59 · Lucas (Claude)
+ALTO-FALANTE P2 para Em análise (CEO aprovou a história, pediu carro e rua detalhados)
+
+- ALTO-FALANTE P2: criado → analise
+- ALTO-FALANTE P2: nota 'V1 · continua de SAIR PELO ESTACIONAMENTO · escolha ENTRAR NA LOJA × CORRER ATÉ O CARRO · 92 s · sem capa ainda (miniatura tirada do vídeo)' → 'V1 aprovada na história e dublagem · v2 em produção: carro refeito (metal atravessando), rua/exterior detalhados, ambiente sem fim, DOUBLE CHECK, mancha em 48 s, capa · escolha ENTRAR NA LOJA × CORRER ATÉ O CARRO'
+
 ## 2026-12-16 01:57 · Lucas (Claude)
 BATATINHA P2 trocada pela v3 (double check: legenda tapava o Biel), mesmo horário 12h
 

@@ -11,7 +11,7 @@
   "conta: em quais Instagrams a série sai vem de 'contas' (lucas = @lucas.inmotions, duardo = @duardo.odu). Um item com 'conta' próprio só aparece naquela conta (ex.: PLANTÃO, que no @lucas.inmotions está na P3 e no @duardo.odu na P14).",
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta."
  ],
- "atualizado": "2026-12-16T01:57",
+ "atualizado": "2026-12-16T01:59",
  "itens": [
   {
    "secao": "criado",
@@ -232,14 +232,14 @@
    "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep06.mp4"
   },
   {
-   "secao": "criado",
+   "secao": "analise",
    "serie": "ALTO-FALANTE",
    "parte": "P2",
    "titulo": "A Rua Vai Fechar",
-   "estado": "criado",
+   "estado": "producao",
    "img": "img/altofalante-p2.jpg",
    "cor": "#6FD3FF",
-   "nota": "V1 · continua de SAIR PELO ESTACIONAMENTO · escolha ENTRAR NA LOJA × CORRER ATÉ O CARRO · 92 s · sem capa ainda (miniatura tirada do vídeo)",
+   "nota": "V1 aprovada na história e dublagem · v2 em produção: carro refeito (metal atravessando), rua/exterior detalhados, ambiente sem fim, DOUBLE CHECK, mancha em 48 s, capa · escolha ENTRAR NA LOJA × CORRER ATÉ O CARRO",
    "video": "/Volumes/PortableSSD/Animation/gelo/out/alto-falante-ep02-a-rua-vai-fechar-v1.mp4"
   },
   {
