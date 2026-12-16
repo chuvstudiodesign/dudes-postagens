@@ -1348,7 +1348,7 @@
    "cor": "#FFC21A",
    "img": "img/pontocego-ep03-capa.jpg",
    "estado": "esperando",
-   "fazendo": "Renderiza depois da P4",
+   "fazendo": "depois da P4",
    "desde": "2026-12-16T11:57"
   },
   {
@@ -1573,7 +1573,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",

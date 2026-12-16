@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 11:57 · Claude
+PONTO CEGO P5 → esperando: depois da P4
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-16 11:57 · Lucas (Claude)
 PONTO CEGO P5 → esperando: Renderiza depois da P4
 
