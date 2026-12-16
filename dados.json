@@ -1427,9 +1427,11 @@
    "titulo": "QUEDA LIVRE",
    "cor": "#46C4FF",
    "img": "img/gravidade-p5.jpg",
-   "estado": "criado",
+   "estado": "roteiro",
    "video": "/Volumes/PortableSSD/Animation/parque/out/gravidade-p5-leve.mp4",
-   "nota": "P5 QUEDA LIVRE (final) pronta: VOCÊ VENCEU + pista + TEMPORADA 2?; DOUBLE CHECK 254 quadros (58 antes + 196 no render final), 0 pendentes"
+   "nota": "P5 QUEDA LIVRE (final) pronta: VOCÊ VENCEU + pista + TEMPORADA 2?; DOUBLE CHECK 254 quadros (58 antes + 196 no render final), 0 pendentes",
+   "fazendo": "refazendo com roteiro novo (ÓRBITA)",
+   "desde": "2026-12-16T18:06"
   },
   {
    "secao": "prontos",

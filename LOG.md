@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 18:06 · Claude
+GRAVIDADE ZERO P5 → roteiro: refazendo com roteiro novo (ÓRBITA)
+
+- GRAVIDADE ZERO P5: estado 'criado' → 'roteiro'
+
+## 2026-12-16 18:06 · Claude
 GRAVIDADE ZERO P4 → roteiro: refazendo com roteiro novo (ÓRBITA)
 
 - GRAVIDADE ZERO P4: estado 'criado' → 'roteiro'
