@@ -200,9 +200,8 @@ footer{padding:32px 0 48px;color:var(--tx2);font-size:12px}
 const SECOES = [
   {id: "criado", n: 1, nome: "Criado", curto: "Criado", desc: "Já foi gerado, mas ainda não revisamos nem pedimos nenhum ajuste"},
   {id: "analise", n: 2, nome: "Em análise", curto: "Análise", desc: "Estamos revisando e lapidando: ajustes e melhorias pedidos"},
-  {id: "prontos", n: 3, nome: "Pronto para postar", curto: "Prontos", desc: "Aprovado e pronto, mas ainda sem data e hora agendadas"},
-  {id: "agendado", n: 4, nome: "Agendado", curto: "Agendado", desc: "Já tem data e hora: agendado no publicador do Mac (aba automática, lê agenda e calendário)"},
-  {id: "postadas", n: 5, nome: "Postados", curto: "Postados", desc: "Já está no Instagram"}
+  {id: "prontos", n: 3, nome: "Pronto para postar", curto: "Prontos", desc: "Saiu da análise = aprovado e agendado (pronto para postar é o mesmo que agendado)"},
+  {id: "postadas", n: 4, nome: "Postados", curto: "Postados", desc: "Já está no Instagram"}
 ];
 const IC = {
   criado: '<path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.6 10.8c.7.5 1.1 1.3 1.1 2.2h5c0-.9.4-1.7 1.1-2.2A6 6 0 0012 3z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>',
@@ -234,7 +233,7 @@ function proxima(it, todos) {
   // Postadas: mostra "P5 pronta" / "P5 em produção" se a série tem item em prontos/produção.
   if (it.proxima) return {txt: it.proxima, cls: /pront/i.test(it.proxima) ? "pr" : "ep"};
   const k = chave(it.serie);
-  const ag = todos.find(o => o.secao === "agendado" && chave(o.serie) === k);
+  const ag = todos.find(o => o.secao === "prontos" && o.agenda && chave(o.serie) === k);
   if (ag) return {txt: `${ag.parte} agendada`, cls: "pr"};
   const pr = todos.find(o => o.secao === "prontos" && chave(o.serie) === k);
   if (pr) return {txt: `${pr.parte} pronta`, cls: "pr"};
@@ -323,7 +322,7 @@ const doQuem = (it, q) => q === "todos" || chave(RESP[chave(it.serie)] || "").to
 const daConta = (it, c) => it.conta ? it.conta === c : (CONTAS[chave(it.serie)] || ["duardo"]).includes(c);
 let ULTIMO = null;
 // Aba "Agendado" (só visual; os dados continuam em secao "prontos", como o agendador do Mac espera).
-// Regra do CEO 16/12: todo agendado aparece TAMBÉM em "Pronto para postar" (nos dois lugares, só visualização).
+// Regra do CEO 16/12 (2ª): NÃO existe aba Agendado. Pronto para postar = agendado; tudo agendado aparece só em "Pronto para postar".
 // cartão de "prontos" com agenda ou que aparece agendado no calendário vira "agendado" na tela,
 // e episódio agendado no calendário sem cartão ganha um cartão virtual (capa do último postado da série).
 function comAgendados(d) {
@@ -337,17 +336,14 @@ function comAgendados(d) {
     const c = contasDe(it).map(ct => naAgenda.get(k(ct, it.serie, it.parte))).find(Boolean);
     if (c) usados.add(k(c.conta, c.serie, c.parte));
     if (!it.agenda && !c) return it;
-    // aparece nos dois lugares: continua em "Pronto para postar" e também na aba "Agendado"
-    const ag = it.agenda || c.quando;
-    return [{...it, agenda: ag}, {...it, secao: "agendado", estado: "agendado", agenda: ag, _orig: it}];
-  }).flat();
+    return {...it, agenda: it.agenda || c.quando};
+  });
   for (const c of cal) {
     if (usados.has(k(c.conta, c.serie, c.parte))) continue;
     const base = (d.itens || []).filter(o => chave(o.serie) === chave(c.serie) && contasDe(o).includes(c.conta)).find(o => o.secao === "postadas")
       || (d.itens || []).find(o => chave(o.serie) === chave(c.serie)) || {};
-    const v = {secao: "agendado", estado: "agendado", serie: c.serie, parte: c.parte, titulo: c.titulo || "", conta: c.conta,
-      agenda: c.quando, img: base.img, cor: base.cor, nota: "Agendado pelo publicador do Mac (vem do calendário).", _virtual: true};
-    itens.push(v, {...v, secao: "prontos"});
+    itens.push({secao: "prontos", estado: "pronto", serie: c.serie, parte: c.parte, titulo: c.titulo || "", conta: c.conta,
+      agenda: c.quando, img: base.img, cor: base.cor, nota: "Agendado pelo publicador do Mac (vem do calendário).", _virtual: true});
   }
   return itens;
 }
@@ -370,7 +366,7 @@ function montar(d) {
     `<a href="#${s.id}"${i === 0 ? ' class="ativa"' : ""}><i class="nst">${s.n}</i><span class="lg">${s.nome}</span><span class="ct">${s.curto}</span><b>${itens.filter(x => x.secao === s.id).length}</b></a>`).join("");
   document.getElementById("main").innerHTML = SECOES.map(s => {
     const lista = itens.filter(x => x.secao === s.id);
-    if (s.id === "prontos" || s.id === "agendado") lista.sort((a, b) => (a.agenda || "9999").localeCompare(b.agenda || "9999"));
+    if (s.id === "prontos") lista.sort((a, b) => (a.agenda || "9999").localeCompare(b.agenda || "9999"));
     if (s.id === "postadas") lista.sort((a, b) => (b.postado || "").localeCompare(a.postado || ""));
     return `<section id="${s.id}" class="${s.id}"><h2><i class="nst">${s.n}</i>${s.nome}<small>${lista.length}</small></h2>
       ${lista.length ? `<div class="grade">${lista.map(x => cartao(x, itens, todosItens.indexOf(x))).join("")}</div>` : `<p class="vazio">Nada aqui agora.</p>`}</section>`;

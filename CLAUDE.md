@@ -31,7 +31,7 @@ Nunca edite sem registrar no LOG e nunca deixe alteração sem subir: a outra pe
 ## Quando mudar de etapa
 - Episódio gerado (primeira versão pronta) → etapa 1 `criado`.
 - O CEO pediu o primeiro ajuste ou melhoria → etapa 2 `analise` (e continua nela enquanto houver lapidação).
-- O CEO aprovou e marcou dia e hora → etapa 3 `prontos` com `agenda`.
+- O CEO aprovou e marcou dia e hora → etapa 3 `prontos` com `agenda`. Pronto para postar = agendado (não existe aba Agendado, regra 16/12). Aprovado sem agenda fica em `analise` até agendar.
 - Postou → etapa 4 `postadas`.
 
 ## Regras do dados.json

@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 09:43 · Lucas (Claude)
+Aba Agendado removida: Pronto para postar = agendado; A ÚLTIMA NOITE QUENTE P2 (sem agenda) volta para Em análise
+
+- A ÚLTIMA NOITE QUENTE P2: prontos → analise
+
 ## 2026-12-16 09:34 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
