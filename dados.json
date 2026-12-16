@@ -1676,7 +1676,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
@@ -2214,18 +2214,6 @@
   },
   {
    "quando": "2026-12-18T17:00",
-   "conta": "duardo",
-   "serie": "NÃO PARA",
-   "parte": "P1",
-   "titulo": "Meio-Dia",
-   "status": "agendado",
-   "link": null,
-   "origem": "agenda",
-   "id": "naopara-p01",
-   "img": "img/cal-naopara-p01.jpg"
-  },
-  {
-   "quando": "2026-12-18T17:00",
    "conta": "lucas",
    "serie": "PLANTÃO",
    "parte": "P8",
@@ -2235,6 +2223,18 @@
    "origem": "agenda",
    "id": "plantao-p08",
    "img": "img/cal-plantao-p08.jpg"
+  },
+  {
+   "quando": "2026-12-18T19:00",
+   "conta": "duardo",
+   "serie": "NÃO PARA",
+   "parte": "P1",
+   "titulo": "Meio-Dia",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "naopara-p01",
+   "img": "img/cal-naopara-p01.jpg"
   },
   {
    "quando": "2026-12-18T19:00",
