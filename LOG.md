@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 17:00 · Agendador do Mac
+PLANTÃO P6 postado no @lucas.inmotions (agendador)
+
+- novo: PLANTÃO P6 [lucas] em postadas
+- saiu: PLANTÃO P5 [lucas] (estava em postadas)
+
 ## 2026-12-16 16:59 · Claude
 GRAVIDADE ZERO P4 → esperando: P4 pronta no 3D; esperando a cota do Gemini para 2 vozes
 
