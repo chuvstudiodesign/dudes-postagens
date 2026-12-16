@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T12:00",
+ "atualizado": "2026-12-16T12:05",
  "itens": [
   {
    "secao": "criado",
@@ -1573,7 +1573,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
@@ -1944,8 +1944,8 @@
    "serie": "A NÉVOA",
    "parte": "P4",
    "titulo": "A Espiral",
-   "status": "agendado",
-   "link": null,
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DhA4gd9Myvc/",
    "origem": "agenda",
    "id": "nevoa-p04"
   },
@@ -1955,7 +1955,7 @@
    "serie": "MIGALHA",
    "parte": "P5",
    "titulo": "O Túnel Velho",
-   "status": "agendado",
+   "status": "erro",
    "link": null,
    "origem": "agenda",
    "id": "migalha-p05"
@@ -2025,6 +2025,17 @@
    "link": null,
    "origem": "agenda",
    "id": "batatinha-p03"
+  },
+  {
+   "quando": "2026-12-17T17:00",
+   "conta": "duardo",
+   "serie": "ROCINHA",
+   "parte": "P3",
+   "titulo": "A Fuga",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "rocinha-p03"
   },
   {
    "quando": "2026-12-17T17:00",
