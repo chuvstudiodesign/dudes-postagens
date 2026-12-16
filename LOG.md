@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 18:14 · Claude
+A NÉVOA P6 → renderizando: Vozes e som prontos, render final na fila
+
+- A NÉVOA P6: estado 'som' → 'renderizando'
+
+## 2026-12-16 18:14 · Claude
 A NÉVOA P5 → renderizando: Vozes e som prontos, render final na fila
 
 - A NÉVOA P5: estado 'som' → 'renderizando'

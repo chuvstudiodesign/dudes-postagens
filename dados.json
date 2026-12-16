@@ -1486,9 +1486,9 @@
    "titulo": "",
    "cor": "#E3A24A",
    "img": "img/nevoa-p4.jpg",
-   "estado": "som",
-   "fazendo": "Vozes prontas, mixando o som",
-   "desde": "2026-12-16T18:13"
+   "estado": "renderizando",
+   "fazendo": "Vozes e som prontos, render final na fila",
+   "desde": "2026-12-16T18:14"
   },
   {
    "secao": "analise",
