@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 16:06 · Claude
+A NÉVOA P5 → doublecheck: DOUBLE CHECK antes do render
+
+- A NÉVOA P5: estado 'vozes' → 'doublecheck'
+
 ## 2026-12-16 16:03 · Claude
 GRAVIDADE ZERO P3 → esperando: P3 v2 (miolo novo) pronta no 3D + DOUBLE CHECK (175 quadros, 9 bugs corrigidos); esperando a cota do Gemini para 3 vozes
 
