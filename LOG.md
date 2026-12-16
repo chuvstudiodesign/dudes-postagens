@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 12:08 · Lucas (Claude)
+ROCINHA P3 A Fuga: capa nova e agendada 17/12 17h (@duardo.odu), Play 16h
+
+- novo: ROCINHA P3 [duardo] em prontos
+- saiu: ROCINHA P3 (estava em analise)
+
 ## 2026-12-16 12:05 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 

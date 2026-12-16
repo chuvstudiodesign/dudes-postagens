@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T12:05",
+ "atualizado": "2026-12-16T12:08",
  "itens": [
   {
    "secao": "criado",
@@ -115,14 +115,17 @@
    "nota": "V3 pronta (16/12) · PC do Matheus: furacao/out/furacao-ep03-v3.mp4 · capa padrão: furacao/out/capa-ep03-v3-padrao.jpg"
   },
   {
-   "secao": "analise",
+   "secao": "prontos",
    "serie": "ROCINHA",
    "parte": "P3",
-   "titulo": "Fuga",
-   "estado": "producao",
-   "img": "img/rocinha-p3-capa-v2.jpg",
+   "titulo": "A Fuga",
+   "estado": "pronto",
+   "img": "img/rocinha-p3-capa-v3.jpg",
    "cor": "#FF6B2C",
-   "nota": "V6 pronta; ajustes da V7 em andamento (16/12) · escolha ESQUERDA VIDIGAL × DIREITA GÁVEA · PC do Matheus: rocinha/out/rocinha-ep03-fuga-v6-INSTAGRAM.mp4 · capa padrão v2 (título na capa: FUGA)"
+   "nota": "V7 do Drive PARA POSTAR (16/12) · capa nova padrão v2 \"A FUGA\" · AGENDADO pela API no @duardo.odu 17/12 17h · Play 16h · escolha ESQUERDA: VIDIGAL × PARAR NA BLITZ",
+   "agenda": "2026-12-17T17:00",
+   "conta": "duardo",
+   "video": "/Volumes/PortableSSD/Animation/novas-drive/rocinha/drive-1612/ep03.mp4"
   },
   {
    "secao": "criado",
@@ -1573,7 +1576,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
