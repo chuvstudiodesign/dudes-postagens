@@ -1333,6 +1333,17 @@
    "estado": "esperando",
    "fazendo": "Cota de vozes do Gemini acabou: 3 falas; termina sozinho quando voltar",
    "desde": "2026-12-16T09:48"
+  },
+  {
+   "secao": "criado",
+   "serie": "PONTO CEGO",
+   "parte": "P5",
+   "titulo": "KM 417",
+   "cor": "#FFC21A",
+   "img": "img/pontocego-ep03-capa.jpg",
+   "estado": "esperando",
+   "fazendo": "Cota de vozes do Gemini acabou: 24 falas · FINAL",
+   "desde": "2026-12-16T09:48"
   }
  ],
  "responsaveis": {

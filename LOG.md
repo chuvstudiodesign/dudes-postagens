@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 09:48 · Lucas (Claude)
+PONTO CEGO P5 → esperando: Cota de vozes do Gemini acabou: 24 falas · FINAL
+
+- novo: PONTO CEGO P5 em criado
+
+## 2026-12-16 09:48 · Lucas (Claude)
 PONTO CEGO P4 → esperando: Cota de vozes do Gemini acabou: 3 falas; termina sozinho quando voltar
 
 - novo: PONTO CEGO P4 em criado
