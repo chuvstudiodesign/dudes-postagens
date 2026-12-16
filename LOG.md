@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 14:38 · Claude
+NÃO PARA P1 → vozes: v2: 4 falas novas (Juvenal ×2, Mel, Igor)
+
+- NÃO PARA P1: estado 'roteiro' → 'vozes'
+
 ## 2026-12-16 14:36 · Claude
 NÃO PARA P1 → roteiro: v2: final novo — Kombi do Juvenal passa boiando no rio e o poste tomba virando ponte faiscando: PULAR NA KOMBI × CORRER PELO POSTE
 
