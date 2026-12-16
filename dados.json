@@ -1350,7 +1350,7 @@
   {
    "secao": "criado",
    "serie": "ENTRE ESTAÇÕES",
-   "parte": "EP05",
+   "parte": "P5",
    "titulo": "A Saída",
    "cor": "#9FB4C8",
    "img": "img/play-metro.jpg",
@@ -1359,15 +1359,17 @@
    "nota": "Final da temporada: o homem vira pó, ACELERA, atravessa o trem de 91, saem na Porto Seco real; VOCÊ VENCEU + pista do relógio + TEMPORADA 2?. DOUBLE CHECK 439 quadros, 5 corrigidos, 0 pendentes"
   },
   {
-   "secao": "criado",
+   "secao": "prontos",
    "serie": "ENTRE ESTAÇÕES",
-   "parte": "EP04",
+   "parte": "P4",
    "titulo": "Zero Hora",
    "cor": "#9FB4C8",
-   "img": "img/play-metro.jpg",
-   "estado": "criado",
+   "img": "img/entreestacoes-p4.jpg",
+   "estado": "pronto",
    "video": "/Volumes/PortableSSD/Animation/metro/out/entre-estacoes-ep04-3d-v2.mp4",
-   "nota": "Zero Hora: relógio volta pra 00:00, o homem da lanterna é o maquinista, a chave na bengala; ACELERAR × FREAR. DOUBLE CHECK 415 quadros, 5 corrigidos, 0 pendentes"
+   "nota": "V2 aprovada · AGENDADO pela API no @duardo.odu: 16/12 às 17h (legenda: Entre Estações Epi:04 #fyp #pov #viralreels)",
+   "agenda": "2026-12-16T17:00",
+   "conta": "duardo"
   },
   {
    "secao": "criado",
@@ -1550,7 +1552,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",

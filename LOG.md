@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 10:13 · Lucas (Claude)
+ENTRE ESTAÇÕES P4 aprovada e agendada 16/12 17h (@duardo.odu)
+
+- novo: ENTRE ESTAÇÕES P4 [duardo] em prontos
+- saiu: ENTRE ESTAÇÕES EP05 (estava em criado)
+- saiu: ENTRE ESTAÇÕES EP04 (estava em criado)
+
 ## 2026-12-16 10:13 · Claude
 ENTRE ESTAÇÕES P5 → criado: V2 · FINAL · capa v3
 
