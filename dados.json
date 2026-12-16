@@ -286,11 +286,11 @@
    "serie": "BATATINHA",
    "parte": "P5",
    "titulo": "Lá Fora",
-   "estado": "renderizando",
+   "estado": "criado",
    "img": "img/batatinha-p5.jpg",
    "cor": "#6BFF4F",
-   "nota": "V2 · FINAL da temporada · fechando a pista + TEMPORADA 2? e o DOUBLE CHECK",
-   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep05-v2.mp4"
+   "nota": "V3 · FINAL da temporada · VOCÊ VENCEU + pista + TEMPORADA 2?",
+   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep05-v3.mp4"
   },
   {
    "secao": "prontos",

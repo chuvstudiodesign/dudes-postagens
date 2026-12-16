@@ -3,6 +3,12 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 09:48 · Lucas (Claude)
+BATATINHA P5 → criado: V3 · FINAL da temporada · VOCÊ VENCEU + pista + TEMPORADA 2?
+
+- BATATINHA P5: estado 'renderizando' → 'criado'
+- BATATINHA P5: nota 'V2 · FINAL da temporada · fechando a pista + TEMPORADA 2? e o DOUBLE CHECK' → 'V3 · FINAL da temporada · VOCÊ VENCEU + pista + TEMPORADA 2?'
+
+## 2026-12-16 09:48 · Lucas (Claude)
 ALTO-FALANTE P2 → codigo: V2: refazendo o carro e a rua com ambiente sem fim
 
 - ALTO-FALANTE P2: estado 'producao' → 'codigo'
