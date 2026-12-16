@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 11:01 · Lucas (Claude)
+MIGALHA P5: agenda das 12h trocada para a v2
+
+- MIGALHA P5 [lucas]: nota 'AGENDADO pela API no @lucas.inmotions: 16/12 às 12h (legenda: Migalha Epi: 05 #fyp #pov #viralreels)' → 'V2 (9 bugs visuais corrigidos) · AGENDADO pela API no @lucas.inmotions: 16/12 às 12h (legenda: Migalha Epi: 05 #fyp #pov #viralreels)'
+
 ## 2026-12-16 10:59 · Claude
 GRAVIDADE ZERO P4 → doublecheck: P4 O TOPO: 3D pronto, DOUBLE CHECK nos quadros (portinhola, armário, mão)
 

@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T10:59",
+ "atualizado": "2026-12-16T11:01",
  "itens": [
   {
    "secao": "criado",
@@ -230,8 +230,8 @@
    "estado": "pronto",
    "img": "img/migalha-p5.jpg",
    "cor": "#FFB627",
-   "nota": "AGENDADO pela API no @lucas.inmotions: 16/12 às 12h (legenda: Migalha Epi: 05 #fyp #pov #viralreels)",
-   "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep05.mp4",
+   "nota": "V2 (9 bugs visuais corrigidos) · AGENDADO pela API no @lucas.inmotions: 16/12 às 12h (legenda: Migalha Epi: 05 #fyp #pov #viralreels)",
+   "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep05-v2.mp4",
    "agenda": "2026-12-16T12:00",
    "conta": "lucas"
   },
@@ -1558,7 +1558,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
