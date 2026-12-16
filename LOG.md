@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 10:11 · Claude
+BATATINHA P5 → analise: V4 · floresta e escritório refeitos
+
+- BATATINHA P5: estado 'doublecheck' → 'analise'
+- BATATINHA P5: nota 'V3 · FINAL da temporada · VOCÊ VENCEU + pista + TEMPORADA 2?' → 'V4 · floresta e escritório refeitos'
+
 ## 2026-12-16 10:10 · Claude
 BATATINHA P5 → doublecheck: V4 renderizada, conferindo as folhas
 
