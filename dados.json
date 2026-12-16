@@ -1355,7 +1355,7 @@
    "parte": "P5",
    "titulo": "A Saída",
    "cor": "#9FB4C8",
-   "img": "img/play-metro.jpg",
+   "img": "img/entreestacoes-p5.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/metro/out/entre-estacoes-ep05-3d-v2.mp4",
    "nota": "Final da temporada: o homem vira pó, ACELERA, atravessa o trem de 91, saem na Porto Seco real; VOCÊ VENCEU + pista do relógio + TEMPORADA 2?. DOUBLE CHECK 439 quadros, 5 corrigidos, 0 pendentes"
@@ -1383,17 +1383,6 @@
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep01-v1.mp4",
    "nota": "Ep01 MEIO-DIA v1 · DOUBLE CHECK ok · escolha MEL NAS COSTAS × PULAR NO ESTRADO"
-  },
-  {
-   "secao": "criado",
-   "serie": "ENTRE ESTAÇÕES",
-   "parte": "P5",
-   "titulo": "",
-   "cor": "#9FB4C8",
-   "img": "img/play-metro.jpg",
-   "video": "/Volumes/PortableSSD/Animation/metro/out/entre-estacoes-ep05-3d-v2.mp4",
-   "estado": "criado",
-   "nota": "V2 · FINAL · capa v3"
   }
  ],
  "responsaveis": {
