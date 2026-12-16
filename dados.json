@@ -1352,9 +1352,9 @@
    "titulo": "",
    "cor": "#9FB4C8",
    "img": "img/play-metro.jpg",
-   "estado": "esperando",
-   "fazendo": "na fila do render, depois do Ep04",
-   "desde": "2026-12-16T09:50"
+   "estado": "renderizando",
+   "fazendo": "render final (DOUBLE CHECK pré-render ok)",
+   "desde": "2026-12-16T09:57"
   },
   {
    "secao": "criado",
