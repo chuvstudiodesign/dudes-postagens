@@ -1569,7 +1569,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
@@ -2021,6 +2021,17 @@
    "link": null,
    "origem": "agenda",
    "id": "batatinha-p04"
+  },
+  {
+   "quando": "2026-12-18T12:00",
+   "conta": "lucas",
+   "serie": "ALTO-FALANTE",
+   "parte": "P2",
+   "titulo": "A Rua",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "altofalante-p02"
   },
   {
    "quando": "2026-12-18T17:00",
