@@ -2086,8 +2086,8 @@
    "serie": "PLANTÃO",
    "parte": "P6",
    "titulo": "A Escada",
-   "status": "agendado",
-   "link": null,
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DhBaQx6TD7g/",
    "origem": "agenda",
    "id": "plantao-p06",
    "img": "img/cal-plantao-p06.jpg"
