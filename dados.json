@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T16:18",
+ "atualizado": "2026-12-16T16:29",
  "itens": [
   {
    "secao": "criado",
@@ -1490,6 +1490,17 @@
    "estado": "esperando",
    "fazendo": "Imagem, som e capa prontos; vozes às 5h, quando a cota do Gemini volta",
    "desde": "2026-12-16T16:12"
+  },
+  {
+   "secao": "criado",
+   "serie": "ZUMBIDO",
+   "parte": "EP08",
+   "titulo": "",
+   "cor": "#E8323C",
+   "img": "img/zumbido-ep07-capa.jpg",
+   "estado": "renderizando",
+   "fazendo": "refeito: prévia 08+09 (faltam 11 falas, cota)",
+   "desde": "2026-12-16T16:29"
   }
  ],
  "responsaveis": {

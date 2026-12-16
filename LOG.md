@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 16:29 · Claude
+ZUMBIDO EP08 → renderizando: refeito: prévia 08+09 (faltam 11 falas, cota)
+
+- novo: ZUMBIDO EP08 em criado
+
 ## 2026-12-16 16:18 · Claude
 GRAVIDADE ZERO P4 → esperando: P4 pronta no 3D; esperando a cota do Gemini para 2 vozes
 
