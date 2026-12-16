@@ -11,7 +11,7 @@
   "conta: em quais Instagrams a série sai vem de 'contas' (lucas = @lucas.inmotions, duardo = @duardo.odu). Um item com 'conta' próprio só aparece naquela conta (ex.: PLANTÃO, que no @lucas.inmotions está na P3 e no @duardo.odu na P14).",
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta."
  ],
- "atualizado": "2026-12-15T20:27",
+ "atualizado": "2026-12-15T21:02",
  "itens": [
   {
    "secao": "criado",
@@ -69,14 +69,15 @@
    "video": "/Volumes/PortableSSD/Animation/linha/out/fim-da-linha-ep07.mp4"
   },
   {
-   "secao": "criado",
+   "secao": "prontos",
    "serie": "A NÉVOA",
    "parte": "P4",
    "titulo": "A Espiral",
-   "estado": "criado",
+   "estado": "pronto",
    "img": "img/nevoa-p4.jpg",
    "cor": "#E3A24A",
-   "video": "/Volumes/PortableSSD/Animation/duardo/out/nevoa-ep04-3d-leve.mp4"
+   "video": "/Volumes/PortableSSD/Animation/duardo/out/nevoa-ep04-3d-leve.mp4",
+   "agenda": "2026-12-16T12:00"
   },
   {
    "secao": "analise",
@@ -1192,10 +1193,17 @@
      "insta": true,
      "dudes": true,
      "video": "/Volumes/PortableSSD/Animation/duardo/out/nevoa-ep03-v3-3d-leve.mp4"
+    },
+    {
+     "parte": "P4",
+     "titulo": "A Espiral",
+     "insta": false,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/duardo/out/nevoa-ep04-3d-leve.mp4"
     }
    ],
-   "postado": "2026-11-14",
-   "postadoAprox": true
+   "postado": "2026-12-15",
+   "nota": "P3 postada no @duardo.odu em 15/12 às 21h (API). P4 agendada 16/12 12h."
   },
   {
    "secao": "postadas",

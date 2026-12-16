@@ -2,6 +2,15 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-15 21:02 · Lucas (Claude)
+A NÉVOA: P3 postada no @duardo.odu hoje às 21h (API); P4 agendada para 16/12 12h
+
+- A NÉVOA P3: postado '2026-11-14' → '2026-12-15'
+- A NÉVOA P3: nota '' → 'P3 postada no @duardo.odu em 15/12 às 21h (API). P4 agendada 16/12 12h.'
+- A NÉVOA P3: episódio P4 entrou na lista
+- A NÉVOA P4: criado → prontos
+- A NÉVOA P4: agenda '' → '2026-12-16T12:00'
+
 ## 2026-12-15 20:27 · Lucas (Claude)
 GRAVIDADE ZERO P3: vídeo ligado ao cartão (parque/out/gravidade-ep03.mp4, 07/12)
 
