@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 10:24 · Claude
+NÃO PARA P1 → doublecheck: DOUBLE CHECK pré-render: conta no código e folhas de quadros
+
+- NÃO PARA P1: estado 'som' → 'doublecheck'
+
+## 2026-12-16 10:24 · Claude
 NÃO PARA P1 → som: Mixando os efeitos reais em 360°
 
 - NÃO PARA P1: estado 'codigo' → 'som'

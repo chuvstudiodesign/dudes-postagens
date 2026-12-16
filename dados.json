@@ -1380,8 +1380,8 @@
    "titulo": "",
    "cor": "#EE1844",
    "img": "",
-   "estado": "som",
-   "fazendo": "Mixando os efeitos reais em 360°",
+   "estado": "doublecheck",
+   "fazendo": "DOUBLE CHECK pré-render: conta no código e folhas de quadros",
    "desde": "2026-12-16T10:24"
   },
   {
