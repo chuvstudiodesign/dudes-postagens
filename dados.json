@@ -1455,6 +1455,17 @@
    "estado": "vozes",
    "fazendo": "Gerando as vozes que faltam das Partes 5 e 6 (final)",
    "desde": "2026-12-16T15:49"
+  },
+  {
+   "secao": "criado",
+   "serie": "A CABANA",
+   "parte": "P3",
+   "titulo": "",
+   "cor": "#EE1844",
+   "img": "",
+   "estado": "vozes",
+   "fazendo": "conferindo vozes do Max e do Sam",
+   "desde": "2026-12-16T15:49"
   }
  ],
  "responsaveis": {

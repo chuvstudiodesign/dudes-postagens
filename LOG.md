@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 15:49 · Claude
+A CABANA P3 → vozes: conferindo vozes do Max e do Sam
+
+- novo: A CABANA P3 em criado
+
+## 2026-12-16 15:49 · Claude
 A NÉVOA P5 → vozes: Gerando as vozes que faltam das Partes 5 e 6 (final)
 
 - novo: A NÉVOA P5 em criado
