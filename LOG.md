@@ -3,6 +3,16 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 18:19 · Lucas (Claude)
+CABANA: P3/P4 com o mesmo nome da série (estavam como A CABANA) e responsável Lucas
+
+- novo: CABANA P4 em criado
+- novo: CABANA P3 em criado
+- saiu: A CABANA P4 (estava em criado)
+- saiu: A CABANA P3 (estava em criado)
+- responsaveis A CABANA: Lucas → None
+- responsaveis CABANA: Matheus → Lucas
+
+## 2026-12-16 18:19 · Lucas (Claude)
 A CABANA passa a ser do Lucas
 
 - responsaveis A CABANA: None → Lucas

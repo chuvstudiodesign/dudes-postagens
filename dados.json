@@ -1459,7 +1459,7 @@
   },
   {
    "secao": "criado",
-   "serie": "A CABANA",
+   "serie": "CABANA",
    "parte": "P3",
    "titulo": "Pela janela",
    "cor": "#EE1844",
@@ -1470,7 +1470,7 @@
   },
   {
    "secao": "criado",
-   "serie": "A CABANA",
+   "serie": "CABANA",
    "parte": "P4",
    "titulo": "",
    "cor": "#EE1844",
@@ -1540,7 +1540,7 @@
   "MIGALHA": "Lucas",
   "A NÉVOA": "Lucas",
   "ENTRE ESTAÇÕES": "Lucas",
-  "CABANA": "Matheus",
+  "CABANA": "Lucas",
   "DESAPARECIDO": "Lucas",
   "PIPA SEM LINHA": "Matheus",
   "DEBAIXO DA CAMA": "Matheus",
@@ -1563,8 +1563,7 @@
   "O ÚLTIMO ANDAR": "Matheus",
   "MARÉ ZERO": "Matheus",
   "RAIZ": "Lucas",
-  "NÃO PARA": "Lucas",
-  "A CABANA": "Lucas"
+  "NÃO PARA": "Lucas"
  },
  "contas": {
   "MIGALHA": [
