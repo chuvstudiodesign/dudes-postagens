@@ -1384,15 +1384,17 @@
    "conta": "duardo"
   },
   {
-   "secao": "criado",
+   "secao": "prontos",
    "serie": "NÃO PARA",
    "parte": "P1",
-   "titulo": "MEIO-DIA",
-   "cor": "#EE1844",
-   "img": "",
-   "estado": "criado",
+   "titulo": "Meio-Dia",
+   "cor": "#FF7A1A",
+   "img": "img/naopara-p1-capa-v2.jpg",
+   "estado": "pronto",
    "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep01-v2.mp4",
-   "nota": "v2 56 s: personagens molde RAIZ, final novo PULAR NA KOMBI × CORRER PELO POSTE; capa naopara-p01-v2.jpg"
+   "nota": "V2 aprovada (16/12): personagens no estilo RAIZ, 56 s, PULAR NA KOMBI × CORRER PELO POSTE · AGENDADO pela API no @duardo.odu: 18/12 às 17h · Play 16h",
+   "agenda": "2026-12-18T17:00",
+   "conta": "duardo"
   },
   {
    "secao": "criado",
@@ -1589,10 +1591,10 @@
    "duardo"
   ],
   "NÃO PARA": [
-   "lucas"
+   "duardo"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",

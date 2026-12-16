@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 15:09 · Lucas (Claude)
+NÃO PARA P1 aprovada e agendada no @duardo.odu 18/12 17h (Play 16h); série passa para o @duardo
+
+- novo: NÃO PARA P1 [duardo] em prontos
+- saiu: NÃO PARA P1 (estava em criado)
+- contas NÃO PARA: ['lucas'] → ['duardo']
+
 ## 2026-12-16 15:09 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
