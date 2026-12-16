@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 12:25 · Claude
+GRAVIDADE ZERO P4 → esperando: P4 pronta no 3D; esperando a cota do Gemini para 17 vozes
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-16 12:19 · Claude
 PONTO CEGO P5 → criado: KM 417 FINAL — VENCEU + pista + TEMPORADA 2? · DOUBLE CHECK 151 quadros, 2 bugs corrigidos, 0 pendentes
 
