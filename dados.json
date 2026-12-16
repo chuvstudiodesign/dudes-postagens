@@ -1576,7 +1576,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
@@ -1995,14 +1995,14 @@
   {
    "quando": "2026-12-16T19:00",
    "conta": "duardo",
-   "serie": "ENTRE ESTAÇÕES",
-   "parte": "P5",
-   "titulo": "A Saída",
+   "serie": "ROCINHA",
+   "parte": "P3",
+   "titulo": "A Fuga",
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "entreestacoes-p05",
-   "img": "img/cal-entreestacoes-p05.jpg"
+   "id": "rocinha-p03",
+   "img": "img/cal-rocinha-p03.jpg"
   },
   {
    "quando": "2026-12-16T19:00",
@@ -2043,14 +2043,14 @@
   {
    "quando": "2026-12-17T17:00",
    "conta": "duardo",
-   "serie": "ROCINHA",
-   "parte": "P3",
-   "titulo": "A Fuga",
+   "serie": "ENTRE ESTAÇÕES",
+   "parte": "P5",
+   "titulo": "A Saída",
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "rocinha-p03",
-   "img": "img/cal-rocinha-p03.jpg"
+   "id": "entreestacoes-p05",
+   "img": "img/cal-entreestacoes-p05.jpg"
   },
   {
    "quando": "2026-12-17T17:00",

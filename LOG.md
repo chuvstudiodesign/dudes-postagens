@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 12:10 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-16 12:10 · Lucas (Claude)
 Troca: ROCINHA P3 hoje 16/12 19h; ENTRE ESTAÇÕES P5 17/12 17h (@duardo.odu; Play 1 h antes)
 
