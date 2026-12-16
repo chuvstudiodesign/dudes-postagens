@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 00:46 · Lucas (Claude)
+BATATINHA P2 v2 'Cair Não Era Morrer' na etapa 1 Criado (miniatura) + calendário sincronizado
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-16 00:46 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
