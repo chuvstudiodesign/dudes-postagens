@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 09:59 · Claude
+BATATINHA P5 → codigo: V4: refazendo a floresta e o escritório
+
+- BATATINHA P5: estado 'criado' → 'codigo'
+
 ## 2026-12-16 09:59 · Lucas (Claude)
 BATATINHA P3 e P4 v4 aprovadas e agendadas (17/12 12h e 19h)
 

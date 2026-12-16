@@ -290,11 +290,13 @@
    "serie": "BATATINHA",
    "parte": "P5",
    "titulo": "Lá Fora",
-   "estado": "criado",
+   "estado": "codigo",
    "img": "img/batatinha-p5.jpg",
    "cor": "#6BFF4F",
    "nota": "V3 · FINAL da temporada · VOCÊ VENCEU + pista + TEMPORADA 2?",
-   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep05-v3.mp4"
+   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep05-v3.mp4",
+   "fazendo": "V4: refazendo a floresta e o escritório",
+   "desde": "2026-12-16T09:59"
   },
   {
    "secao": "prontos",
@@ -1541,7 +1543,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
