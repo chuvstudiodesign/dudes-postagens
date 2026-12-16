@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T11:24",
+ "atualizado": "2026-12-16T11:27",
  "itens": [
   {
    "secao": "criado",
@@ -1350,15 +1350,17 @@
    "desde": "2026-12-16T10:17"
   },
   {
-   "secao": "criado",
+   "secao": "prontos",
    "serie": "ENTRE ESTAÇÕES",
    "parte": "P5",
    "titulo": "A Saída",
    "cor": "#9FB4C8",
    "img": "img/entreestacoes-p5.jpg",
-   "estado": "criado",
+   "estado": "pronto",
    "video": "/Volumes/PortableSSD/Animation/metro/out/entre-estacoes-ep05-3d-v2.mp4",
-   "nota": "Final da temporada: o homem vira pó, ACELERA, atravessa o trem de 91, saem na Porto Seco real; VOCÊ VENCEU + pista do relógio + TEMPORADA 2?. DOUBLE CHECK 439 quadros, 5 corrigidos, 0 pendentes"
+   "nota": "V2 aprovada · FINAL da série · AGENDADO pela API no @duardo.odu: 16/12 às 19h",
+   "agenda": "2026-12-16T19:00",
+   "conta": "duardo"
   },
   {
    "secao": "prontos",
@@ -1569,7 +1571,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",

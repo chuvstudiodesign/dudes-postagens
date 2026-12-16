@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 11:27 · Lucas (Claude)
+ENTRE ESTAÇÕES P5 (final) aprovada e agendada 16/12 19h
+
+- novo: ENTRE ESTAÇÕES P5 [duardo] em prontos
+- saiu: ENTRE ESTAÇÕES P5 (estava em criado)
+
 ## 2026-12-16 11:24 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
