@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 15:33 · Lucas (Claude)
+MIGALHA P6 V7b aprovada e agendada 20/12 12h (Play 11h)
+
+- novo: MIGALHA P6 [lucas] em prontos
+- saiu: MIGALHA P6 (estava em analise)
+
 ## 2026-12-16 15:29 · Lucas (Claude)
 OLHO DO FURACÃO P3: um card por conta (estava duplicado no @duardo.odu)
 

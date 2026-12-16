@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T15:29",
+ "atualizado": "2026-12-16T15:33",
  "itens": [
   {
    "secao": "criado",
@@ -335,15 +335,17 @@
    ]
   },
   {
-   "secao": "analise",
+   "secao": "prontos",
    "serie": "MIGALHA",
    "parte": "P6",
    "titulo": "A Colônia",
-   "estado": "analise",
+   "estado": "pronto",
    "img": "img/migalha-p6.jpg",
    "cor": "#FFB627",
-   "nota": "V7 · mais dinâmica (1:23)",
-   "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep06-v7b.mp4"
+   "nota": "V7b aprovada · FINAL da temporada · AGENDADO pela API no @lucas.inmotions: 20/12 às 12h (legenda: Migalha Epi: 06 #fyp #pov #viralreels) · Play 11h",
+   "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep06-v7b.mp4",
+   "conta": "lucas",
+   "agenda": "2026-12-20T12:00"
   },
   {
    "secao": "prontos",
