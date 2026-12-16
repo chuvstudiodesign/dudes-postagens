@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 15:49 · Claude
+A NÉVOA P5 → vozes: Gerando as vozes que faltam das Partes 5 e 6 (final)
+
+- novo: A NÉVOA P5 em criado
+
 ## 2026-12-16 15:40 · Claude
 GRAVIDADE ZERO P4 → esperando: faltam 3 vozes (b07 d16 d17); cota das chaves acabou de novo
 

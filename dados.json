@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T15:40",
+ "atualizado": "2026-12-16T15:49",
  "itens": [
   {
    "secao": "criado",
@@ -1444,6 +1444,17 @@
    "agenda": "2026-12-19T12:00",
    "video": "/Volumes/PortableSSD/Animation/furacao/out/olho-do-furacao-ep02.mp4",
    "nota": "Só no @lucas.inmotions (no @duardo já saiu em 08/12) · AGENDADO 19/12 12h (sai 11h55) · antes da P3"
+  },
+  {
+   "secao": "criado",
+   "serie": "A NÉVOA",
+   "parte": "P5",
+   "titulo": "",
+   "cor": "#E3A24A",
+   "img": "img/nevoa-p4.jpg",
+   "estado": "vozes",
+   "fazendo": "Gerando as vozes que faltam das Partes 5 e 6 (final)",
+   "desde": "2026-12-16T15:49"
   }
  ],
  "responsaveis": {
