@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 09:48 · Lucas (Claude)
+ALTO-FALANTE P2 → codigo: V2: refazendo o carro e a rua com ambiente sem fim
+
+- ALTO-FALANTE P2: estado 'producao' → 'codigo'
+
+## 2026-12-16 09:48 · Lucas (Claude)
 MIGALHA P6 → renderizando: V3: cabeça do gigante reta (render/stills)
 
 - MIGALHA P6: estado 'producao' → 'renderizando'
