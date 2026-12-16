@@ -2,6 +2,16 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 16:45 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- (sem mudança nos itens; só texto ou ordem)
+
+## 2026-12-16 16:45 · Lucas (Claude)
+Troca de datas @duardo: PONTO CEGO P4 16/12 19h, ROCINHA P3 17/12 19h, PONTO CEGO P5 17/12 12h, NOITE QUENTE P2 18/12 12h
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-16 16:45 · Claude
 ZUMBIDO EP08 → esperando: refeito + cópias: prévia 2 pronta; 12 falas esperando cota
 

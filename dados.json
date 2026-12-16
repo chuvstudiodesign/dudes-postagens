@@ -1676,7 +1676,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
@@ -2095,14 +2095,14 @@
   {
    "quando": "2026-12-16T19:00",
    "conta": "duardo",
-   "serie": "ROCINHA",
-   "parte": "P3",
-   "titulo": "A Fuga",
+   "serie": "PONTO CEGO",
+   "parte": "P4",
+   "titulo": "O Mural",
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "rocinha-p03",
-   "img": "img/cal-rocinha-p03.jpg"
+   "id": "pontocego-p04",
+   "img": "img/cal-pontocego-p04.jpg"
   },
   {
    "quando": "2026-12-16T19:00",
@@ -2119,14 +2119,14 @@
   {
    "quando": "2026-12-17T12:00",
    "conta": "duardo",
-   "serie": "A ÚLTIMA NOITE QUENTE",
-   "parte": "P2",
-   "titulo": "O Cinema",
+   "serie": "PONTO CEGO",
+   "parte": "P5",
+   "titulo": "KM 417",
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "noitequente-p02",
-   "img": "img/cal-noitequente-p02.jpg"
+   "id": "pontocego-p05",
+   "img": "img/cal-pontocego-p05.jpg"
   },
   {
    "quando": "2026-12-17T12:00",
@@ -2167,14 +2167,14 @@
   {
    "quando": "2026-12-17T19:00",
    "conta": "duardo",
-   "serie": "PONTO CEGO",
-   "parte": "P4",
-   "titulo": "O Mural",
+   "serie": "ROCINHA",
+   "parte": "P3",
+   "titulo": "A Fuga",
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "pontocego-p04",
-   "img": "img/cal-pontocego-p04.jpg"
+   "id": "rocinha-p03",
+   "img": "img/cal-rocinha-p03.jpg"
   },
   {
    "quando": "2026-12-17T19:00",
@@ -2191,14 +2191,14 @@
   {
    "quando": "2026-12-18T12:00",
    "conta": "duardo",
-   "serie": "PONTO CEGO",
-   "parte": "P5",
-   "titulo": "KM 417",
+   "serie": "A ÚLTIMA NOITE QUENTE",
+   "parte": "P2",
+   "titulo": "O Cinema",
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "pontocego-p05",
-   "img": "img/cal-pontocego-p05.jpg"
+   "id": "noitequente-p02",
+   "img": "img/cal-noitequente-p02.jpg"
   },
   {
    "quando": "2026-12-18T12:00",
