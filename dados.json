@@ -1412,8 +1412,8 @@
    "titulo": "O Topo",
    "cor": "#46C4FF",
    "img": "img/gravidade-p4.jpg",
-   "estado": "som",
-   "fazendo": "vozes completas; mixando o som 360°",
+   "estado": "renderizando",
+   "fazendo": "render final da P4 (O TOPO)",
    "desde": "2026-12-16T17:37"
   },
   {

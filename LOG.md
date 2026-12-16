@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 17:37 · Claude
+GRAVIDADE ZERO P4 → renderizando: render final da P4 (O TOPO)
+
+- GRAVIDADE ZERO P4: estado 'som' → 'renderizando'
+
+## 2026-12-16 17:37 · Claude
 GRAVIDADE ZERO P4 → som: vozes completas; mixando o som 360°
 
 - GRAVIDADE ZERO P4: estado 'esperando' → 'som'
