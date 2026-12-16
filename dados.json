@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T10:12",
+ "atualizado": "2026-12-16T10:13",
  "itens": [
   {
    "secao": "criado",
@@ -1379,6 +1379,17 @@
    "estado": "codigo",
    "fazendo": "Vozes prontas; montando a feira 3D (rua, barracas, Kombi, piche)",
    "desde": "2026-12-16T10:09"
+  },
+  {
+   "secao": "criado",
+   "serie": "ENTRE ESTAÇÕES",
+   "parte": "P5",
+   "titulo": "",
+   "cor": "#9FB4C8",
+   "img": "img/play-metro.jpg",
+   "video": "/Volumes/PortableSSD/Animation/metro/out/entre-estacoes-ep05-3d-v2.mp4",
+   "estado": "criado",
+   "nota": "V2 · FINAL · capa v3"
   }
  ],
  "responsaveis": {

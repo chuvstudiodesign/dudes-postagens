@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 10:13 · Claude
+ENTRE ESTAÇÕES P5 → criado: V2 · FINAL · capa v3
+
+- novo: ENTRE ESTAÇÕES P5 em criado
+
 ## 2026-12-16 10:12 · Claude
 PONTO CEGO P5 → vozes: gerando as 24 falas do final
 
