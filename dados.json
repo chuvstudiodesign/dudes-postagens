@@ -1414,9 +1414,11 @@
    "titulo": "O TOPO",
    "cor": "#46C4FF",
    "img": "img/gravidade-p4.jpg",
-   "estado": "criado",
+   "estado": "roteiro",
    "video": "/Volumes/PortableSSD/Animation/parque/out/gravidade-p4-leve.mp4",
-   "nota": "P4 O TOPO pronta; DOUBLE CHECK 267 quadros (66 antes + 201 no render final), 0 pendentes"
+   "nota": "P4 O TOPO pronta; DOUBLE CHECK 267 quadros (66 antes + 201 no render final), 0 pendentes",
+   "fazendo": "refazendo com roteiro novo (ÓRBITA)",
+   "desde": "2026-12-16T18:06"
   },
   {
    "secao": "criado",
