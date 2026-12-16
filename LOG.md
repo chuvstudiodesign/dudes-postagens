@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 11:44 · Lucas (Claude)
+A ÚLTIMA NOITE QUENTE P2 agendada 17/12 12h (@duardo.odu), Play 11h
+
+- novo: A ÚLTIMA NOITE QUENTE P2 [duardo] em prontos
+- saiu: A ÚLTIMA NOITE QUENTE P2 (estava em analise)
+
 ## 2026-12-16 11:36 · Lucas (Claude)
 GRAVIDADE ZERO: P3 antiga tirada do painel (sem vídeo); P3, P4 e P5 novas paradas esperando vozes
 
