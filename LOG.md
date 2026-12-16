@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 10:06 · Claude
+BATATINHA P5 → doublecheck: V4: floresta e sala refeitas, conferindo 24 quadros antes do render
+
+- BATATINHA P5: estado 'codigo' → 'doublecheck'
+
 ## 2026-12-16 10:05 · Claude
 ENTRE ESTAÇÕES EP05 → criado: Final da temporada: o homem vira pó, ACELERA, atravessa o trem de 91, saem na Porto Seco real; VOCÊ VENCEU + pista do relógio + TEMPORADA 2?. DOUBLE CHECK 439 quadros, 5 corrigidos, 0 pendentes
 
