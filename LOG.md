@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 18:48 · Claude
+CABANA P3 → criado: v2 pronta: mata em camadas + bicho novo longe (sem agendar)
+
+- CABANA P3: estado 'renderizando' → 'criado'
+- CABANA P3: nota 'Parte 3 'Pela janela' v1 entregue' → 'v2 pronta: mata em camadas + bicho novo longe (sem agendar)'
+
 ## 2026-12-16 18:44 · Lucas (Claude)
 A NÉVOA P5 e P6: título e capa certos nos cartões
 
