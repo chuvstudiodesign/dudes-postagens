@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 11:03 · Claude
+GRAVIDADE ZERO P4 → esperando: P4 pronta no 3D; esperando a cota do Gemini para 27 vozes
+
+- GRAVIDADE ZERO P4: estado 'doublecheck' → 'esperando'
+
 ## 2026-12-16 11:01 · Lucas (Claude)
 MIGALHA P5: agenda das 12h trocada para a v2
 
