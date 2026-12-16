@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 09:57 · Claude
+NÃO PARA P1 → roteiro: Lendo a referência e escrevendo a premissa
+
+- novo: NÃO PARA P1 em criado
+
+## 2026-12-16 09:57 · Claude
 ENTRE ESTAÇÕES EP05 → renderizando: render final (DOUBLE CHECK pré-render ok)
 
 - ENTRE ESTAÇÕES EP05: estado 'esperando' → 'renderizando'

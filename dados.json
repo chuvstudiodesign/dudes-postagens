@@ -1366,6 +1366,17 @@
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/metro/out/entre-estacoes-ep04-3d-v2.mp4",
    "nota": "Zero Hora: relógio volta pra 00:00, o homem da lanterna é o maquinista, a chave na bengala; ACELERAR × FREAR. DOUBLE CHECK 415 quadros, 5 corrigidos, 0 pendentes"
+  },
+  {
+   "secao": "criado",
+   "serie": "NÃO PARA",
+   "parte": "P1",
+   "titulo": "",
+   "cor": "#EE1844",
+   "img": "",
+   "estado": "roteiro",
+   "fazendo": "Lendo a referência e escrevendo a premissa",
+   "desde": "2026-12-16T09:57"
   }
  ],
  "responsaveis": {
