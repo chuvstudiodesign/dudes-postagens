@@ -228,17 +228,54 @@
    "nota": "Série nova · PC do Matheus: ultimachamada/out/ep01-ultimachamada-v2.mp4 · capa padrão v2 (título na capa: O QUINTO)"
   },
   {
-   "secao": "prontos",
+   "secao": "postadas",
    "serie": "MIGALHA",
    "parte": "P5",
    "titulo": "O Túnel Velho",
-   "estado": "pronto",
+   "estado": "postado",
    "img": "img/migalha-p5.jpg",
    "cor": "#FFB627",
-   "nota": "V2 (9 bugs visuais corrigidos) · AGENDADO pela API no @lucas.inmotions: 16/12 às 12h (legenda: Migalha Epi: 05 #fyp #pov #viralreels)",
+   "nota": "No Instagram 16/12 12h12 (https://www.instagram.com/reel/DhA5T9gvy8f/) e no Play",
    "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep05-v2.mp4",
-   "agenda": "2026-12-16T12:00",
-   "conta": "lucas"
+   "conta": "lucas",
+   "postado": "2026-12-16",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "O Céu Xadrez",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep01-v3-leve.mp4"
+    },
+    {
+     "parte": "P2",
+     "titulo": "O Palito",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep02-v9-leve.mp4"
+    },
+    {
+     "parte": "P3",
+     "titulo": "O Lacre",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep03-v5-leve.mp4"
+    },
+    {
+     "parte": "P4",
+     "titulo": "A Rainha",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep04-v4.mp4"
+    },
+    {
+     "parte": "P5",
+     "titulo": "O Túnel Velho",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep05-v2.mp4"
+    }
+   ]
   },
   {
    "secao": "analise",
@@ -720,48 +757,6 @@
     }
    ],
    "postado": "2026-12-02"
-  },
-  {
-   "secao": "postadas",
-   "serie": "MIGALHA",
-   "parte": "P4",
-   "titulo": "A Rainha",
-   "estado": "postado",
-   "img": "img/migalha-p4.jpg",
-   "cor": "#FFB627",
-   "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep04-v4.mp4",
-   "eps": [
-    {
-     "parte": "P1",
-     "titulo": "O Céu Xadrez",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep01-v3-leve.mp4"
-    },
-    {
-     "parte": "P2",
-     "titulo": "O Palito",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep02-v9-leve.mp4"
-    },
-    {
-     "parte": "P3",
-     "titulo": "O Lacre",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep03-v5-leve.mp4"
-    },
-    {
-     "parte": "P4",
-     "titulo": "A Rainha",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep04-v4.mp4"
-    }
-   ],
-   "postado": "2026-12-01",
-   "postadoAprox": true
   },
   {
    "secao": "postadas",
@@ -1576,7 +1571,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",

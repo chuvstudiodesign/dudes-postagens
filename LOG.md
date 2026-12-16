@@ -2,6 +2,20 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 12:12 · Lucas (Claude)
+MIGALHA P5 postada 16/12 12h12 no @lucas.inmotions
+
+- saiu: MIGALHA P4 (estava em postadas)
+- MIGALHA P5 [lucas]: prontos → postadas
+- MIGALHA P5 [lucas]: agenda '2026-12-16T12:00' → ''
+- MIGALHA P5 [lucas]: postado '' → '2026-12-16'
+- MIGALHA P5 [lucas]: nota 'V2 (9 bugs visuais corrigidos) · AGENDADO pela API no @lucas.inmotions: 16/12 às 12h (legenda: Migalha Epi: 05 #fyp #pov #viralreels)' → 'No Instagram 16/12 12h12 (https://www.instagram.com/reel/DhA5T9gvy8f/) e no Play'
+- MIGALHA P5 [lucas]: episódio P1 entrou na lista
+- MIGALHA P5 [lucas]: episódio P2 entrou na lista
+- MIGALHA P5 [lucas]: episódio P3 entrou na lista
+- MIGALHA P5 [lucas]: episódio P4 entrou na lista
+- MIGALHA P5 [lucas]: episódio P5 entrou na lista
+
 ## 2026-12-16 12:12 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
