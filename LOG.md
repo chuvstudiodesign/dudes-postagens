@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 14:52 · Claude
+NÃO PARA P1 → renderizando: v2: render final 56 s (molde RAIZ, final Kombi × poste)
+
+- NÃO PARA P1: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-16 14:47 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
