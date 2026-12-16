@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 18:22 · Claude
+CABANA P3 → codigo: v2: ambiente fundo + bicho novo
+
+- CABANA P3: estado 'criado' → 'codigo'
+
 ## 2026-12-16 18:19 · Lucas (Claude)
 CABANA: P3/P4 com o mesmo nome da série (estavam como A CABANA) e responsável Lucas
 
