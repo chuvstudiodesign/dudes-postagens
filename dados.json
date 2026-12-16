@@ -1428,8 +1428,8 @@
    "titulo": "Queda Livre",
    "cor": "#46C4FF",
    "img": "img/gravidade-p5.jpg",
-   "estado": "som",
-   "fazendo": "vozes completas; mixando o som 360°",
+   "estado": "renderizando",
+   "fazendo": "render final da P5 (QUEDA LIVRE)",
    "desde": "2026-12-16T15:38"
   },
   {
