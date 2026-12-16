@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 15:40 · Claude
+GRAVIDADE ZERO P5 → som: vozes completas e som mixado; render logo depois da P4
+
+- GRAVIDADE ZERO P5: estado 'renderizando' → 'som'
+
 ## 2026-12-16 15:38 · Claude
 GRAVIDADE ZERO P4 → esperando: P4 pronta no 3D; esperando a cota do Gemini para 2 vozes
 
