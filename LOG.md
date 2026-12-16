@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 17:21 · Claude
+ÚLTIMA SESSÃO P2 → renderizando: Ep02 A Onda v1 renderizando
+
+- ÚLTIMA SESSÃO P2: estado 'som' → 'renderizando'
+
+## 2026-12-16 17:21 · Claude
 ÚLTIMA SESSÃO P2 → som: DOUBLE CHECK pré-render ok, refazendo som
 
 - ÚLTIMA SESSÃO P2: estado 'doublecheck' → 'som'

@@ -1502,8 +1502,8 @@
    "titulo": "",
    "cor": "#D9483B",
    "img": "img/ultima-capa.jpg",
-   "estado": "som",
-   "fazendo": "DOUBLE CHECK pré-render ok, refazendo som",
+   "estado": "renderizando",
+   "fazendo": "Ep02 A Onda v1 renderizando",
    "desde": "2026-12-16T17:21"
   }
  ],
