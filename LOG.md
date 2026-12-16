@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 16:45 · Claude
+ÚLTIMA SESSÃO P2 → vozes: Ep02 'A Onda': gerando vozes (Bento, Lia, Tonico)
+
+- novo: ÚLTIMA SESSÃO P2 em criado
+
 ## 2026-12-16 16:37 · Claude
 ZUMBIDO EP08 → esperando: refeito: prévias prontas; vozes faltando (cota), termina-refeito.sh armado
 
