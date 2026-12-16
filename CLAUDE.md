@@ -56,3 +56,6 @@ Toda sessão atualiza o cartão do episódio no painel a CADA troca de etapa, pa
 `python3 /Volumes/PortableSSD/Animation/postagens-dudes/status.py "<SÉRIE>" <PARTE> <etapa> "<frase curta>"`
 Etapas: roteiro · vozes · codigo (cena 3D) · som · doublecheck · renderizando · capa · esperando (diga o quê) · criado/analise (entregou; limpa a linha ao vivo).
 Ao entregar: `... analise "" --video <mp4>` (ou `criado` se for a 1ª versão). Nunca deixar o cartão dizendo "renderizando" depois que acabou.
+
+## DUDE'S Play 1 h antes (16/12)
+Todo episódio agendado no Instagram entra também no Play 1 hora antes: item em `/Volumes/PortableSSD/Animation/plantao/conexoes/play-fila.json` (o launchd `play_publicar.py` publica sozinho).
