@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-15 21:06 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-15 21:05 · Lucas (Claude)
 Calendário novo (botão "Calendário" no topo → calendario.html): dias × 12h/17h/19h, por conta. Lê "calendario" no dados.json (o que saiu no Instagram nos últimos 21 dias + agendas da API, atualizado sozinho pelo plantao/conexoes/calendario.py depois de cada post) e os cartões em "Pronto para postar" com "agenda" (aparecem como planejados).
 

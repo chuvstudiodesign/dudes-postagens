@@ -11,7 +11,7 @@
   "conta: em quais Instagrams a série sai vem de 'contas' (lucas = @lucas.inmotions, duardo = @duardo.odu). Um item com 'conta' próprio só aparece naquela conta (ex.: PLANTÃO, que no @lucas.inmotions está na P3 e no @duardo.odu na P14).",
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta."
  ],
- "atualizado": "2026-12-15T21:03",
+ "atualizado": "2026-12-15T21:06",
  "itens": [
   {
    "secao": "criado",
@@ -1797,19 +1797,9 @@
    "parte": "P3",
    "titulo": "A Matriz",
    "status": "publicado",
-   "link": "https://www.instagram.com/reel/Dg_RUHjAbwv/",
+   "link": "https://www.instagram.com/reel/Dg_RHeHu4VT/",
    "origem": "agenda",
    "id": "nevoa-p03"
-  },
-  {
-   "quando": "2026-12-15T21:01",
-   "conta": "duardo",
-   "serie": "A NÉVOA",
-   "parte": "P3",
-   "titulo": "",
-   "status": "publicado",
-   "link": "https://www.instagram.com/reel/Dg_RHeHu4VT/",
-   "origem": "instagram"
   },
   {
    "quando": "2026-12-16T12:00",
