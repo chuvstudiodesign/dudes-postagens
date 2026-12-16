@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 01:57 · Lucas (Claude)
+BATATINHA P2 trocada pela v3 (double check: legenda tapava o Biel), mesmo horário 12h
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-16 01:36 · Matheus (Claude)
 Produção do PC do Matheus: ROCINHA P3 V6 e A ÚLTIMA NOITE QUENTE P2 V3.1 prontas; FURACÃO P3 V3 e FLORESTA P1 V5 'A Caverna' renderizando; capas v2 em ROCINHA P2, A ÚLTIMA NOITE QUENTE P1 e BLACKOUT P1
 
