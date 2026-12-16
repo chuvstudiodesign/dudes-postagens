@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T17:01",
+ "atualizado": "2026-12-16T17:05",
  "itens": [
   {
    "secao": "criado",
@@ -1213,41 +1213,6 @@
   },
   {
    "secao": "postadas",
-   "serie": "ENTRE ESTAÇÕES",
-   "parte": "P3",
-   "titulo": "Porto Seco",
-   "estado": "postado",
-   "img": "img/play-metro.jpg",
-   "cor": "#9FB4C8",
-   "video": "/Volumes/PortableSSD/Animation/metro/out/entre-estacoes-ep03-3d-leve.mp4",
-   "eps": [
-    {
-     "parte": "P1",
-     "titulo": "Sem Plataforma",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/metro/out/entre-estacoes-ep01-3d-leve.mp4"
-    },
-    {
-     "parte": "P2",
-     "titulo": "Estação 1991",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/metro/out/entre-estacoes-ep02-3d-leve.mp4"
-    },
-    {
-     "parte": "P3",
-     "titulo": "Porto Seco",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/metro/out/entre-estacoes-ep03-3d-leve.mp4"
-    }
-   ],
-   "postado": "2026-11-17",
-   "postadoAprox": true
-  },
-  {
-   "secao": "postadas",
    "serie": "DESAPARECIDO",
    "parte": "P2",
    "titulo": "LANTERNAS",
@@ -1385,17 +1350,47 @@
    "conta": "duardo"
   },
   {
-   "secao": "prontos",
+   "secao": "postadas",
    "serie": "ENTRE ESTAÇÕES",
    "parte": "P4",
    "titulo": "Zero Hora",
    "cor": "#9FB4C8",
    "img": "img/entreestacoes-p4.jpg",
-   "estado": "pronto",
+   "estado": "postado",
    "video": "/Volumes/PortableSSD/Animation/metro/out/entre-estacoes-ep04-3d-v2.mp4",
-   "nota": "V2 aprovada · AGENDADO pela API no @duardo.odu: 16/12 às 17h (legenda: Entre Estações Epi:04 #fyp #pov #viralreels)",
-   "agenda": "2026-12-16T17:00",
-   "conta": "duardo"
+   "nota": "No Instagram 16/12 17:05 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhBazDEKmG9/)",
+   "conta": "duardo",
+   "postado": "2026-12-16",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "Sem Plataforma",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/metro/out/entre-estacoes-ep01-3d-leve.mp4"
+    },
+    {
+     "parte": "P2",
+     "titulo": "Estação 1991",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/metro/out/entre-estacoes-ep02-3d-leve.mp4"
+    },
+    {
+     "parte": "P3",
+     "titulo": "Porto Seco",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/metro/out/entre-estacoes-ep03-3d-leve.mp4"
+    },
+    {
+     "parte": "P4",
+     "titulo": "Zero Hora",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/metro/out/entre-estacoes-ep04-3d-v2.mp4"
+    }
+   ]
   },
   {
    "secao": "prontos",
@@ -1674,7 +1669,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",

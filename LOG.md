@@ -2,6 +2,19 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 17:05 · Agendador do Mac
+ENTRE ESTAÇÕES P4 postado no @duardo.odu (agendador)
+
+- saiu: ENTRE ESTAÇÕES P3 (estava em postadas)
+- ENTRE ESTAÇÕES P4 [duardo]: prontos → postadas
+- ENTRE ESTAÇÕES P4 [duardo]: agenda '2026-12-16T17:00' → ''
+- ENTRE ESTAÇÕES P4 [duardo]: postado '' → '2026-12-16'
+- ENTRE ESTAÇÕES P4 [duardo]: nota 'V2 aprovada · AGENDADO pela API no @duardo.odu: 16/12 às 17h (legenda: Entre Estações Epi:04 #fyp #pov #viralreels)' → 'No Instagram 16/12 17:05 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhBazDEKmG9/)'
+- ENTRE ESTAÇÕES P4 [duardo]: episódio P1 entrou na lista
+- ENTRE ESTAÇÕES P4 [duardo]: episódio P2 entrou na lista
+- ENTRE ESTAÇÕES P4 [duardo]: episódio P3 entrou na lista
+- ENTRE ESTAÇÕES P4 [duardo]: episódio P4 entrou na lista
+
 ## 2026-12-16 17:01 · Claude
 GRAVIDADE ZERO P3 → criado: P3 v2 O CINTO: miolo novo (carro em quadro, faíscas, bicicleta, carrinho de pipoca, banco), Juca fora da caixa; DOUBLE CHECK 354 quadros, 9 bugs corrigidos, 0 pendentes
 
