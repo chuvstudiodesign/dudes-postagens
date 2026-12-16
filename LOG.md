@@ -3,6 +3,13 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 15:53 · Claude
+A CABANA P3 → criado: Parte 3 'Pela janela' v1 entregue
+
+- A CABANA P3: titulo '' → 'Pela janela'
+- A CABANA P3: estado 'doublecheck' → 'criado'
+- A CABANA P3: nota '' → 'Parte 3 'Pela janela' v1 entregue'
+
+## 2026-12-16 15:53 · Claude
 A CABANA P3 → doublecheck: double check no mp4 final
 
 - A CABANA P3: estado 'renderizando' → 'doublecheck'
