@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T11:16",
+ "atualizado": "2026-12-16T11:18",
  "itens": [
   {
    "secao": "criado",
@@ -240,13 +240,11 @@
    "serie": "MIGALHA",
    "parte": "P6",
    "titulo": "A Colônia",
-   "estado": "renderizando",
+   "estado": "analise",
    "img": "img/migalha-p6.jpg",
    "cor": "#FFB627",
-   "nota": "V2 · V3 em produção: cabeça do gigante reta (CEO 16/12) · FINAL da série com TEMPORADA 2?",
-   "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep06-v2.mp4",
-   "fazendo": "V6: cabeça do gigante reta",
-   "desde": "2026-12-16T11:09"
+   "nota": "V6 · cabeça reta",
+   "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep06-v6.mp4"
   },
   {
    "secao": "analise",

@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 11:18 · Claude
+MIGALHA P6 → analise: V6 · cabeça reta
+
+- MIGALHA P6: estado 'renderizando' → 'analise'
+- MIGALHA P6: nota 'V2 · V3 em produção: cabeça do gigante reta (CEO 16/12) · FINAL da série com TEMPORADA 2?' → 'V6 · cabeça reta'
+
 ## 2026-12-16 11:16 · Claude
 GRAVIDADE ZERO P5 → esperando: P5 QUEDA LIVRE (FINAL) pronta (3D, som, capa, VENCEU + pista + T2); faltam as vozes — renderiza sozinha depois da P4
 
