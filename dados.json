@@ -1344,6 +1344,17 @@
    "estado": "esperando",
    "fazendo": "Cota de vozes do Gemini acabou: 24 falas · FINAL",
    "desde": "2026-12-16T09:48"
+  },
+  {
+   "secao": "criado",
+   "serie": "ENTRE ESTAÇÕES",
+   "parte": "EP05",
+   "titulo": "",
+   "cor": "#9FB4C8",
+   "img": "img/play-metro.jpg",
+   "estado": "doublecheck",
+   "fazendo": "Ep04 e Ep05 (final): vozes refeitas e DOUBLE CHECK",
+   "desde": "2026-12-16T09:48"
   }
  ],
  "responsaveis": {
