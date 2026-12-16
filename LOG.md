@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 10:12 · Claude
+PONTO CEGO P5 → vozes: gerando as 24 falas do final
+
+- PONTO CEGO P5: estado 'esperando' → 'vozes'
+
+## 2026-12-16 10:12 · Claude
 PONTO CEGO P4 → vozes: gerando as vozes que faltavam (Dona Cema)
 
 - PONTO CEGO P4: estado 'esperando' → 'vozes'
