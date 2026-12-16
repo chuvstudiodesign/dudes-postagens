@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 15:07 · Claude
+BATATINHA P5 → renderizando: V5: serra, céu e árvores caprichados
+
+- BATATINHA P5: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-16 15:06 · Claude
 BATATINHA P5 → doublecheck: V5 aprovada nas imagens, conferindo quadros de fora
 
