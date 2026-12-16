@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T18:28",
+ "atualizado": "2026-12-16T18:31",
  "itens": [
   {
    "secao": "criado",
@@ -1488,9 +1488,9 @@
    "titulo": "",
    "cor": "#E3A24A",
    "img": "img/nevoa-p4.jpg",
-   "estado": "renderizando",
-   "fazendo": "Render final em andamento",
-   "desde": "2026-12-16T18:17"
+   "estado": "criado",
+   "video": "/Volumes/PortableSSD/Animation/duardo/out/nevoa-ep06-v2-3d.mp4",
+   "nota": "Pronta para você ver: O ALTO v2, final da série"
   },
   {
    "secao": "analise",

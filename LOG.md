@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 18:31 · Claude
+A NÉVOA P6 → criado: Pronta para você ver: O ALTO v2, final da série
+
+- A NÉVOA P6: estado 'renderizando' → 'criado'
+- A NÉVOA P6: nota '' → 'Pronta para você ver: O ALTO v2, final da série'
+
 ## 2026-12-16 18:28 · Claude
 A NÉVOA P5 → criado: Pronta para você ver: O PESO v2
 
