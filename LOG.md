@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 10:35 · Claude
+GRAVIDADE ZERO P3 → esperando: P3 pronta (3D, capa O CINTO); faltam 8 vozes — script termina sozinho quando a cota voltar
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-16 10:32 · Claude
 NÃO PARA P1 → criado: Ep01 MEIO-DIA v1 · DOUBLE CHECK ok · escolha MEL NAS COSTAS × PULAR NO ESTRADO
 

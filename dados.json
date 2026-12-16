@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T10:32",
+ "atualizado": "2026-12-16T10:35",
  "itens": [
   {
    "secao": "criado",
@@ -56,8 +56,8 @@
    "cor": "#46C4FF",
    "nota": "Continua de TENTAR SALVAR O JUCA (escolha da P2)",
    "video": "/Volumes/PortableSSD/Animation/parque/out/gravidade-ep03.mp4",
-   "fazendo": "P3 pronta no 3D; esperando a cota do Gemini para 8 vozes",
-   "desde": "2026-12-16T10:31"
+   "fazendo": "P3 pronta (3D, capa O CINTO); faltam 8 vozes — script termina sozinho quando a cota voltar",
+   "desde": "2026-12-16T10:35"
   },
   {
    "secao": "criado",
