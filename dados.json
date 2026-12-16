@@ -1486,8 +1486,8 @@
    "titulo": "",
    "cor": "#E3A24A",
    "img": "img/nevoa-p4.jpg",
-   "estado": "esperando",
-   "fazendo": "Imagem, som e capa prontos; faltam vozes (1ª chave não serve para voz; rodada das 5h05 armada)",
+   "estado": "vozes",
+   "fazendo": "Gerando as vozes que faltam",
    "desde": "2026-12-16T18:07"
   },
   {

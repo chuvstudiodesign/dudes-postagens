@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 18:07 · Claude
+A NÉVOA P6 → vozes: Gerando as vozes que faltam
+
+- A NÉVOA P6: estado 'esperando' → 'vozes'
+
+## 2026-12-16 18:07 · Claude
 A NÉVOA P5 → vozes: Gerando as vozes que faltam
 
 - A NÉVOA P5: estado 'esperando' → 'vozes'
