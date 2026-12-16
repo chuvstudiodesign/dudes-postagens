@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 17:12 · Claude
+ÚLTIMA SESSÃO P2 → doublecheck: cena 3D e som prontos (−14 LUFS); DOUBLE CHECK antes do render
+
+- ÚLTIMA SESSÃO P2: estado 'codigo' → 'doublecheck'
+
 ## 2026-12-16 17:05 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
