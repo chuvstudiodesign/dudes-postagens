@@ -2,6 +2,17 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 18:58 · Agendador do Mac
+BATATINHA P2 postado no @lucas.inmotions (agendador)
+
+- saiu: BATATINHA P1 [lucas] (estava em postadas)
+- BATATINHA P2 [lucas]: prontos → postadas
+- BATATINHA P2 [lucas]: agenda '2026-12-16T19:00' → ''
+- BATATINHA P2 [lucas]: postado '' → '2026-12-16'
+- BATATINHA P2 [lucas]: nota 'V2 · AGENDADO pela API no @lucas.inmotions: 16/12 às 19h (legenda: Batatinha Epi: 02 #fyp #pov #viralreels) · teste do contêiner ok · P3–P5 v2 saem hoje cedo (vozes às 05h)' → 'No Instagram 16/12 18:58 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhBnyeNhLAX/)'
+- BATATINHA P2 [lucas]: episódio P1 entrou na lista
+- BATATINHA P2 [lucas]: episódio P2 entrou na lista
+
 ## 2026-12-16 18:55 · Claude
 GRAVIDADE ZERO P3 → som: A BORDA: mix 360° (carro, piscadas, gôndola caindo) pronta
 
