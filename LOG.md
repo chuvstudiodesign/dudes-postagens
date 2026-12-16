@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 11:24 · Lucas (Claude)
+ALTO-FALANTE P2 v2 aprovada e agendada 18/12 12h
+
+- novo: ALTO-FALANTE P2 [lucas] em prontos
+- saiu: ALTO-FALANTE P2 (estava em analise)
+
 ## 2026-12-16 11:18 · Claude
 MIGALHA P6 → analise: V6 · cabeça reta
 
