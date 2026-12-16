@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 13:56 · Claude
+GRAVIDADE ZERO P3 → renderizando: render final da P3 nova (O CINTO)
+
+- GRAVIDADE ZERO P3: estado 'som' → 'renderizando'
+
+## 2026-12-16 13:56 · Claude
 GRAVIDADE ZERO P3 → som: vozes completas; mixando o som 360°
 
 - GRAVIDADE ZERO P3: estado 'esperando' → 'som'

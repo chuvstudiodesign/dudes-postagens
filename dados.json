@@ -51,11 +51,11 @@
    "serie": "GRAVIDADE ZERO",
    "parte": "P3",
    "titulo": "O Cinto",
-   "estado": "som",
+   "estado": "renderizando",
    "img": "img/gravidade-p3.jpg",
    "cor": "#46C4FF",
    "nota": "Continua de TENTAR SALVAR O JUCA (escolha da P2)",
-   "fazendo": "vozes completas; mixando o som 360°",
+   "fazendo": "render final da P3 nova (O CINTO)",
    "desde": "2026-12-16T13:56"
   },
   {
