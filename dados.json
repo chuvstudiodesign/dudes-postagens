@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T09:59",
+ "atualizado": "2026-12-16T10:05",
  "itens": [
   {
    "secao": "criado",
@@ -1355,12 +1355,12 @@
    "secao": "criado",
    "serie": "ENTRE ESTAÇÕES",
    "parte": "EP05",
-   "titulo": "",
+   "titulo": "A Saída",
    "cor": "#9FB4C8",
    "img": "img/play-metro.jpg",
-   "estado": "renderizando",
-   "fazendo": "render final (DOUBLE CHECK pré-render ok)",
-   "desde": "2026-12-16T09:57"
+   "estado": "criado",
+   "video": "/Volumes/PortableSSD/Animation/metro/out/entre-estacoes-ep05-3d-v2.mp4",
+   "nota": "Final da temporada: o homem vira pó, ACELERA, atravessa o trem de 91, saem na Porto Seco real; VOCÊ VENCEU + pista do relógio + TEMPORADA 2?. DOUBLE CHECK 439 quadros, 5 corrigidos, 0 pendentes"
   },
   {
    "secao": "criado",

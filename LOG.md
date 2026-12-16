@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 10:05 · Claude
+ENTRE ESTAÇÕES EP05 → criado: Final da temporada: o homem vira pó, ACELERA, atravessa o trem de 91, saem na Porto Seco real; VOCÊ VENCEU + pista do relógio + TEMPORADA 2?. DOUBLE CHECK 439 quadros, 5 corrigidos, 0 pendentes
+
+- ENTRE ESTAÇÕES EP05: titulo '' → 'A Saída'
+- ENTRE ESTAÇÕES EP05: estado 'renderizando' → 'criado'
+- ENTRE ESTAÇÕES EP05: nota '' → 'Final da temporada: o homem vira pó, ACELERA, atravessa o trem de 91, saem na Porto Seco real; VOCÊ VENCEU + pista do relógio + TEMPORADA 2?. DOUBLE CHECK 439 quadros, 5 corrigidos, 0 pendentes'
+
 ## 2026-12-16 09:59 · Claude
 NÃO PARA P1 → vozes: Gerando as vozes do Igor, da Mel e do Seu Juvenal
 
