@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 18:16 · Claude
+A NÉVOA P6 → doublecheck: Render pronto, revisando o vídeo
+
+- A NÉVOA P6: estado 'renderizando' → 'doublecheck'
+
 ## 2026-12-16 18:15 · Claude
 A NÉVOA P5 → doublecheck: Render pronto, revisando o vídeo
 
