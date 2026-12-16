@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 18:07 · Claude
+A NÉVOA P6 → esperando: Imagem, som e capa prontos; faltam vozes (1ª chave não serve para voz; rodada das 5h05 armada)
+
+- A NÉVOA P6: estado 'vozes' → 'esperando'
+
+## 2026-12-16 18:07 · Claude
 A NÉVOA P5 → esperando: Imagem, som e capa prontos; faltam vozes (1ª chave não serve para voz; rodada das 5h05 armada)
 
 - A NÉVOA P5: estado 'vozes' → 'esperando'
