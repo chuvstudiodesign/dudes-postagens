@@ -251,13 +251,11 @@
    "serie": "ALTO-FALANTE",
    "parte": "P2",
    "titulo": "A Rua Vai Fechar",
-   "estado": "codigo",
+   "estado": "analise",
    "img": "img/altofalante-p2.jpg",
    "cor": "#6FD3FF",
-   "nota": "V1 aprovada na história e dublagem · v2 em produção: carro refeito (metal atravessando), rua/exterior detalhados, ambiente sem fim, DOUBLE CHECK, mancha em 48 s, capa · escolha ENTRAR NA LOJA × CORRER ATÉ O CARRO",
-   "video": "/Volumes/PortableSSD/Animation/gelo/out/alto-falante-ep02-a-rua-vai-fechar-v1.mp4",
-   "fazendo": "V2: refazendo o carro e a rua com ambiente sem fim",
-   "desde": "2026-12-16T09:48"
+   "nota": "V2 · carro e rua refeitos",
+   "video": "/Volumes/PortableSSD/Animation/gelo/out/alto-falante-ep02-a-rua-vai-fechar-v2.mp4"
   },
   {
    "secao": "prontos",

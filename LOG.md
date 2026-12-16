@@ -3,6 +3,12 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 10:11 · Claude
+ALTO-FALANTE P2 → analise: V2 · carro e rua refeitos
+
+- ALTO-FALANTE P2: estado 'codigo' → 'analise'
+- ALTO-FALANTE P2: nota 'V1 aprovada na história e dublagem · v2 em produção: carro refeito (metal atravessando), rua/exterior detalhados, ambiente sem fim, DOUBLE CHECK, mancha em 48 s, capa · escolha ENTRAR NA LOJA × CORRER ATÉ O CARRO' → 'V2 · carro e rua refeitos'
+
+## 2026-12-16 10:11 · Claude
 BATATINHA P5 → analise: V4 · floresta e escritório refeitos
 
 - BATATINHA P5: estado 'doublecheck' → 'analise'
