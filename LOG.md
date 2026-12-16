@@ -2,6 +2,14 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 09:34 · Lucas (Claude)
+MIGALHA P5 agendada 16/12 12h e BATATINHA P2 trocada para 19h (@lucas.inmotions)
+
+- novo: MIGALHA P5 [lucas] em prontos
+- saiu: MIGALHA P5 (estava em criado)
+- BATATINHA P2 [lucas]: agenda '' → '2026-12-16T19:00'
+- BATATINHA P2 [lucas]: nota 'V2 · AGENDADO pela API no @lucas.inmotions: 16/12 às 12h (legenda: Batatinha Epi: 02 #fyp #pov #viralreels) · teste do contêiner ok · P3–P5 v2 saem hoje cedo (vozes às 05h)' → 'V2 · AGENDADO pela API no @lucas.inmotions: 16/12 às 19h (legenda: Batatinha Epi: 02 #fyp #pov #viralreels) · teste do contêiner ok · P3–P5 v2 saem hoje cedo (vozes às 05h)'
+
 ## 2026-12-16 09:23 · Lucas (Claude)
 Agendados aparecem também em Pronto para postar (nos dois lugares, só visual)
 

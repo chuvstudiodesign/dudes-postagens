@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T09:23",
+ "atualizado": "2026-12-16T09:34",
  "itens": [
   {
    "secao": "criado",
@@ -221,15 +221,17 @@
    "nota": "Série nova · PC do Matheus: ultimachamada/out/ep01-ultimachamada-v2.mp4 · capa padrão v2 (título na capa: O QUINTO)"
   },
   {
-   "secao": "criado",
+   "secao": "prontos",
    "serie": "MIGALHA",
    "parte": "P5",
    "titulo": "O Túnel Velho",
-   "estado": "criado",
+   "estado": "pronto",
    "img": "img/migalha-p5.jpg",
    "cor": "#FFB627",
-   "nota": "Continua de CARREGAR A RAINHA · escolha MORDER O DEDO × CORRER PRA GRAMA · 95 s · onda dentro da câmara pouco legível",
-   "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep05.mp4"
+   "nota": "AGENDADO pela API no @lucas.inmotions: 16/12 às 12h (legenda: Migalha Epi: 05 #fyp #pov #viralreels)",
+   "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep05.mp4",
+   "agenda": "2026-12-16T12:00",
+   "conta": "lucas"
   },
   {
    "secao": "criado",
@@ -294,9 +296,10 @@
    "estado": "pronto",
    "img": "img/batatinha-p2.jpg",
    "cor": "#6BFF4F",
-   "nota": "V2 · AGENDADO pela API no @lucas.inmotions: 16/12 às 12h (legenda: Batatinha Epi: 02 #fyp #pov #viralreels) · teste do contêiner ok · P3–P5 v2 saem hoje cedo (vozes às 05h)",
+   "nota": "V2 · AGENDADO pela API no @lucas.inmotions: 16/12 às 19h (legenda: Batatinha Epi: 02 #fyp #pov #viralreels) · teste do contêiner ok · P3–P5 v2 saem hoje cedo (vozes às 05h)",
    "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep02-v3.mp4",
-   "conta": "lucas"
+   "conta": "lucas",
+   "agenda": "2026-12-16T19:00"
   },
   {
    "secao": "postadas",
