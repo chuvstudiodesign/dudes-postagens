@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 10:10 · Claude
+BATATINHA P5 → doublecheck: V4 renderizada, conferindo as folhas
+
+- BATATINHA P5: estado 'renderizando' → 'doublecheck'
+
 ## 2026-12-16 10:09 · Claude
 NÃO PARA P1 → codigo: Vozes prontas; montando a feira 3D (rua, barracas, Kombi, piche)
 
