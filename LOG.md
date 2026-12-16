@@ -2,6 +2,14 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 12:51 · Lucas (Claude)
+PONTO CEGO P4 (17/12 19h) e P5 final (18/12 12h) aprovados e agendados no @duardo.odu; Play 1 h antes
+
+- novo: PONTO CEGO P5 [duardo] em prontos
+- novo: PONTO CEGO P4 [duardo] em prontos
+- saiu: PONTO CEGO P4 (estava em criado)
+- saiu: PONTO CEGO P5 (estava em criado)
+
 ## 2026-12-16 12:36 · Claude
 GRAVIDADE ZERO P5 → esperando: P5 pronta no 3D; esperando a cota do Gemini para 18 vozes
 

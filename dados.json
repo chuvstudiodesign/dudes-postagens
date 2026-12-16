@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T12:36",
+ "atualizado": "2026-12-16T12:51",
  "itens": [
   {
    "secao": "criado",
@@ -1327,26 +1327,30 @@
    "postadoAprox": true
   },
   {
-   "secao": "criado",
+   "secao": "prontos",
    "serie": "PONTO CEGO",
    "parte": "P4",
    "titulo": "O Mural",
    "cor": "#FFC21A",
    "img": "img/pontocego-ep03-capa.jpg",
-   "estado": "criado",
+   "estado": "pronto",
    "video": "/Volumes/PortableSSD/Animation/caminhao/out/ponto-cego-ep04-o-mural-v2.mp4",
-   "nota": "O MURAL v2 — DOUBLE CHECK 144 quadros, 7 bugs corrigidos, 0 pendentes"
+   "nota": "v2 aprovada (16/12) · AGENDADO pela API no @duardo.odu 17/12 19h · Play 18h · escolha PULAR PELA JANELA × PASSAR PELO MIÚDO NA PORTA",
+   "agenda": "2026-12-17T19:00",
+   "conta": "duardo"
   },
   {
-   "secao": "criado",
+   "secao": "prontos",
    "serie": "PONTO CEGO",
    "parte": "P5",
    "titulo": "KM 417",
    "cor": "#FFC21A",
    "img": "img/pontocego-ep03-capa.jpg",
-   "estado": "criado",
+   "estado": "pronto",
    "video": "/Volumes/PortableSSD/Animation/caminhao/out/ponto-cego-ep05-km-417.mp4",
-   "nota": "KM 417 FINAL — VENCEU + pista + TEMPORADA 2? · DOUBLE CHECK 151 quadros, 2 bugs corrigidos, 0 pendentes"
+   "nota": "FINAL da temporada, aprovado (16/12) · AGENDADO pela API no @duardo.odu 18/12 12h · Play 11h · VOCÊ VENCEU + TEMPORADA 2?",
+   "agenda": "2026-12-18T12:00",
+   "conta": "duardo"
   },
   {
    "secao": "prontos",
@@ -1570,7 +1574,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
