@@ -322,7 +322,8 @@ let QUEM = (new URLSearchParams(location.search).get("quem")) || localStorage.ge
 const doQuem = (it, q) => q === "todos" || chave(RESP[chave(it.serie)] || "").toLowerCase() === q;
 const daConta = (it, c) => it.conta ? it.conta === c : (CONTAS[chave(it.serie)] || ["duardo"]).includes(c);
 let ULTIMO = null;
-// Aba "Agendado" (só visual; os dados continuam em secao "prontos", como o agendador do Mac espera):
+// Aba "Agendado" (só visual; os dados continuam em secao "prontos", como o agendador do Mac espera).
+// Regra do CEO 16/12: todo agendado aparece TAMBÉM em "Pronto para postar" (nos dois lugares, só visualização).
 // cartão de "prontos" com agenda ou que aparece agendado no calendário vira "agendado" na tela,
 // e episódio agendado no calendário sem cartão ganha um cartão virtual (capa do último postado da série).
 function comAgendados(d) {
@@ -336,14 +337,17 @@ function comAgendados(d) {
     const c = contasDe(it).map(ct => naAgenda.get(k(ct, it.serie, it.parte))).find(Boolean);
     if (c) usados.add(k(c.conta, c.serie, c.parte));
     if (!it.agenda && !c) return it;
-    return {...it, secao: "agendado", estado: "agendado", agenda: it.agenda || c.quando, _orig: it};
-  });
+    // aparece nos dois lugares: continua em "Pronto para postar" e também na aba "Agendado"
+    const ag = it.agenda || c.quando;
+    return [{...it, agenda: ag}, {...it, secao: "agendado", estado: "agendado", agenda: ag, _orig: it}];
+  }).flat();
   for (const c of cal) {
     if (usados.has(k(c.conta, c.serie, c.parte))) continue;
     const base = (d.itens || []).filter(o => chave(o.serie) === chave(c.serie) && contasDe(o).includes(c.conta)).find(o => o.secao === "postadas")
       || (d.itens || []).find(o => chave(o.serie) === chave(c.serie)) || {};
-    itens.push({secao: "agendado", estado: "agendado", serie: c.serie, parte: c.parte, titulo: c.titulo || "", conta: c.conta,
-      agenda: c.quando, img: base.img, cor: base.cor, nota: "Agendado pelo publicador do Mac (vem do calendário).", _virtual: true});
+    const v = {secao: "agendado", estado: "agendado", serie: c.serie, parte: c.parte, titulo: c.titulo || "", conta: c.conta,
+      agenda: c.quando, img: base.img, cor: base.cor, nota: "Agendado pelo publicador do Mac (vem do calendário).", _virtual: true};
+    itens.push(v, {...v, secao: "prontos"});
   }
   return itens;
 }

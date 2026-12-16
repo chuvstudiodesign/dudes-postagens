@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 09:23 · Lucas (Claude)
+Agendados aparecem também em Pronto para postar (nos dois lugares, só visual)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-16 09:21 · Lucas (Claude)
 BATATINHA P4 e P5 em Criado; BATATINHA P3 → v3 e MIGALHA P6 → v2 (final com TEMPORADA 2?)
 
