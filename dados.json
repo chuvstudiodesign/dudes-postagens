@@ -11,7 +11,7 @@
   "conta: em quais Instagrams a série sai vem de 'contas' (lucas = @lucas.inmotions, duardo = @duardo.odu). Um item com 'conta' próprio só aparece naquela conta (ex.: PLANTÃO, que no @lucas.inmotions está na P3 e no @duardo.odu na P14).",
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta."
  ],
- "atualizado": "2026-12-15T21:02",
+ "atualizado": "2026-12-15T21:03",
  "itens": [
   {
    "secao": "criado",
@@ -1386,5 +1386,540 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)"
+ "atualizado_por": "Agendador do Mac",
+ "calendario": [
+  {
+   "quando": "2026-11-24T12:05",
+   "conta": "duardo",
+   "serie": "PONTO CEGO",
+   "parte": "P2",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgIMGodxwpP/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-11-24T12:38",
+   "conta": "lucas",
+   "serie": "FIM DA LINHA",
+   "parte": "P5",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgISvoqR_bk/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-11-24T17:32",
+   "conta": "lucas",
+   "serie": "BAIRRO ALAGADO",
+   "parte": "P1",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgI0b5ChG5s/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-11-24T17:36",
+   "conta": "duardo",
+   "serie": "(sem série)",
+   "parte": "",
+   "titulo": "Comenta Amém",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgI06AVJlxo/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-11-24T20:01",
+   "conta": "duardo",
+   "serie": "PLANTÃO",
+   "parte": "P11",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgJFYxQpd6T/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-11-25T15:18",
+   "conta": "lucas",
+   "serie": "DEBAIXO DA CAMA",
+   "parte": "P1",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgLJw9_tyaK/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-11-25T15:19",
+   "conta": "duardo",
+   "serie": "STRIKE",
+   "parte": "P1",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgLJYQ6pxlN/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-11-25T19:19",
+   "conta": "duardo",
+   "serie": "GRAVIDADE ZERO",
+   "parte": "P1",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgLhzdSpQmu/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-11-25T20:08",
+   "conta": "lucas",
+   "serie": "ENCHENTE",
+   "parte": "P2",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgLrFbnt8R6/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-11-25T23:17",
+   "conta": "duardo",
+   "serie": "PLANTÃO",
+   "parte": "P12",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgMAqXXpmnK/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-11-26T14:33",
+   "conta": "duardo",
+   "serie": "ESTÁTUA",
+   "parte": "P1",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgNpbWQpKLJ/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-11-26T14:37",
+   "conta": "lucas",
+   "serie": "INTERFONE",
+   "parte": "P1",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgNp6xftYLs/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-11-26T22:27",
+   "conta": "duardo",
+   "serie": "PLANTÃO",
+   "parte": "P13",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgOd46gJa8N/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-11-27T16:54",
+   "conta": "duardo",
+   "serie": "BOIA",
+   "parte": "P1",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgQeakJJZou/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-11-27T19:27",
+   "conta": "lucas",
+   "serie": "CABANA 7",
+   "parte": "P2",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgQwCe7JDXW/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-11-28T19:48",
+   "conta": "duardo",
+   "serie": "PLANTÃO",
+   "parte": "P14",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgTXHI_pqoi/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-01T19:12",
+   "conta": "duardo",
+   "serie": "OLHO DO FURACÃO",
+   "parte": "P1",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgbBUzXpcs0/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-01T19:15",
+   "conta": "lucas",
+   "serie": "MIGALHA",
+   "parte": "P4",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgbBxJMRz9p/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-02T19:11",
+   "conta": "duardo",
+   "serie": "GRAVIDADE ZERO",
+   "parte": "P2",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgdmAvmJ-tv/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-02T19:13",
+   "conta": "lucas",
+   "serie": "ENCHENTE",
+   "parte": "P3",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgdmVGvBrQf/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-03T14:12",
+   "conta": "duardo",
+   "serie": "BOIA",
+   "parte": "P2",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/Dgfoq6TJ_oL/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-03T14:13",
+   "conta": "lucas",
+   "serie": "ÚLTIMA SESSÃO",
+   "parte": "P1",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgfozxItQkv/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-03T19:05",
+   "conta": "duardo",
+   "serie": "PONTO CEGO",
+   "parte": "P3",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DggKPLepLT5/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-03T19:14",
+   "conta": "lucas",
+   "serie": "PLANTÃO",
+   "parte": "P3",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DggLNENB9Ba/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-03T21:33",
+   "conta": "lucas",
+   "serie": "OLHO DO FURACÃO",
+   "parte": "P1",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DggbIwTNb0j/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-06T16:33",
+   "conta": "duardo",
+   "serie": "ZUMBIDO",
+   "parte": "P6",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgnnIfVpOo1/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-06T17:26",
+   "conta": "lucas",
+   "serie": "ALTO-FALANTE",
+   "parte": "P1",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgntNP_Pubi/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-08T19:31",
+   "conta": "duardo",
+   "serie": "OLHO DO FURACÃO",
+   "parte": "P2",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgtFAitIX_R/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-09T12:24",
+   "conta": "duardo",
+   "serie": "BOIA",
+   "parte": "P3",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/Dgu5FEapYLe/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-09T17:08",
+   "conta": "duardo",
+   "serie": "BLACKOUT",
+   "parte": "P1",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgvZbIKJIr5/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-09T19:19",
+   "conta": "duardo",
+   "serie": "ROCINHA",
+   "parte": "P1",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgvnSgGJw8v/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-10T12:06",
+   "conta": "duardo",
+   "serie": "ZUMBIDO",
+   "parte": "P7",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgxbgTIpq_g/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-10T12:57",
+   "conta": "lucas",
+   "serie": "ENCHENTE",
+   "parte": "P4",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgxhxwGRRMj/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-10T17:06",
+   "conta": "duardo",
+   "serie": "A ÚLTIMA NOITE QUENTE",
+   "parte": "P1",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/Dgx9y-7J41Z/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-10T19:25",
+   "conta": "duardo",
+   "serie": "ROCINHA",
+   "parte": "P2",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgyNwOjoCVY/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-12T19:21",
+   "conta": "duardo",
+   "serie": "NATAL SOMBRIO",
+   "parte": "P1",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/Dg3VK0vpKYV/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-12T22:07",
+   "conta": "lucas",
+   "serie": "BATATINHA",
+   "parte": "P1",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/Dg3p9jfx1vU/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-13T17:19",
+   "conta": "duardo",
+   "serie": "CERCADOS PELO FOGO",
+   "parte": "P1",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/Dg5t0JOJ5Go/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-14T17:00",
+   "conta": "lucas",
+   "serie": "PLANTÃO",
+   "parte": "P4",
+   "titulo": "A Lanterna",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/Dg8SnoETBrI/",
+   "origem": "agenda",
+   "id": "plantao-p04"
+  },
+  {
+   "quando": "2026-12-15T17:00",
+   "conta": "lucas",
+   "serie": "PLANTÃO",
+   "parte": "P5",
+   "titulo": "A Laje",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/Dg_LuXuhXKA/",
+   "origem": "agenda",
+   "id": "plantao-p05"
+  },
+  {
+   "quando": "2026-12-15T20:45",
+   "conta": "duardo",
+   "serie": "A NÉVOA",
+   "parte": "P3",
+   "titulo": "A Matriz",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/Dg_RUHjAbwv/",
+   "origem": "agenda",
+   "id": "nevoa-p03"
+  },
+  {
+   "quando": "2026-12-15T21:01",
+   "conta": "duardo",
+   "serie": "A NÉVOA",
+   "parte": "P3",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/Dg_RHeHu4VT/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-16T12:00",
+   "conta": "duardo",
+   "serie": "A NÉVOA",
+   "parte": "P4",
+   "titulo": "A Espiral",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "nevoa-p04"
+  },
+  {
+   "quando": "2026-12-16T17:00",
+   "conta": "lucas",
+   "serie": "PLANTÃO",
+   "parte": "P6",
+   "titulo": "A Escada",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "plantao-p06"
+  },
+  {
+   "quando": "2026-12-17T17:00",
+   "conta": "lucas",
+   "serie": "PLANTÃO",
+   "parte": "P7",
+   "titulo": "A Estrada",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "plantao-p07"
+  },
+  {
+   "quando": "2026-12-18T17:00",
+   "conta": "lucas",
+   "serie": "PLANTÃO",
+   "parte": "P8",
+   "titulo": "A Barreira",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "plantao-p08"
+  },
+  {
+   "quando": "2026-12-19T17:00",
+   "conta": "lucas",
+   "serie": "PLANTÃO",
+   "parte": "P9",
+   "titulo": "A Serra",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "plantao-p09"
+  },
+  {
+   "quando": "2026-12-20T17:00",
+   "conta": "lucas",
+   "serie": "PLANTÃO",
+   "parte": "P10",
+   "titulo": "A Torre",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "plantao-p10"
+  },
+  {
+   "quando": "2026-12-21T17:00",
+   "conta": "lucas",
+   "serie": "PLANTÃO",
+   "parte": "P11",
+   "titulo": "O Rádio",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "plantao-p11"
+  },
+  {
+   "quando": "2026-12-22T17:00",
+   "conta": "lucas",
+   "serie": "PLANTÃO",
+   "parte": "P12",
+   "titulo": "A Salva",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "plantao-p12"
+  },
+  {
+   "quando": "2026-12-23T17:00",
+   "conta": "lucas",
+   "serie": "PLANTÃO",
+   "parte": "P13",
+   "titulo": "No Escuro",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "plantao-p13"
+  },
+  {
+   "quando": "2026-12-24T17:00",
+   "conta": "lucas",
+   "serie": "PLANTÃO",
+   "parte": "P14",
+   "titulo": "O Voo",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "plantao-p14"
+  }
+ ]
 }

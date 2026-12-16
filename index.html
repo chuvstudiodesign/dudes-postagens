@@ -23,6 +23,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .logo{font:400 22px/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em;display:flex;align-items:center;gap:8px}
 .logo i{width:10px;height:10px;border-radius:3px;background:var(--red)}
 .logo span{color:var(--tx2)}
+.dir-topo{display:flex;align-items:center;gap:12px}
+.calbtn{font:700 12px Inter;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--tx);border:1px solid var(--red);background:var(--s1);border-radius:var(--r2);padding:7px 10px;box-shadow:3px 3px 0 var(--sh)}
+.calbtn:hover{background:var(--red)}
+@media(max-width:560px){.data{display:none}}
 .data{font:600 12px Inter;color:var(--tx2);letter-spacing:.04em;display:flex;align-items:center;gap:6px}
 .abas{display:flex;gap:8px;padding:0 0 12px;overflow-x:auto;scrollbar-width:none}
 .abas::-webkit-scrollbar{display:none}
@@ -176,7 +180,7 @@ footer{padding:32px 0 48px;color:var(--tx2);font-size:12px}
 <header class="topo"><div class="wrap">
   <div class="linha1">
     <div class="logo"><i></i>DUDE’S <span>Postagens</span></div>
-    <div class="data" id="data"></div>
+    <div class="dir-topo"><a class="calbtn" href="calendario.html">Calendário</a><div class="data" id="data"></div></div>
   </div>
   <div class="contas" id="contas" role="group" aria-label="Conta do Instagram"></div>
   <div class="quemf" id="quemf" role="group" aria-label="Filtrar por responsável"></div>

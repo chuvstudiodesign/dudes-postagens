@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calendário · Postagens DUDE’S</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- Calendário de postagens: lê dados.json → "calendario" (Instagram + agendas do publicador, via plantao/conexoes/calendario.py)
+     e os cartões em "Pronto para postar" que têm "agenda". Horários fixos: 12h, 17h e 19h. -->
+<style>
+:root{--bg:#0b0809;--s1:#181114;--s2:#22181b;--ln:#3a282d;--tx:#F4ECE8;--tx2:#b8aba6;--red:#EE1844;--sh:#6E0C20;
+  --amb:#F4A63A;--ok:#4FD67A;--lu:#F4A63A;--du:#EE1844;--r:14px;--r2:8px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--tx);font:400 15px/1.45 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:1200px;margin:0 auto;padding:0 16px}
+.topo{position:sticky;top:0;z-index:10;background:rgba(11,8,9,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+.linha1{display:flex;align-items:center;justify-content:space-between;height:48px;gap:12px}
+.logo{font:400 22px/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em;display:flex;align-items:center;gap:8px}
+.logo i{width:10px;height:10px;border-radius:3px;background:var(--red)}
+.logo span{color:var(--tx2)}
+.voltar{font:700 12px Inter;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:1px solid var(--ln);border-radius:var(--r2);padding:7px 10px;color:var(--tx2)}
+.voltar:hover{color:var(--tx);border-color:var(--red)}
+.filtros{display:flex;gap:8px;padding:0 0 12px;flex-wrap:wrap;align-items:center}
+.filtros button{padding:7px 12px;border:1px solid var(--ln);border-radius:var(--r2);font:700 13px Inter;color:var(--tx2)}
+.filtros button.on{color:var(--tx);border-color:var(--red);background:var(--s1);box-shadow:3px 3px 0 var(--sh)}
+.filtros .leg{margin-left:auto;display:flex;gap:12px;font:600 12px Inter;color:var(--tx2)}
+.filtros .leg span{display:flex;align-items:center;gap:5px}
+.tag{display:inline-grid;place-items:center;min-width:18px;height:18px;padding:0 4px;border-radius:5px;font:800 10px/1 Inter;color:#0b0809}
+.tag.lucas{background:var(--lu)}.tag.duardo{background:var(--du);color:#fff}
+h1{font:400 clamp(30px,5vw,44px)/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;margin:32px 0 6px}
+.sub{color:var(--tx2);font:500 13px Inter;margin-bottom:20px}
+.mais{margin:0 0 12px;font:700 12px Inter;letter-spacing:.06em;text-transform:uppercase;color:var(--tx2);border:1px dashed var(--ln);border-radius:var(--r2);padding:8px 12px}
+.mais:hover{color:var(--tx);border-color:var(--red)}
+.cab,.dia{display:grid;grid-template-columns:110px repeat(3,minmax(0,1fr));gap:8px}
+.cab{position:sticky;top:96px;z-index:5;background:var(--bg);padding:8px 0;font:800 11px Inter;letter-spacing:.08em;text-transform:uppercase;color:var(--tx2)}
+.cab span:not(:first-child){text-align:center;font:400 20px/1 Anton,Impact,sans-serif;letter-spacing:.02em;color:var(--tx)}
+.dia{padding:8px 0;border-top:1px solid var(--ln)}
+.dia .d{display:flex;flex-direction:column;justify-content:center}
+.dia .d b{font:400 22px/1 Anton,Impact,sans-serif;letter-spacing:.02em}
+.dia .d small{font:700 11px Inter;letter-spacing:.08em;text-transform:uppercase;color:var(--tx2)}
+.dia.hoje .d b{color:var(--red)}
+.dia.hoje .d small::after{content:" · hoje";color:var(--red)}
+.dia.passado{opacity:.55}
+.dia.semana{border-top:2px solid var(--red)}
+.cel{display:flex;flex-direction:column;gap:6px;min-width:0}
+.ev{display:flex;align-items:center;gap:7px;min-width:0;padding:7px 8px;border-radius:var(--r2);background:var(--s1);border:1px solid var(--ln);text-decoration:none}
+.ev .t{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:700 13px Inter}
+.ev .t em{font-style:normal;color:var(--tx2);font-weight:600}
+.ev .h{font:600 11px Inter;color:var(--tx2)}
+.ev .st{font:800 10px/1 Inter;letter-spacing:.04em;text-transform:uppercase;padding:4px 6px;border-radius:5px}
+.ev.publicado .st{background:rgba(79,214,122,.15);color:var(--ok)}
+.ev.agendado .st{background:rgba(244,166,58,.15);color:var(--amb)}
+.ev.planejado .st{background:#2a2a33;color:#C9B8FF}
+.ev.erro .st{background:rgba(238,24,68,.18);color:#ff6b8a}
+.ev.agendado{border-color:#5a4220}
+a.ev:hover{border-color:var(--red)}
+.livre{display:flex;align-items:center;gap:7px;padding:7px 8px;border:1px dashed #33262a;border-radius:var(--r2);font:600 12px Inter;color:#6f6266}
+.vazio{padding:40px 0;color:var(--tx2)}
+footer{padding:32px 0 48px;color:var(--tx2);font:500 12px Inter}
+@media(max-width:700px){
+  .cab{display:none}
+  .dia{grid-template-columns:1fr;gap:6px}
+  .dia .d{flex-direction:row;align-items:baseline;gap:8px}
+  .cel::before{content:attr(data-h);font:400 15px/1 Anton,Impact,sans-serif;color:var(--tx2)}
+  .filtros .leg{margin-left:0;width:100%}
+}
+</style>
+</head>
+<body>
+<header class="topo"><div class="wrap">
+  <div class="linha1">
+    <div class="logo"><i></i>DUDE’S <span>Calendário</span></div>
+    <a class="voltar" href="./">← Painel</a>
+  </div>
+  <div class="filtros" id="filtros"></div>
+</div></header>
+<main class="wrap">
+  <h1>Calendário de postagens</h1>
+  <p class="sub">Três horários por dia em cada conta: 12h, 17h e 19h. Verde = já saiu · amarelo = agendado pela API · lilás = planejado no painel.</p>
+  <button class="mais" id="mais" type="button">Mostrar semanas anteriores</button>
+  <div class="cab" aria-hidden="true"><span>Dia</span><span>12h</span><span>17h</span><span>19h</span></div>
+  <div id="dias"></div>
+</main>
+<footer class="wrap">Dados: dados.json → "calendario" (atualiza sozinho depois de cada post da API) + cartões com "agenda".</footer>
+<script>
+const CONTAS = {lucas: "@lucas.inmotions", duardo: "@duardo.odu"};
+const LETRA = {lucas: "L", duardo: "D"};
+const SLOTS = [12, 17, 19];
+const DIAS = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const chave = s => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toUpperCase().trim();
+let FILTRO = new URLSearchParams(location.search).get("conta") || localStorage.getItem("calconta") || "todos";
+let ANTES = 0; // semanas anteriores visíveis
+let EVENTOS = [];
+
+const slotDe = hhmm => { const [h, m] = hhmm.split(":").map(Number), t = h + m / 60; return t < 14.5 ? 12 : t < 18 ? 17 : 19; };
+const ymd = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+
+function juntar(d) {
+  const contas = Object.fromEntries(Object.entries(d.contas || {}).map(([k, v]) => [chave(k), v]));
+  const ev = (d.calendario || []).map(c => ({...c}));
+  const ja = new Set(ev.map(c => `${c.conta}|${chave(c.serie)}|${c.parte}`));
+  // cartões em "Pronto para postar" com agenda (planejamento feito à mão no painel)
+  for (const it of d.itens || []) {
+    if (it.secao !== "prontos" || !it.agenda) continue;
+    const cs = it.conta ? [it.conta] : (contas[chave(it.serie)] || ["duardo"]);
+    for (const conta of cs) {
+      if (ja.has(`${conta}|${chave(it.serie)}|${it.parte}`)) continue;
+      ev.push({quando: it.agenda.slice(0, 16), conta, serie: it.serie, parte: it.parte, titulo: it.titulo, status: "planejado"});
+    }
+  }
+  return ev;
+}
+
+function montar() {
+  const hoje = new Date(); hoje.setHours(0, 0, 0, 0);
+  const seg = new Date(hoje); seg.setDate(hoje.getDate() - ((hoje.getDay() + 6) % 7) - 7 * ANTES); // segunda-feira
+  const ultimo = EVENTOS.reduce((m, e) => e.quando > m ? e.quando : m, "");
+  const fim = new Date(hoje); fim.setDate(hoje.getDate() + 21);
+  if (ultimo) { const u = new Date(ultimo.slice(0, 10) + "T00:00"); if (u > fim) fim.setTime(u.getTime()); }
+  const contas = FILTRO === "todos" ? ["lucas", "duardo"] : [FILTRO];
+  const porDia = {};
+  for (const e of EVENTOS) {
+    if (!contas.includes(e.conta)) continue;
+    const [dia, h] = e.quando.split("T");
+    ((porDia[dia] ||= {})[slotDe(h || "12:00")] ||= []).push(e);
+  }
+  let html = "";
+  for (const d = new Date(seg); d <= fim; d.setDate(d.getDate() + 1)) {
+    const k = ymd(d), cls = ["dia"];
+    if (k === ymd(hoje)) cls.push("hoje");
+    if (d < hoje) cls.push("passado");
+    if (d.getDay() === 1) cls.push("semana");
+    html += `<div class="${cls.join(" ")}"><div class="d"><b>${String(d.getDate()).padStart(2, "0")}/${String(d.getMonth() + 1).padStart(2, "0")}</b><small>${DIAS[d.getDay()]}</small></div>`;
+    for (const s of SLOTS) {
+      const lista = ((porDia[k] || {})[s] || []).sort((a, b) => a.quando.localeCompare(b.quando));
+      html += `<div class="cel" data-h="${s}h">`;
+      for (const c of contas) {
+        const meus = lista.filter(e => e.conta === c);
+        if (!meus.length) { if (d >= hoje) html += `<div class="livre"><span class="tag ${c}">${LETRA[c]}</span>livre</div>`; continue; }
+        for (const e of meus) {
+          const h = e.quando.slice(11, 16), fora = h && Number(h.slice(0, 2)) !== s;
+          const st = {publicado: "saiu", agendado: "agendado", planejado: "planejado", erro: "erro"}[e.status] || e.status;
+          const tit = e.titulo ? ` <em>· ${esc(e.titulo)}</em>` : "";
+          const corpo = `<span class="tag ${c}" title="${CONTAS[c]}">${LETRA[c]}</span><span class="t">${esc(e.serie)} ${esc(e.parte)}${tit}</span>${fora ? `<span class="h">${h}</span>` : ""}<span class="st">${st}</span>`;
+          html += e.link ? `<a class="ev ${e.status}" href="${esc(e.link)}" target="_blank" rel="noopener" title="Abrir no Instagram">${corpo}</a>` : `<div class="ev ${e.status}">${corpo}</div>`;
+        }
+      }
+      html += `</div>`;
+    }
+    html += `</div>`;
+  }
+  document.getElementById("dias").innerHTML = html || `<p class="vazio">Nada no calendário ainda.</p>`;
+  document.getElementById("filtros").innerHTML =
+    [["todos", "Todas as contas"], ["lucas", CONTAS.lucas], ["duardo", CONTAS.duardo]]
+      .map(([k, n]) => `<button type="button" data-f="${k}" class="${FILTRO === k ? "on" : ""}">${n}</button>`).join("") +
+    `<div class="leg"><span><span class="tag lucas">L</span>${CONTAS.lucas}</span><span><span class="tag duardo">D</span>${CONTAS.duardo}</span></div>`;
+}
+
+document.addEventListener("click", e => {
+  const f = e.target.closest("[data-f]");
+  if (f) { FILTRO = f.dataset.f; localStorage.setItem("calconta", FILTRO); montar(); }
+});
+document.getElementById("mais").addEventListener("click", () => { ANTES += 1; montar(); });
+
+fetch("dados.json", {cache: "no-store"}).then(r => r.json()).then(d => { EVENTOS = juntar(d); montar(); })
+  .catch(() => { document.getElementById("dias").innerHTML = `<p class="vazio">Não consegui ler o dados.json.</p>`; });
+</script>
+</body>
+</html>
