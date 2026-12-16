@@ -3,6 +3,12 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 15:13 · Claude
+BATATINHA P5 → analise: V5 · serra, céu e árvores caprichados
+
+- BATATINHA P5: estado 'doublecheck' → 'analise'
+- BATATINHA P5: nota 'V4 · floresta e escritório refeitos' → 'V5 · serra, céu e árvores caprichados'
+
+## 2026-12-16 15:13 · Claude
 BATATINHA P5 → doublecheck: V5 renderizada, conferindo as folhas
 
 - BATATINHA P5: estado 'renderizando' → 'doublecheck'

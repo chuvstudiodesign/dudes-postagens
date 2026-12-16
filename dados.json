@@ -377,13 +377,11 @@
    "serie": "BATATINHA",
    "parte": "P5",
    "titulo": "Lá Fora",
-   "estado": "doublecheck",
+   "estado": "analise",
    "img": "img/batatinha-p5.jpg",
    "cor": "#6BFF4F",
-   "nota": "V4 · floresta e escritório refeitos",
-   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep05-v4.mp4",
-   "fazendo": "V5 renderizada, conferindo as folhas",
-   "desde": "2026-12-16T15:13"
+   "nota": "V5 · serra, céu e árvores caprichados",
+   "video": "/Volumes/PortableSSD/Animation/batatinha/batatinha/out/batatinha-ep05-v5.mp4"
   },
   {
    "secao": "prontos",
