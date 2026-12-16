@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 14:12 · Lucas (Claude)
+GRAVIDADE ZERO P3 → criado: P3 nova O CINTO pronta (16/12 13h59)
+
+- GRAVIDADE ZERO P3: estado 'renderizando' → 'criado'
+- GRAVIDADE ZERO P3: nota 'Continua de TENTAR SALVAR O JUCA (escolha da P2)' → 'P3 nova O CINTO pronta (16/12 13h59)'
+
 ## 2026-12-16 13:57 · Claude
 GRAVIDADE ZERO P5 → esperando: P5 pronta no 3D; esperando a cota do Gemini para 16 vozes
 
