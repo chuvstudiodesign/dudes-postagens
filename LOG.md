@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 15:53 · Claude
+A CABANA P3 → doublecheck: double check no mp4 final
+
+- A CABANA P3: estado 'renderizando' → 'doublecheck'
+
 ## 2026-12-16 15:50 · Claude
 A CABANA P3 → renderizando: render da Parte 3 v1 (fila render-vez)
 
