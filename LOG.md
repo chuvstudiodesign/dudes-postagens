@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 17:47 · Claude
+GRAVIDADE ZERO P5 → criado: P5 QUEDA LIVRE (final) pronta: VOCÊ VENCEU + pista + TEMPORADA 2?; DOUBLE CHECK 254 quadros (58 antes + 196 no render final), 0 pendentes
+
+- GRAVIDADE ZERO P5: titulo 'Queda Livre' → 'QUEDA LIVRE'
+- GRAVIDADE ZERO P5: estado 'som' → 'criado'
+- GRAVIDADE ZERO P5: nota '' → 'P5 QUEDA LIVRE (final) pronta: VOCÊ VENCEU + pista + TEMPORADA 2?; DOUBLE CHECK 254 quadros (58 antes + 196 no render final), 0 pendentes'
+
 ## 2026-12-16 17:44 · Claude
 ZUMBIDO EP08 → renderizando: refeito final: Ep08 v2 + Ep09 v3 com todas as vozes
 
