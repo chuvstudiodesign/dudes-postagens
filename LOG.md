@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 11:16 · Claude
+GRAVIDADE ZERO P5 → esperando: P5 QUEDA LIVRE (FINAL) pronta (3D, som, capa, VENCEU + pista + T2); faltam as vozes — renderiza sozinha depois da P4
+
+- (sem mudança nos itens; só texto ou ordem)
+
+## 2026-12-16 11:16 · Claude
 GRAVIDADE ZERO P4 → esperando: P4 O TOPO pronta (3D, som, capa); faltam as vozes — o script renderiza sozinho depois da P3 quando a cota do Gemini voltar
 
 - (sem mudança nos itens; só texto ou ordem)
