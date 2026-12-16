@@ -2,6 +2,14 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 09:59 · Lucas (Claude)
+BATATINHA P3 e P4 v4 aprovadas e agendadas (17/12 12h e 19h)
+
+- novo: BATATINHA P3 [lucas] em prontos
+- novo: BATATINHA P4 [lucas] em prontos
+- saiu: BATATINHA P4 (estava em analise)
+- saiu: BATATINHA P3 (estava em analise)
+
 ## 2026-12-16 09:57 · Claude
 NÃO PARA P1 → roteiro: Lendo a referência e escrevendo a premissa
 

@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T09:57",
+ "atualizado": "2026-12-16T09:59",
  "itens": [
   {
    "secao": "criado",
@@ -260,26 +260,30 @@
    "desde": "2026-12-16T09:48"
   },
   {
-   "secao": "analise",
+   "secao": "prontos",
    "serie": "BATATINHA",
    "parte": "P3",
    "titulo": "O Apito",
-   "estado": "analise",
+   "estado": "pronto",
    "img": "img/batatinha-p3.jpg",
    "cor": "#6BFF4F",
-   "nota": "V4 · continua de APITAR",
-   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep03-v4.mp4"
+   "nota": "V4 aprovada · AGENDADO pela API no @lucas.inmotions: 17/12 às 12h (legenda: Batatinha Epi: 03 #fyp #pov #viralreels)",
+   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep03-v4.mp4",
+   "agenda": "2026-12-17T12:00",
+   "conta": "lucas"
   },
   {
-   "secao": "analise",
+   "secao": "prontos",
    "serie": "BATATINHA",
    "parte": "P4",
    "titulo": "O Cano",
-   "estado": "analise",
+   "estado": "pronto",
    "img": "img/batatinha-p4.jpg",
    "cor": "#6BFF4F",
-   "nota": "V4 · continua de GIRAR ATÉ O FIM · escolha SAIR PRO RIO × FICAR E SOLTAR O BIEL",
-   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep04-v4.mp4"
+   "nota": "V4 aprovada · AGENDADO pela API no @lucas.inmotions: 17/12 às 19h (legenda: Batatinha Epi: 04 #fyp #pov #viralreels)",
+   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep04-v4.mp4",
+   "agenda": "2026-12-17T19:00",
+   "conta": "lucas"
   },
   {
    "secao": "criado",
@@ -1537,7 +1541,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
