@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 15:06 · Claude
+BATATINHA P5 → doublecheck: V5 aprovada nas imagens, conferindo quadros de fora
+
+- BATATINHA P5: estado 'esperando' → 'doublecheck'
+
 ## 2026-12-16 15:01 · Claude
 MIGALHA P6 → doublecheck: V7 · double check antes do render
 
