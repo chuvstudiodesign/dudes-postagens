@@ -3,6 +3,12 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 12:19 · Claude
+PONTO CEGO P5 → criado: KM 417 FINAL — VENCEU + pista + TEMPORADA 2? · DOUBLE CHECK 151 quadros, 2 bugs corrigidos, 0 pendentes
+
+- PONTO CEGO P5: estado 'doublecheck' → 'criado'
+- PONTO CEGO P5: nota '' → 'KM 417 FINAL — VENCEU + pista + TEMPORADA 2? · DOUBLE CHECK 151 quadros, 2 bugs corrigidos, 0 pendentes'
+
+## 2026-12-16 12:19 · Claude
 PONTO CEGO P4 → criado: O MURAL v2 — DOUBLE CHECK 144 quadros, 7 bugs corrigidos, 0 pendentes
 
 - PONTO CEGO P4: estado 'renderizando' → 'criado'

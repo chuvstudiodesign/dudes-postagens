@@ -1344,9 +1344,9 @@
    "titulo": "KM 417",
    "cor": "#FFC21A",
    "img": "img/pontocego-ep03-capa.jpg",
-   "estado": "doublecheck",
-   "fazendo": "2º double check no vídeo final",
-   "desde": "2026-12-16T12:12"
+   "estado": "criado",
+   "video": "/Volumes/PortableSSD/Animation/caminhao/out/ponto-cego-ep05-km-417.mp4",
+   "nota": "KM 417 FINAL — VENCEU + pista + TEMPORADA 2? · DOUBLE CHECK 151 quadros, 2 bugs corrigidos, 0 pendentes"
   },
   {
    "secao": "prontos",
