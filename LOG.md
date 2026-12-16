@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 15:38 · Claude
+GRAVIDADE ZERO P5 → som: vozes completas; mixando o som 360°
+
+- GRAVIDADE ZERO P5: estado 'esperando' → 'som'
+
 ## 2026-12-16 15:33 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
