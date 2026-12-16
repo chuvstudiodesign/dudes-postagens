@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 12:00 · Claude
+PONTO CEGO P4 → renderizando: som ok (4 camadas corrigidas), renderizando
+
+- PONTO CEGO P4: estado 'som' → 'renderizando'
+
 ## 2026-12-16 11:57 · Lucas (Claude)
 PONTO CEGO P5 → esperando: Renderiza depois da P4
 
