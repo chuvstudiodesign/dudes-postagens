@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T16:49",
+ "atualizado": "2026-12-16T16:50",
  "itens": [
   {
    "secao": "criado",
@@ -1509,9 +1509,9 @@
    "titulo": "",
    "cor": "#D9483B",
    "img": "img/ultima-capa.jpg",
-   "estado": "vozes",
-   "fazendo": "Ep02 'A Onda': gerando vozes (Bento, Lia, Tonico)",
-   "desde": "2026-12-16T16:45"
+   "estado": "codigo",
+   "fazendo": "Ep02 'A Onda': vozes prontas (31 falas); montando a cena 3D",
+   "desde": "2026-12-16T16:50"
   }
  ],
  "responsaveis": {
@@ -1676,7 +1676,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",

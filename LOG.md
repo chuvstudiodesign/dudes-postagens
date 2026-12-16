@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 16:50 · Claude
+ÚLTIMA SESSÃO P2 → codigo: Ep02 'A Onda': vozes prontas (31 falas); montando a cena 3D
+
+- ÚLTIMA SESSÃO P2: estado 'vozes' → 'codigo'
+
 ## 2026-12-16 16:49 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
