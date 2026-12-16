@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 15:29 · Lucas (Claude)
+OLHO DO FURACÃO P3: um card por conta (estava duplicado no @duardo.odu)
+
+- novo: OLHO DO FURACÃO P3 [lucas] em prontos
+- novo: OLHO DO FURACÃO P3 [duardo] em prontos
+- saiu: OLHO DO FURACÃO P3 (estava em prontos)
+
 ## 2026-12-16 15:25 · Lucas (Claude)
 BATATINHA P5 v5 aprovada e agendada 18/12 19h (capa nova)
 
