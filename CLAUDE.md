@@ -58,4 +58,6 @@ Etapas: roteiro · vozes · codigo (cena 3D) · som · doublecheck · renderizan
 Ao entregar: `... analise "" --video <mp4>` (ou `criado` se for a 1ª versão). Nunca deixar o cartão dizendo "renderizando" depois que acabou.
 
 ## DUDE'S Play 1 h antes (16/12)
+@lucas.inmotions publica 5 min antes do horário (evita colisão com @duardo): agendado 12h sai 11:55; o @duardo.odu sai no horário. Os dois publicadores rodam a cada 5 min.
+
 Todo episódio agendado no Instagram entra também no Play 1 hora antes: item em `/Volumes/PortableSSD/Animation/plantao/conexoes/play-fila.json` (o launchd `play_publicar.py` publica sozinho).
