@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 12:35 · Claude
+GRAVIDADE ZERO P3 → esperando: P3 pronta no 3D; esperando a cota do Gemini para 4 vozes
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-16 12:25 · Claude
 GRAVIDADE ZERO P4 → esperando: P4 pronta no 3D; esperando a cota do Gemini para 17 vozes
 
