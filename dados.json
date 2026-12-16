@@ -375,11 +375,13 @@
    "serie": "BATATINHA",
    "parte": "P5",
    "titulo": "Lá Fora",
-   "estado": "analise",
+   "estado": "esperando",
    "img": "img/batatinha-p5.jpg",
    "cor": "#6BFF4F",
    "nota": "V5 · serra, céu e árvores caprichados",
-   "video": "/Volumes/PortableSSD/Animation/batatinha/batatinha/out/batatinha-ep05-v5.mp4"
+   "video": "/Volumes/PortableSSD/Animation/batatinha/batatinha/out/batatinha-ep05-v5.mp4",
+   "fazendo": "V5 aprovada · agendada 18/12 19h (@lucas.inmotions)",
+   "desde": "2026-12-16T15:23"
   },
   {
    "secao": "prontos",
@@ -1590,7 +1592,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",

@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 15:23 · Claude
+BATATINHA P5 → esperando: V5 aprovada · agendada 18/12 19h (@lucas.inmotions)
+
+- BATATINHA P5: estado 'analise' → 'esperando'
+
 ## 2026-12-16 15:23 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
