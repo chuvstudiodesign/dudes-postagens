@@ -11,7 +11,7 @@
   "conta: em quais Instagrams a série sai vem de 'contas' (lucas = @lucas.inmotions, duardo = @duardo.odu). Um item com 'conta' próprio só aparece naquela conta (ex.: PLANTÃO, que no @lucas.inmotions está na P3 e no @duardo.odu na P14).",
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta."
  ],
- "atualizado": "2026-12-16T00:49",
+ "atualizado": "2026-12-16T01:19",
  "itens": [
   {
    "secao": "criado",
@@ -210,15 +210,16 @@
    "nota": "Série nova · PC do Matheus: ultimachamada/out/ep01-ultimachamada-v2.mp4 · capa padrão v2 (título na capa: O QUINTO)"
   },
   {
-   "secao": "criado",
+   "secao": "prontos",
    "serie": "BATATINHA",
    "parte": "P2",
    "titulo": "Cair Não Era Morrer",
-   "estado": "criado",
+   "estado": "pronto",
    "img": "img/batatinha-p2.jpg",
    "cor": "#6BFF4F",
-   "nota": "V2 · continua de CONFIAR NO BIEL: você e o Biel caem no buraco · P3–P5 v2 em produção (aguardando cota de vozes)",
-   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep02-v2.mp4"
+   "nota": "V2 · AGENDADO pela API no @lucas.inmotions: 16/12 às 20h (legenda: Batatinha Epi: 02 #fyp #pov #viralreels) · teste do contêiner ok · P3–P5 v2 saem hoje cedo (vozes às 05h)",
+   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep02-v2.mp4",
+   "conta": "lucas"
   },
   {
    "secao": "postadas",
@@ -1397,7 +1398,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Matheus (Claude)",
+ "atualizado_por": "Claude (sessão BATATINHA)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",

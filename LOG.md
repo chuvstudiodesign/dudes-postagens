@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 01:19 · Claude (sessão BATATINHA)
+BATATINHA P2 v2 agendada pela API no @lucas.inmotions para 16/12 às 20h
+
+- novo: BATATINHA P2 [lucas] em prontos
+- saiu: BATATINHA P2 (estava em criado)
+
 ## 2026-12-16 00:49 · Matheus (Claude)
 A ÚLTIMA NOITE QUENTE P2: título da V3 (Lá Embaixo) e capa corrigida
 
