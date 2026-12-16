@@ -1478,7 +1478,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
@@ -1857,13 +1857,13 @@
   {
    "quando": "2026-12-16T12:00",
    "conta": "lucas",
-   "serie": "BATATINHA",
-   "parte": "P2",
-   "titulo": "Cair Não Era Morrer",
+   "serie": "MIGALHA",
+   "parte": "P5",
+   "titulo": "O Túnel Velho",
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "batatinha-p02"
+   "id": "migalha-p05"
   },
   {
    "quando": "2026-12-16T17:00",
@@ -1875,6 +1875,17 @@
    "link": null,
    "origem": "agenda",
    "id": "plantao-p06"
+  },
+  {
+   "quando": "2026-12-16T19:00",
+   "conta": "lucas",
+   "serie": "BATATINHA",
+   "parte": "P2",
+   "titulo": "Cair Não Era Morrer",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "batatinha-p02"
   },
   {
    "quando": "2026-12-17T17:00",
