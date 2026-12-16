@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 11:09 · Claude
+MIGALHA P6 → renderizando: V6: cabeça do gigante reta
+
+- MIGALHA P6: estado 'codigo' → 'renderizando'
+
 ## 2026-12-16 11:08 · Claude
 GRAVIDADE ZERO P5 → codigo: P5 QUEDA LIVRE (final): roteiro, 3D, som e script prontos; DOUBLE CHECK dos quadros
 
