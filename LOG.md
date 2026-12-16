@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 10:17 · Claude
+PONTO CEGO P5 → renderizando: 24 vozes prontas; som e render na fila
+
+- PONTO CEGO P5: estado 'vozes' → 'renderizando'
+
+## 2026-12-16 10:17 · Claude
 PONTO CEGO P4 → renderizando: vozes prontas; som e render na fila
 
 - PONTO CEGO P4: estado 'vozes' → 'renderizando'

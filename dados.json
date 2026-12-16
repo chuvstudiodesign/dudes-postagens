@@ -1345,9 +1345,9 @@
    "titulo": "KM 417",
    "cor": "#FFC21A",
    "img": "img/pontocego-ep03-capa.jpg",
-   "estado": "vozes",
-   "fazendo": "gerando as 24 falas do final",
-   "desde": "2026-12-16T10:12"
+   "estado": "renderizando",
+   "fazendo": "24 vozes prontas; som e render na fila",
+   "desde": "2026-12-16T10:17"
   },
   {
    "secao": "criado",
