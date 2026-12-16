@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 15:17 · Claude
+GRAVIDADE ZERO P5 → esperando: P5 pronta no 3D; esperando a cota do Gemini para 1 vozes
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-16 15:13 · Claude
 BATATINHA P5 → analise: V5 · serra, céu e árvores caprichados
 
