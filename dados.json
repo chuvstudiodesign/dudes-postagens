@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T15:53",
+ "atualizado": "2026-12-16T15:54",
  "itens": [
   {
    "secao": "criado",
@@ -1466,6 +1466,17 @@
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/reels/reel-02/out/reel-02-parte3-v1.mp4",
    "nota": "Parte 3 'Pela janela' v1 entregue"
+  },
+  {
+   "secao": "criado",
+   "serie": "A CABANA",
+   "parte": "P4",
+   "titulo": "",
+   "cor": "#EE1844",
+   "img": "",
+   "estado": "esperando",
+   "fazendo": "pausada: DESAPARECIDO na frente",
+   "desde": "2026-12-16T15:54"
   }
  ],
  "responsaveis": {

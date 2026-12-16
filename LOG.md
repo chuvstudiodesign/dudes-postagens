@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 15:54 · Claude
+A CABANA P4 → esperando: pausada: DESAPARECIDO na frente
+
+- novo: A CABANA P4 em criado
+
 ## 2026-12-16 15:53 · Claude
 A CABANA P3 → criado: Parte 3 'Pela janela' v1 entregue
 
