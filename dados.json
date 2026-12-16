@@ -1519,11 +1519,11 @@
    "titulo": "A Onda",
    "cor": "#D9483B",
    "img": "img/ultima-capa.jpg",
-   "estado": "renderizando",
+   "estado": "esperando",
    "video": "/Volumes/PortableSSD/Animation/cinema/out/ultima-sessao-ep02-a-onda-v1.mp4",
    "nota": "v1 16/12: ENTRAR NA PORTA × SUBIR A ESCADA; esperando ok do CEO",
-   "fazendo": "v2 O Desabamento: render",
-   "desde": "2026-12-16T18:35"
+   "fazendo": "v3 O Desabamento entregue (-leve), aguardando ok do CEO",
+   "desde": "2026-12-16T18:48"
   }
  ],
  "responsaveis": {

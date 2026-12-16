@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 18:48 · Claude
+ÚLTIMA SESSÃO P2 → esperando: v3 O Desabamento entregue (-leve), aguardando ok do CEO
+
+- ÚLTIMA SESSÃO P2: estado 'renderizando' → 'esperando'
+
+## 2026-12-16 18:48 · Claude
 CABANA P3 → criado: v2 pronta: mata em camadas + bicho novo longe (sem agendar)
 
 - CABANA P3: estado 'renderizando' → 'criado'
