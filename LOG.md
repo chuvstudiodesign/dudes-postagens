@@ -2,6 +2,23 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 02:03 · Matheus (Claude)
+PC do Matheus: NATAL SOMBRIO P2 'O Túnel' novo; A ÚLTIMA NOITE QUENTE P2 V3.1 'O Cinema' aprovada (falta agendar); FURACÃO P3 V3 e FLORESTA P1 V5 'A Caverna' prontas para revisão; ROCINHA P3 com ajustes da V7
+
+- novo: NATAL SOMBRIO P2 em criado
+- OLHO DO FURACÃO P3: estado 'renderizando' → 'analise'
+- OLHO DO FURACÃO P3: nota 'V3 renderizando (16/12) · PC do Matheus: furacao/out/furacao-ep03-v3.mp4 · capa padrão v2 (título na capa: O OLHO)' → 'V3 pronta (16/12) · PC do Matheus: furacao/out/furacao-ep03-v3.mp4 · capa padrão: furacao/out/capa-ep03-v3-padrao.jpg'
+- OLHO DO FURACÃO P3: img 'img/furacao-p3-capa-v2.jpg' → 'img/furacao-p3-capa-v3.jpg'
+- ROCINHA P3: estado 'analise' → 'producao'
+- ROCINHA P3: nota 'V6 pronta (16/12) · escolha ESQUERDA VIDIGAL × DIREITA GÁVEA · PC do Matheus: rocinha/out/rocinha-ep03-fuga-v6-INSTAGRAM.mp4 · capa padrão v2 (título na capa: FUGA)' → 'V6 pronta; ajustes da V7 em andamento (16/12) · escolha ESQUERDA VIDIGAL × DIREITA GÁVEA · PC do Matheus: rocinha/out/rocinha-ep03-fuga-v6-INSTAGRAM.mp4 · capa padrão v2 (título na capa: FUGA)'
+- A ÚLTIMA NOITE QUENTE P2: titulo 'Lá Embaixo' → 'O Cinema'
+- A ÚLTIMA NOITE QUENTE P2: estado 'analise' → 'pronto'
+- A ÚLTIMA NOITE QUENTE P2: nota 'V3.1 pronta (16/12) · PC do Matheus: ultimanoite/out/ultimanoite-ep02-v3-1-instagram.mp4 · capa padrão v2 (título na capa: LÁ EMBAIXO)' → 'V3.1 APROVADA (16/12) · falta marcar dia e hora para ir para Pronto para postar · escolha AJUDAR NO CINEMA × AJUDAR O AMIGO · PC do Matheus: ultimanoite/out/ultimanoite-ep02-v3-1-instagram.mp4 + ultimanoite-ep02-v3-1-capa.png'
+- A ÚLTIMA NOITE QUENTE P2: img 'img/ultimanoite-p2-capa-v2.jpg' → 'img/ultimanoite-p2-capa-v31.jpg'
+- FLORESTA P1: criado → analise
+- FLORESTA P1: nota 'V5 "A Caverna" renderizando (16/12): roteiro novo · escolha ENTRAR NA CAVERNA × CONFIAR NO HOMEM · capa no padrão v2 a refazer com o título novo · PC do Matheus: passos/out/floresta-ep01-a-caverna.mp4' → 'V5 "A Caverna" pronta (16/12): roteiro novo pedido pelo CEO · escolha ENTRAR NA CAVERNA × CONFIAR NO HOMEM · PC do Matheus: passos/out/floresta-ep01-a-caverna-instagram.mp4'
+- FLORESTA P1: img 'img/floresta-p1-capa-v2.jpg' → 'img/floresta-p1-a-caverna.jpg'
+
 ## 2026-12-16 01:59 · Lucas (Claude)
 ALTO-FALANTE P2 para Em análise (CEO aprovou a história, pediu carro e rua detalhados)
 

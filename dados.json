@@ -11,8 +11,18 @@
   "conta: em quais Instagrams a série sai vem de 'contas' (lucas = @lucas.inmotions, duardo = @duardo.odu). Um item com 'conta' próprio só aparece naquela conta (ex.: PLANTÃO, que no @lucas.inmotions está na P3 e no @duardo.odu na P14).",
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta."
  ],
- "atualizado": "2026-12-16T01:59",
+ "atualizado": "2026-12-16T02:03",
  "itens": [
+  {
+   "secao": "criado",
+   "estado": "criado",
+   "serie": "NATAL SOMBRIO",
+   "parte": "P2",
+   "titulo": "O Túnel",
+   "cor": "#E0303C",
+   "img": "img/natal-p2-capa.jpg",
+   "nota": "Segue a escolha A (túnel) · ~2:03 · PC do Matheus: natalsombrio/out/natalsombrio-ep02-nivel3.mp4 + natalsombrio-ep02-capa.png"
+  },
   {
    "secao": "criado",
    "serie": "PLANTÃO",
@@ -84,30 +94,30 @@
    "serie": "OLHO DO FURACÃO",
    "parte": "P3",
    "titulo": "O Olho",
-   "estado": "renderizando",
-   "img": "img/furacao-p3-capa-v2.jpg",
+   "estado": "analise",
+   "img": "img/furacao-p3-capa-v3.jpg",
    "cor": "#3FB8B0",
-   "nota": "V3 renderizando (16/12) · PC do Matheus: furacao/out/furacao-ep03-v3.mp4 · capa padrão v2 (título na capa: O OLHO)"
+   "nota": "V3 pronta (16/12) · PC do Matheus: furacao/out/furacao-ep03-v3.mp4 · capa padrão: furacao/out/capa-ep03-v3-padrao.jpg"
   },
   {
    "secao": "analise",
    "serie": "ROCINHA",
    "parte": "P3",
    "titulo": "Fuga",
-   "estado": "analise",
+   "estado": "producao",
    "img": "img/rocinha-p3-capa-v2.jpg",
    "cor": "#FF6B2C",
-   "nota": "V6 pronta (16/12) · escolha ESQUERDA VIDIGAL × DIREITA GÁVEA · PC do Matheus: rocinha/out/rocinha-ep03-fuga-v6-INSTAGRAM.mp4 · capa padrão v2 (título na capa: FUGA)"
+   "nota": "V6 pronta; ajustes da V7 em andamento (16/12) · escolha ESQUERDA VIDIGAL × DIREITA GÁVEA · PC do Matheus: rocinha/out/rocinha-ep03-fuga-v6-INSTAGRAM.mp4 · capa padrão v2 (título na capa: FUGA)"
   },
   {
    "secao": "analise",
    "serie": "A ÚLTIMA NOITE QUENTE",
    "parte": "P2",
-   "titulo": "Lá Embaixo",
-   "estado": "analise",
-   "img": "img/ultimanoite-p2-capa-v2.jpg",
+   "titulo": "O Cinema",
+   "estado": "pronto",
+   "img": "img/ultimanoite-p2-capa-v31.jpg",
    "cor": "#6ED6F0",
-   "nota": "V3.1 pronta (16/12) · PC do Matheus: ultimanoite/out/ultimanoite-ep02-v3-1-instagram.mp4 · capa padrão v2 (título na capa: LÁ EMBAIXO)"
+   "nota": "V3.1 APROVADA (16/12) · falta marcar dia e hora para ir para Pronto para postar · escolha AJUDAR NO CINEMA × AJUDAR O AMIGO · PC do Matheus: ultimanoite/out/ultimanoite-ep02-v3-1-instagram.mp4 + ultimanoite-ep02-v3-1-capa.png"
   },
   {
    "secao": "criado",
@@ -180,14 +190,14 @@
    "nota": "Série nova · inundação · escolha SUBIR PARA O TERRAÇO × ALCANÇAR O PRÉDIO VIZINHO · PC do Matheus: ultimoandar/out/ultimoandar-ep01-nivel3-v2.mp4 · capa padrão v2 (título na capa: A ÁGUA SOBE)"
   },
   {
-   "secao": "criado",
+   "secao": "analise",
    "serie": "FLORESTA",
    "parte": "P1",
    "titulo": "A Caverna",
-   "estado": "renderizando",
-   "img": "img/floresta-p1-capa-v2.jpg",
+   "estado": "analise",
+   "img": "img/floresta-p1-a-caverna.jpg",
    "cor": "#FFA31A",
-   "nota": "V5 \"A Caverna\" renderizando (16/12): roteiro novo · escolha ENTRAR NA CAVERNA × CONFIAR NO HOMEM · capa no padrão v2 a refazer com o título novo · PC do Matheus: passos/out/floresta-ep01-a-caverna.mp4"
+   "nota": "V5 \"A Caverna\" pronta (16/12): roteiro novo pedido pelo CEO · escolha ENTRAR NA CAVERNA × CONFIAR NO HOMEM · PC do Matheus: passos/out/floresta-ep01-a-caverna-instagram.mp4"
   },
   {
    "secao": "criado",
@@ -1442,7 +1452,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Matheus (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
