@@ -1590,7 +1590,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
@@ -2149,6 +2149,18 @@
    "origem": "agenda",
    "id": "plantao-p08",
    "img": "img/cal-plantao-p08.jpg"
+  },
+  {
+   "quando": "2026-12-18T19:00",
+   "conta": "lucas",
+   "serie": "BATATINHA",
+   "parte": "P5",
+   "titulo": "Lá Fora",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "batatinha-p05",
+   "img": "img/cal-batatinha-p05.jpg"
   },
   {
    "quando": "2026-12-19T12:00",
