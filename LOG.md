@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 18:15 · Claude
+A NÉVOA P5 → doublecheck: Render pronto, revisando o vídeo
+
+- A NÉVOA P5: estado 'renderizando' → 'doublecheck'
+
+## 2026-12-16 18:15 · Claude
 ÚLTIMA SESSÃO P2 → vozes: Ep02 v2: roteiro novo, gerando 10 falas
 
 - ÚLTIMA SESSÃO P2: estado 'roteiro' → 'vozes'
