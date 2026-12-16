@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T18:58",
+ "atualizado": "2026-12-16T19:03",
  "itens": [
   {
    "secao": "criado",
@@ -782,41 +782,6 @@
   },
   {
    "secao": "postadas",
-   "serie": "PONTO CEGO",
-   "parte": "EP03",
-   "titulo": "KM 418",
-   "estado": "postado",
-   "img": "img/pontocego-ep03-capa.jpg",
-   "cor": "#FFC21A",
-   "nota": "Ep03 novo · no DUDE’S Play 02/12",
-   "video": "/Volumes/PortableSSD/Animation/caminhao/out/ponto-cego-ep03.mp4",
-   "eps": [
-    {
-     "parte": "EP01",
-     "titulo": "A Parada",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/caminhao/out/ponto-cego-ep01-a-parada-v2-leve.mp4"
-    },
-    {
-     "parte": "EP02",
-     "titulo": "O Carona",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/caminhao/out/ponto-cego-ep02-o-carona-v4-leve.mp4"
-    },
-    {
-     "parte": "EP03",
-     "titulo": "KM 418",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/caminhao/out/ponto-cego-ep03-leve.mp4"
-    }
-   ],
-   "postado": "2026-12-02"
-  },
-  {
-   "secao": "postadas",
    "serie": "PLANTÃO",
    "parte": "P14",
    "titulo": "O Voo",
@@ -1307,17 +1272,47 @@
    "postadoAprox": true
   },
   {
-   "secao": "prontos",
+   "secao": "postadas",
    "serie": "PONTO CEGO",
    "parte": "P4",
    "titulo": "O Mural",
    "cor": "#FFC21A",
    "img": "img/pontocego-ep04-capa.jpg",
-   "estado": "pronto",
+   "estado": "postado",
    "video": "/Volumes/PortableSSD/Animation/caminhao/out/ponto-cego-ep04-o-mural-v2.mp4",
-   "nota": "v2 aprovada (16/12) · AGENDADO pela API no @duardo.odu 17/12 19h · Play 18h · escolha PULAR PELA JANELA × PASSAR PELO MIÚDO NA PORTA",
-   "agenda": "2026-12-16T19:00",
-   "conta": "duardo"
+   "nota": "No Instagram 16/12 19:03 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhBoTiDTgjH/)",
+   "conta": "duardo",
+   "postado": "2026-12-16",
+   "eps": [
+    {
+     "parte": "EP01",
+     "titulo": "A Parada",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/caminhao/out/ponto-cego-ep01-a-parada-v2-leve.mp4"
+    },
+    {
+     "parte": "EP02",
+     "titulo": "O Carona",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/caminhao/out/ponto-cego-ep02-o-carona-v4-leve.mp4"
+    },
+    {
+     "parte": "EP03",
+     "titulo": "KM 418",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/caminhao/out/ponto-cego-ep03-leve.mp4"
+    },
+    {
+     "parte": "P4",
+     "titulo": "O Mural",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/caminhao/out/ponto-cego-ep04-o-mural-v2.mp4"
+    }
+   ]
   },
   {
    "secao": "prontos",

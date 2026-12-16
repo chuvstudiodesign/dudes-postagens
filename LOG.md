@@ -2,6 +2,19 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 19:03 · Agendador do Mac
+PONTO CEGO P4 postado no @duardo.odu (agendador)
+
+- saiu: PONTO CEGO EP03 (estava em postadas)
+- PONTO CEGO P4 [duardo]: prontos → postadas
+- PONTO CEGO P4 [duardo]: agenda '2026-12-16T19:00' → ''
+- PONTO CEGO P4 [duardo]: postado '' → '2026-12-16'
+- PONTO CEGO P4 [duardo]: nota 'v2 aprovada (16/12) · AGENDADO pela API no @duardo.odu 17/12 19h · Play 18h · escolha PULAR PELA JANELA × PASSAR PELO MIÚDO NA PORTA' → 'No Instagram 16/12 19:03 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhBoTiDTgjH/)'
+- PONTO CEGO P4 [duardo]: episódio EP01 entrou na lista
+- PONTO CEGO P4 [duardo]: episódio EP02 entrou na lista
+- PONTO CEGO P4 [duardo]: episódio EP03 entrou na lista
+- PONTO CEGO P4 [duardo]: episódio P4 entrou na lista
+
 ## 2026-12-16 18:58 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
