@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 18:06 · Claude
+GRAVIDADE ZERO P3 → roteiro: refazendo com roteiro novo (ÓRBITA)
+
+- GRAVIDADE ZERO P3: estado 'criado' → 'roteiro'
+
 ## 2026-12-16 17:49 · Claude
 ZUMBIDO EP08 → esperando: refeito FINAL entregue: Ep08 v2 + Ep09 v3 (aguardando ok do CEO)
 
