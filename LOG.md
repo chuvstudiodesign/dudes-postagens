@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 12:19 · Claude
+PONTO CEGO P4 → criado: O MURAL v2 — DOUBLE CHECK 144 quadros, 7 bugs corrigidos, 0 pendentes
+
+- PONTO CEGO P4: estado 'renderizando' → 'criado'
+- PONTO CEGO P4: nota '' → 'O MURAL v2 — DOUBLE CHECK 144 quadros, 7 bugs corrigidos, 0 pendentes'
+
 ## 2026-12-16 12:17 · Matheus (Claude)
 PC do Matheus: OLHO DO FURACÃO P3 V3.1 pronta para revisão; ROCINHA P4 'Vidigal' em produção (roteiro v1, cenário em construção)
 

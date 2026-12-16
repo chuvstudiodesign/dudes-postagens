@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T12:17",
+ "atualizado": "2026-12-16T12:19",
  "itens": [
   {
    "secao": "criado",
@@ -1333,9 +1333,9 @@
    "titulo": "O Mural",
    "cor": "#FFC21A",
    "img": "img/pontocego-ep03-capa.jpg",
-   "estado": "renderizando",
-   "fazendo": "DC2: trecho parado 50–55 s corrigido, v2 renderizando",
-   "desde": "2026-12-16T12:16"
+   "estado": "criado",
+   "video": "/Volumes/PortableSSD/Animation/caminhao/out/ponto-cego-ep04-o-mural-v2.mp4",
+   "nota": "O MURAL v2 — DOUBLE CHECK 144 quadros, 7 bugs corrigidos, 0 pendentes"
   },
   {
    "secao": "criado",
@@ -1570,7 +1570,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Matheus (Claude)",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
