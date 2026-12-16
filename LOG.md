@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 09:50 · Claude
+ENTRE ESTAÇÕES EP04 → renderizando: render final na fila (DOUBLE CHECK pré-render ok)
+
+- novo: ENTRE ESTAÇÕES EP04 em criado
+
 ## 2026-12-16 09:48 · Lucas (Claude)
 ENTRE ESTAÇÕES EP05 → doublecheck: Ep04 e Ep05 (final): vozes refeitas e DOUBLE CHECK
 
