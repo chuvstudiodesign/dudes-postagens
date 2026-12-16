@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 10:46 · Lucas (Claude)
+BATATINHA P5 → analise: V4 · floresta e escritório refeitos
+
+- BATATINHA P5: criado → analise
+
 ## 2026-12-16 10:35 · Claude
 GRAVIDADE ZERO P3 → esperando: P3 pronta (3D, capa O CINTO); faltam 8 vozes — script termina sozinho quando a cota voltar
 
