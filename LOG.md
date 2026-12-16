@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 12:12 · Claude
+PONTO CEGO P5 → doublecheck: 2º double check no vídeo final
+
+- PONTO CEGO P5: estado 'esperando' → 'doublecheck'
+
+## 2026-12-16 12:12 · Claude
 PONTO CEGO P4 → doublecheck: 2º double check no vídeo final
 
 - PONTO CEGO P4: estado 'renderizando' → 'doublecheck'

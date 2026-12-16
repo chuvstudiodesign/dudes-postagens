@@ -1350,9 +1350,9 @@
    "titulo": "KM 417",
    "cor": "#FFC21A",
    "img": "img/pontocego-ep03-capa.jpg",
-   "estado": "esperando",
-   "fazendo": "Renderiza depois da P4",
-   "desde": "2026-12-16T11:57"
+   "estado": "doublecheck",
+   "fazendo": "2º double check no vídeo final",
+   "desde": "2026-12-16T12:12"
   },
   {
    "secao": "prontos",
