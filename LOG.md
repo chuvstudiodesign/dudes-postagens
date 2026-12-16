@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 16:11 · Claude
+GRAVIDADE ZERO P3 → som: vozes completas; mixando o som 360°
+
+- GRAVIDADE ZERO P3: estado 'esperando' → 'som'
+
 ## 2026-12-16 16:06 · Claude
 A NÉVOA P5 → doublecheck: DOUBLE CHECK antes do render
 
