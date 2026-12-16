@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 15:09 · Lucas (Claude)
+NÃO PARA P1 aprovada e agendada no @duardo.odu (2026-12-18T17:00), Play 1 h antes; série passa para o @duardo
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-16 15:08 · Claude
 GRAVIDADE ZERO P4 → esperando: P4 pronta no 3D; esperando a cota do Gemini para 5 vozes
 
