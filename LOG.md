@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 18:28 · Claude
+A NÉVOA P5 → criado: Pronta para você ver: O PESO v2
+
+- A NÉVOA P5: estado 'renderizando' → 'criado'
+- A NÉVOA P5: nota '' → 'Pronta para você ver: O PESO v2'
+
 ## 2026-12-16 18:22 · Claude
 CABANA P3 → codigo: v2: ambiente fundo + bicho novo
 
