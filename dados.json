@@ -1322,9 +1322,9 @@
    "titulo": "O Mural",
    "cor": "#FFC21A",
    "img": "img/pontocego-ep03-capa.jpg",
-   "estado": "doublecheck",
-   "fazendo": "2º double check no vídeo final",
-   "desde": "2026-12-16T12:12"
+   "estado": "renderizando",
+   "fazendo": "DC2: trecho parado 50–55 s corrigido, v2 renderizando",
+   "desde": "2026-12-16T12:16"
   },
   {
    "secao": "criado",
@@ -1559,7 +1559,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",

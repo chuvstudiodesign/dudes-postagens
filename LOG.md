@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 12:16 · Lucas (Claude)
+Regra: publicador move o cartão para Postados sozinho
+
+- PONTO CEGO P4: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-16 12:16 · Agendador do Mac
 A NÉVOA P4 postado no @duardo.odu (agendador)
 
@@ -778,3 +783,4 @@ PLANTÃO P3 (@lucas.inmotions): capa trocada pela capa padrão v2 (A VIATURA), a
 Painel mudou para o repositório próprio dudes-postagens (antes em duardo.vercel.app/postagens). Estado de 14/12: contas separadas e botão + com os episódios.
 
 - (sem mudança nos itens; só texto ou ordem)
+ens; só texto ou ordem)
