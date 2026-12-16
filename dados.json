@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T09:50",
+ "atualizado": "2026-12-16T09:57",
  "itens": [
   {
    "secao": "criado",
@@ -1360,12 +1360,12 @@
    "secao": "criado",
    "serie": "ENTRE ESTAÇÕES",
    "parte": "EP04",
-   "titulo": "",
+   "titulo": "Zero Hora",
    "cor": "#9FB4C8",
    "img": "img/play-metro.jpg",
-   "estado": "renderizando",
-   "fazendo": "render final na fila (DOUBLE CHECK pré-render ok)",
-   "desde": "2026-12-16T09:50"
+   "estado": "criado",
+   "video": "/Volumes/PortableSSD/Animation/metro/out/entre-estacoes-ep04-3d-v2.mp4",
+   "nota": "Zero Hora: relógio volta pra 00:00, o homem da lanterna é o maquinista, a chave na bengala; ACELERAR × FREAR. DOUBLE CHECK 415 quadros, 5 corrigidos, 0 pendentes"
   }
  ],
  "responsaveis": {

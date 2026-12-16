@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 09:57 · Claude
+ENTRE ESTAÇÕES EP04 → criado: Zero Hora: relógio volta pra 00:00, o homem da lanterna é o maquinista, a chave na bengala; ACELERAR × FREAR. DOUBLE CHECK 415 quadros, 5 corrigidos, 0 pendentes
+
+- ENTRE ESTAÇÕES EP04: titulo '' → 'Zero Hora'
+- ENTRE ESTAÇÕES EP04: estado 'renderizando' → 'criado'
+- ENTRE ESTAÇÕES EP04: nota '' → 'Zero Hora: relógio volta pra 00:00, o homem da lanterna é o maquinista, a chave na bengala; ACELERAR × FREAR. DOUBLE CHECK 415 quadros, 5 corrigidos, 0 pendentes'
+
 ## 2026-12-16 09:50 · Claude
 ENTRE ESTAÇÕES EP05 → esperando: na fila do render, depois do Ep04
 
