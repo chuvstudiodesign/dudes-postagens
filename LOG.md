@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 13:05 · Claude
+GRAVIDADE ZERO P4 → esperando: P4 pronta no 3D; esperando a cota do Gemini para 17 vozes
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-16 12:51 · Lucas (Claude)
 PONTO CEGO P4/P5: capas certas no painel
 
