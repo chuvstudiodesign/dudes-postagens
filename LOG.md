@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 10:30 · Claude
+NÃO PARA P1 → capa: Capa MEIO-DIA pronta; render final rodando
+
+- NÃO PARA P1: estado 'renderizando' → 'capa'
+
 ## 2026-12-16 10:29 · Claude
 NÃO PARA P1 → renderizando: Render final 1080×1920 25 fps
 
