@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 16:03 · Claude
+GRAVIDADE ZERO P3 → esperando: P3 v2 (miolo novo) pronta no 3D + DOUBLE CHECK (175 quadros, 9 bugs corrigidos); esperando a cota do Gemini para 3 vozes
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-16 15:55 · Claude
 GRAVIDADE ZERO P3 → esperando: P3 v2 (miolo novo) pronta no 3D; esperando a cota do Gemini para 1 vozes
 
