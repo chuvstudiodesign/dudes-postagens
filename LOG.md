@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 15:50 · Claude
+A CABANA P3 → renderizando: render da Parte 3 v1 (fila render-vez)
+
+- A CABANA P3: estado 'som' → 'renderizando'
+
 ## 2026-12-16 15:49 · Claude
 A CABANA P3 → som: mix com as vozes do Max e do Sam
 
