@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 16:56 · Claude
+ZUMBIDO EP08 → esperando: chave nova dá 403 no TTS (pede billing); 12 falas esperando cota ~12h
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-16 16:50 · Claude
 ÚLTIMA SESSÃO P2 → codigo: Ep02 'A Onda': vozes prontas (31 falas); montando a cena 3D
 
