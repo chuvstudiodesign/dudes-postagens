@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 12:51 · Lucas (Claude)
+PONTO CEGO P4/P5: capas certas no painel
+
+- PONTO CEGO P5 [duardo]: img 'img/pontocego-ep03-capa.jpg' → 'img/pontocego-ep05-capa.jpg'
+- PONTO CEGO P4 [duardo]: img 'img/pontocego-ep03-capa.jpg' → 'img/pontocego-ep04-capa.jpg'
+
 ## 2026-12-16 12:51 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 

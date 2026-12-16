@@ -1332,7 +1332,7 @@
    "parte": "P4",
    "titulo": "O Mural",
    "cor": "#FFC21A",
-   "img": "img/pontocego-ep03-capa.jpg",
+   "img": "img/pontocego-ep04-capa.jpg",
    "estado": "pronto",
    "video": "/Volumes/PortableSSD/Animation/caminhao/out/ponto-cego-ep04-o-mural-v2.mp4",
    "nota": "v2 aprovada (16/12) · AGENDADO pela API no @duardo.odu 17/12 19h · Play 18h · escolha PULAR PELA JANELA × PASSAR PELO MIÚDO NA PORTA",
@@ -1345,7 +1345,7 @@
    "parte": "P5",
    "titulo": "KM 417",
    "cor": "#FFC21A",
-   "img": "img/pontocego-ep03-capa.jpg",
+   "img": "img/pontocego-ep05-capa.jpg",
    "estado": "pronto",
    "video": "/Volumes/PortableSSD/Animation/caminhao/out/ponto-cego-ep05-km-417.mp4",
    "nota": "FINAL da temporada, aprovado (16/12) · AGENDADO pela API no @duardo.odu 18/12 12h · Play 11h · VOCÊ VENCEU + TEMPORADA 2?",
@@ -1574,7 +1574,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
