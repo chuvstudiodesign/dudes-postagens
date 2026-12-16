@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 09:48 · Lucas (Claude)
+BATATINHA P3 → analise
+
+- (sem mudança nos itens; só texto ou ordem)
+
+## 2026-12-16 09:48 · Lucas (Claude)
 BATATINHA P5 → criado: V3 · FINAL da temporada · VOCÊ VENCEU + pista + TEMPORADA 2?
 
 - BATATINHA P5: estado 'renderizando' → 'criado'
