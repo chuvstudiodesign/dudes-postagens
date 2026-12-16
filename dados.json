@@ -11,7 +11,7 @@
   "conta: em quais Instagrams a série sai vem de 'contas' (lucas = @lucas.inmotions, duardo = @duardo.odu). Um item com 'conta' próprio só aparece naquela conta (ex.: PLANTÃO, que no @lucas.inmotions está na P3 e no @duardo.odu na P14).",
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta."
  ],
- "atualizado": "2026-12-16T01:25",
+ "atualizado": "2026-12-16T01:35",
  "itens": [
   {
    "secao": "criado",
@@ -208,6 +208,50 @@
    "img": "img/ultimachamada-p1-capa-v2.jpg",
    "cor": "#F5C518",
    "nota": "Série nova · PC do Matheus: ultimachamada/out/ep01-ultimachamada-v2.mp4 · capa padrão v2 (título na capa: O QUINTO)"
+  },
+  {
+   "secao": "criado",
+   "serie": "MIGALHA",
+   "parte": "P5",
+   "titulo": "O Túnel Velho",
+   "estado": "criado",
+   "img": "img/migalha-p5.jpg",
+   "cor": "#FFB627",
+   "nota": "Continua de CARREGAR A RAINHA · escolha MORDER O DEDO × CORRER PRA GRAMA · 95 s · onda dentro da câmara pouco legível",
+   "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep05.mp4"
+  },
+  {
+   "secao": "criado",
+   "serie": "MIGALHA",
+   "parte": "P6",
+   "titulo": "A Colônia",
+   "estado": "criado",
+   "img": "img/migalha-p6.jpg",
+   "cor": "#FFB627",
+   "nota": "FINAL da série · continua de MORDER O DEDO · 98 s · cartão de FIM",
+   "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep06.mp4"
+  },
+  {
+   "secao": "criado",
+   "serie": "ALTO-FALANTE",
+   "parte": "P2",
+   "titulo": "A Rua Vai Fechar",
+   "estado": "criado",
+   "img": "img/altofalante-p2.jpg",
+   "cor": "#6FD3FF",
+   "nota": "V1 · continua de SAIR PELO ESTACIONAMENTO · escolha ENTRAR NA LOJA × CORRER ATÉ O CARRO · 92 s · sem capa ainda (miniatura tirada do vídeo)",
+   "video": "/Volumes/PortableSSD/Animation/gelo/out/alto-falante-ep02-a-rua-vai-fechar-v1.mp4"
+  },
+  {
+   "secao": "criado",
+   "serie": "BATATINHA",
+   "parte": "P3",
+   "titulo": "Vinte Segundos",
+   "estado": "criado",
+   "img": "img/batatinha-p3.jpg",
+   "cor": "#6BFF4F",
+   "nota": "V2 · continua de APITAR · P4 e P5 em produção",
+   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep03-v2.mp4"
   },
   {
    "secao": "prontos",
@@ -1398,7 +1442,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",

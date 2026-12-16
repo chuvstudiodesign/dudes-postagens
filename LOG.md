@@ -2,6 +2,14 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 01:35 · Lucas (Claude)
+Etapa 1 Criado: MIGALHA P5 e P6, ALTO-FALANTE P2, BATATINHA P3 (vídeos novos de hoje, ainda sem revisão)
+
+- novo: ALTO-FALANTE P2 em criado
+- novo: MIGALHA P5 em criado
+- novo: BATATINHA P3 em criado
+- novo: MIGALHA P6 em criado
+
 ## 2026-12-16 01:25 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
