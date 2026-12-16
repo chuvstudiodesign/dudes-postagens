@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 14:41 · Claude
+MIGALHA P6 → roteiro: V7 · mais dinâmica (~1 min)
+
+- MIGALHA P6: estado 'analise' → 'roteiro'
+
 ## 2026-12-16 14:38 · Claude
 BATATINHA P5 → esperando: imagens para o CEO
 
