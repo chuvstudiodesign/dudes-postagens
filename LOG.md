@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 18:36 · Claude
+GRAVIDADE ZERO P3 → codigo: A BORDA: 28 vozes prontas; montando a roda e os corpos
+
+- GRAVIDADE ZERO P3: estado 'vozes' → 'codigo'
+
+## 2026-12-16 18:36 · Claude
 CABANA P3 → doublecheck: v2: imagens de teste enviadas, conferindo quadros
 
 - CABANA P3: estado 'codigo' → 'doublecheck'
