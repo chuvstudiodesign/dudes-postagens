@@ -51,12 +51,12 @@
    "serie": "GRAVIDADE ZERO",
    "parte": "P3",
    "titulo": "O Cinto",
-   "estado": "som",
+   "estado": "renderizando",
    "img": "img/gravidade-p3.jpg",
    "cor": "#46C4FF",
    "nota": "P3 nova O CINTO pronta (16/12 13h59)",
    "video": "/Volumes/PortableSSD/Animation/parque/out/gravidade-p3-novo.mp4",
-   "fazendo": "vozes completas; mixando o som 360°",
+   "fazendo": "render da P3 v2 (O CINTO, miolo novo)",
    "desde": "2026-12-16T16:56"
   },
   {
