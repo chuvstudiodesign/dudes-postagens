@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T12:12",
+ "atualizado": "2026-12-16T12:16",
  "itens": [
   {
    "secao": "criado",
@@ -94,15 +94,46 @@
    "video": "/Volumes/PortableSSD/Animation/novas-drive/ultima-noite-quente/drive-1612/ep02.mp4"
   },
   {
-   "secao": "prontos",
+   "secao": "postadas",
    "serie": "A NÉVOA",
    "parte": "P4",
    "titulo": "A Espiral",
-   "estado": "pronto",
+   "estado": "postado",
    "img": "img/nevoa-p4.jpg",
    "cor": "#E3A24A",
    "video": "/Volumes/PortableSSD/Animation/duardo/out/nevoa-ep04-3d-leve.mp4",
-   "agenda": "2026-12-16T12:00"
+   "postado": "2026-12-16",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "A Cheia",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/duardo/out/cerracao-ep01-3d-leve.mp4"
+    },
+    {
+     "parte": "P2",
+     "titulo": "O Cabo",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/duardo/out/cerracao-ep02-3d-leve.mp4"
+    },
+    {
+     "parte": "P3",
+     "titulo": "A Matriz",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/duardo/out/nevoa-ep03-v3-3d-leve.mp4"
+    },
+    {
+     "parte": "P4",
+     "titulo": "A Espiral",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/duardo/out/nevoa-ep04-3d-leve.mp4"
+    }
+   ],
+   "nota": "No Instagram 16/12 12:05 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhA4gd9Myvc/)"
   },
   {
    "secao": "analise",
@@ -1264,49 +1295,6 @@
   },
   {
    "secao": "postadas",
-   "serie": "A NÉVOA",
-   "parte": "P3",
-   "titulo": "A Matriz",
-   "estado": "postado",
-   "img": "img/nevoa-p3.jpg",
-   "origem": "capas/padrao-novo/finais/extras/nevoa-p03-a-matriz.jpg",
-   "cor": "#E3A24A",
-   "video": "/Volumes/PortableSSD/Animation/duardo/out/nevoa-ep03-v3-3d-leve.mp4",
-   "eps": [
-    {
-     "parte": "P1",
-     "titulo": "A Cheia",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/duardo/out/cerracao-ep01-3d-leve.mp4"
-    },
-    {
-     "parte": "P2",
-     "titulo": "O Cabo",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/duardo/out/cerracao-ep02-3d-leve.mp4"
-    },
-    {
-     "parte": "P3",
-     "titulo": "A Matriz",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/duardo/out/nevoa-ep03-v3-3d-leve.mp4"
-    },
-    {
-     "parte": "P4",
-     "titulo": "A Espiral",
-     "insta": false,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/duardo/out/nevoa-ep04-3d-leve.mp4"
-    }
-   ],
-   "postado": "2026-12-15",
-   "nota": "P3 postada no @duardo.odu em 15/12 às 21h (API). P4 agendada 16/12 12h."
-  },
-  {
-   "secao": "postadas",
    "serie": "A SÉTIMA PORTA",
    "parte": "P1",
    "titulo": "Série completa",
@@ -1571,7 +1559,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",

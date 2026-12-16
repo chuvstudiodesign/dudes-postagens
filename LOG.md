@@ -2,6 +2,19 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 12:16 · Agendador do Mac
+A NÉVOA P4 postado no @duardo.odu (agendador)
+
+- saiu: A NÉVOA P3 (estava em postadas)
+- A NÉVOA P4: prontos → postadas
+- A NÉVOA P4: agenda '2026-12-16T12:00' → ''
+- A NÉVOA P4: postado '' → '2026-12-16'
+- A NÉVOA P4: nota '' → 'No Instagram 16/12 12:05 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhA4gd9Myvc/)'
+- A NÉVOA P4: episódio P1 entrou na lista
+- A NÉVOA P4: episódio P2 entrou na lista
+- A NÉVOA P4: episódio P3 entrou na lista
+- A NÉVOA P4: episódio P4 entrou na lista
+
 ## 2026-12-16 12:12 · Lucas (Claude)
 MIGALHA P5 postada 16/12 12h12 no @lucas.inmotions
 
