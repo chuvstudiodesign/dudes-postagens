@@ -1322,6 +1322,17 @@
    ],
    "postado": "2026-11-09",
    "postadoAprox": true
+  },
+  {
+   "secao": "criado",
+   "serie": "PONTO CEGO",
+   "parte": "P4",
+   "titulo": "O Mural",
+   "cor": "#FFC21A",
+   "img": "img/pontocego-ep03-capa.jpg",
+   "estado": "esperando",
+   "fazendo": "Cota de vozes do Gemini acabou: 3 falas; termina sozinho quando voltar",
+   "desde": "2026-12-16T09:48"
   }
  ],
  "responsaveis": {
