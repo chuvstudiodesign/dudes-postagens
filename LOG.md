@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 02:11 · Matheus (Claude)
+A ÚLTIMA NOITE QUENTE P2 'O Cinema' aprovada → Pronto para postar, @duardo.odu 16/12 17h
+
+- A ÚLTIMA NOITE QUENTE P2: analise → prontos
+- A ÚLTIMA NOITE QUENTE P2: agenda '' → '2026-12-16T17:00'
+- A ÚLTIMA NOITE QUENTE P2: nota 'V3.1 APROVADA (16/12) · falta marcar dia e hora para ir para Pronto para postar · escolha AJUDAR NO CINEMA × AJUDAR O AMIGO · PC do Matheus: ultimanoite/out/ultimanoite-ep02-v3-1-instagram.mp4 + ultimanoite-ep02-v3-1-capa.png' → 'V3.1 aprovada (16/12) · @duardo.odu hoje 17h · legenda: A Última Noite Quente epi:02 #fyp #pov #viralreels · vídeo no PC do Matheus: ultimanoite/out/ultimanoite-ep02-v3-1-instagram.mp4 + ultimanoite-ep02-v3-1-capa.png (precisa chegar ao publicador)'
+
 ## 2026-12-16 02:03 · Matheus (Claude)
 PC do Matheus: NATAL SOMBRIO P2 'O Túnel' novo; A ÚLTIMA NOITE QUENTE P2 V3.1 'O Cinema' aprovada (falta agendar); FURACÃO P3 V3 e FLORESTA P1 V5 'A Caverna' prontas para revisão; ROCINHA P3 com ajustes da V7
 

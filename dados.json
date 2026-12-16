@@ -11,7 +11,7 @@
   "conta: em quais Instagrams a série sai vem de 'contas' (lucas = @lucas.inmotions, duardo = @duardo.odu). Um item com 'conta' próprio só aparece naquela conta (ex.: PLANTÃO, que no @lucas.inmotions está na P3 e no @duardo.odu na P14).",
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta."
  ],
- "atualizado": "2026-12-16T02:03",
+ "atualizado": "2026-12-16T02:11",
  "itens": [
   {
    "secao": "criado",
@@ -80,6 +80,17 @@
   },
   {
    "secao": "prontos",
+   "serie": "A ÚLTIMA NOITE QUENTE",
+   "parte": "P2",
+   "titulo": "O Cinema",
+   "estado": "pronto",
+   "img": "img/ultimanoite-p2-capa-v31.jpg",
+   "cor": "#6ED6F0",
+   "nota": "V3.1 aprovada (16/12) · @duardo.odu hoje 17h · legenda: A Última Noite Quente epi:02 #fyp #pov #viralreels · vídeo no PC do Matheus: ultimanoite/out/ultimanoite-ep02-v3-1-instagram.mp4 + ultimanoite-ep02-v3-1-capa.png (precisa chegar ao publicador)",
+   "agenda": "2026-12-16T17:00"
+  },
+  {
+   "secao": "prontos",
    "serie": "A NÉVOA",
    "parte": "P4",
    "titulo": "A Espiral",
@@ -108,16 +119,6 @@
    "img": "img/rocinha-p3-capa-v2.jpg",
    "cor": "#FF6B2C",
    "nota": "V6 pronta; ajustes da V7 em andamento (16/12) · escolha ESQUERDA VIDIGAL × DIREITA GÁVEA · PC do Matheus: rocinha/out/rocinha-ep03-fuga-v6-INSTAGRAM.mp4 · capa padrão v2 (título na capa: FUGA)"
-  },
-  {
-   "secao": "analise",
-   "serie": "A ÚLTIMA NOITE QUENTE",
-   "parte": "P2",
-   "titulo": "O Cinema",
-   "estado": "pronto",
-   "img": "img/ultimanoite-p2-capa-v31.jpg",
-   "cor": "#6ED6F0",
-   "nota": "V3.1 APROVADA (16/12) · falta marcar dia e hora para ir para Pronto para postar · escolha AJUDAR NO CINEMA × AJUDAR O AMIGO · PC do Matheus: ultimanoite/out/ultimanoite-ep02-v3-1-instagram.mp4 + ultimanoite-ep02-v3-1-capa.png"
   },
   {
    "secao": "criado",
