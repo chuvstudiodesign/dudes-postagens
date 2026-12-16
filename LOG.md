@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 12:10 · Lucas (Claude)
+ENTRE ESTAÇÕES P5: nota com a nova data
+
+- ENTRE ESTAÇÕES P5 [duardo]: nota 'V2 aprovada · FINAL da série · AGENDADO pela API no @duardo.odu: 16/12 às 19h' → 'V2 aprovada · FINAL da série · AGENDADO pela API no @duardo.odu: 17/12 às 17h (trocado com ROCINHA P3; Play 16h)'
+
 ## 2026-12-16 12:10 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
