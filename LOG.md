@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 10:59 · Claude
+GRAVIDADE ZERO P4 → doublecheck: P4 O TOPO: 3D pronto, DOUBLE CHECK nos quadros (portinhola, armário, mão)
+
+- novo: GRAVIDADE ZERO P4 em criado
+
 ## 2026-12-16 10:46 · Lucas (Claude)
 BATATINHA P5 → analise: V4 · floresta e escritório refeitos
 
