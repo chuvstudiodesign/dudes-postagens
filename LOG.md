@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 14:46 · Claude
+NÃO PARA P1 → doublecheck: v2: double check do rascunho
+
+- NÃO PARA P1: estado 'codigo' → 'doublecheck'
+
 ## 2026-12-16 14:45 · Claude
 MIGALHA P6 → codigo: V7 · ritmo novo + picada + final
 
