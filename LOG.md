@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 14:45 · Claude
+MIGALHA P6 → codigo: V7 · ritmo novo + picada + final
+
+- MIGALHA P6: estado 'roteiro' → 'codigo'
+
 ## 2026-12-16 14:44 · Claude
 NÃO PARA P1 → codigo: v2: elenco no molde RAIZ, 56 s, Kombi solta + poste-ponte; rascunho
 
