@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 10:26 · Claude
+GRAVIDADE ZERO P3 → doublecheck: 3D da P3 nova pronto; conferindo quadros (vozes 25/35, cota)
+
+- GRAVIDADE ZERO P3: estado 'roteiro' → 'doublecheck'
+
 ## 2026-12-16 10:24 · Claude
 NÃO PARA P1 → doublecheck: DOUBLE CHECK pré-render: conta no código e folhas de quadros
 
