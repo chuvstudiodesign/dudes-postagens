@@ -2,6 +2,42 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-16 00:46 · Matheus (Claude)
+Capas no padrão v2 (kit) nos 15 episódios do PC do Matheus; ROCINHA P3 (V6) e A ÚLTIMA NOITE QUENTE P2 (V3.1) renderizando
+
+- OLHO DO FURACÃO P3: nota 'V2 · PC do Matheus: furacao/out/furacao-ep03-v2.mp4' → 'V2 · PC do Matheus: furacao/out/furacao-ep03-v2.mp4 · capa padrão v2 (título na capa: O OLHO)'
+- OLHO DO FURACÃO P3: img 'img/furacao-p3-capa.jpg' → 'img/furacao-p3-capa-v2.jpg'
+- ROCINHA P3: estado 'analise' → 'renderizando'
+- ROCINHA P3: nota 'V4 · escolha ESQUERDA VIDIGAL × DIREITA GÁVEA · PC do Matheus: rocinha/out/rocinha-ep03-fuga-v4-INSTAGRAM.mp4' → 'V6 renderizando (V5 pronta) · escolha ESQUERDA VIDIGAL × DIREITA GÁVEA · PC do Matheus: rocinha/out/rocinha-ep03-fuga-v5-INSTAGRAM.mp4 · capa padrão v2 (título na capa: FUGA)'
+- ROCINHA P3: img 'img/rocinha-p3-capa.jpg' → 'img/rocinha-p3-capa-v2.jpg'
+- A ÚLTIMA NOITE QUENTE P2: estado 'analise' → 'renderizando'
+- A ÚLTIMA NOITE QUENTE P2: nota 'V2 · PC do Matheus: ultimanoite/out/ultimanoite-ep02-v2-instagram.mp4' → 'V3.1 renderizando (V3 pronta) · PC do Matheus: ultimanoite/out/ultimanoite-ep02-v3-instagram.mp4 · capa padrão v2 (título na capa: LÁ FORA)'
+- A ÚLTIMA NOITE QUENTE P2: img 'img/unq-p2-capa.jpg' → 'img/ultimanoite-p2-capa-v2.jpg'
+- CERCADOS PELO FOGO P2: nota 'PC do Matheus: cercados-ep02/out/cercados-ep02.mp4' → 'PC do Matheus: cercados-ep02/out/cercados-ep02.mp4 · capa padrão v2 (título na capa: NINGUÉM FICA)'
+- CERCADOS PELO FOGO P2: img 'img/cercados-p2-capa.jpg' → 'img/cercados-p2-capa-v2.jpg'
+- BLACKOUT P2: nota 'Vozes provisórias; falta trocar o nome antigo da série que aparece no vídeo · sem capa ainda (miniatura tirada do vídeo)' → 'Vozes provisórias; falta trocar o nome antigo da série que aparece no vídeo · capa padrão v2 (título na capa: O ELEVADOR)'
+- BLACKOUT P2: img 'img/blackout-p2.jpg' → 'img/blackout-p2-capa-v2.jpg'
+- ILHA SEM SAÍDA P1: nota 'Série nova · título e capa a definir (miniatura tirada do vídeo) · PC do Matheus: ilha/out/ep01-ilha-v2.mp4' → 'Série nova · PC do Matheus: ilha/out/ep01-ilha-v2.mp4 · capa padrão v2 (título na capa: TUDO PAGO) · título do episódio ainda a confirmar'
+- ILHA SEM SAÍDA P1: img 'img/ilha-p1.jpg' → 'img/ilha-p1-capa-v2.jpg'
+- ILHA SEM SAÍDA P2: nota 'V3 · vozes provisórias · capa a definir (miniatura tirada do vídeo) · PC do Matheus: ilha/out/ilha-ep02-v3-nivel3.mp4' → 'V3 · vozes provisórias · PC do Matheus: ilha/out/ilha-ep02-v3-nivel3.mp4 · capa padrão v2 (título na capa: DE NOVO)'
+- ILHA SEM SAÍDA P2: img 'img/ilha-p2.jpg' → 'img/ilha-p2-capa-v2.jpg'
+- O CÉU VIROU CINZAS P1: nota 'Série nova · vulcão · escolha FICAR × FUGIR · PC do Matheus: ceucinzas/out/ceucinzas-ep01-nivel3.mp4' → 'Série nova · vulcão · escolha FICAR × FUGIR · PC do Matheus: ceucinzas/out/ceucinzas-ep01-nivel3.mp4 · capa padrão v2 (título na capa: NÃO RESPIRE)'
+- O CÉU VIROU CINZAS P1: img 'img/ceucinzas-p1-capa.jpg' → 'img/ceucinzas-p1-capa-v2.jpg'
+- 72 HORAS PARA SOBREVIVER P1: nota 'Série nova · tsunami · PC do Matheus: 72horas/out/72horas-ep01-nivel3.mp4' → 'Série nova · tsunami · PC do Matheus: 72horas/out/72horas-ep01-nivel3.mp4 · capa padrão v2 (título na capa: O MAR SUMIU)'
+- 72 HORAS PARA SOBREVIVER P1: img 'img/72horas-p1-capa.jpg' → 'img/72horas-p1-capa-v2.jpg'
+- O ÚLTIMO ANDAR P1: nota 'Série nova · inundação · escolha SUBIR PARA O TERRAÇO × ALCANÇAR O PRÉDIO VIZINHO · PC do Matheus: ultimoandar/out/ultimoandar-ep01-nivel3-v2.mp4' → 'Série nova · inundação · escolha SUBIR PARA O TERRAÇO × ALCANÇAR O PRÉDIO VIZINHO · PC do Matheus: ultimoandar/out/ultimoandar-ep01-nivel3-v2.mp4 · capa padrão v2 (título na capa: A ÁGUA SOBE)'
+- O ÚLTIMO ANDAR P1: img 'img/ultimoandar-p1-capa.jpg' → 'img/ultimoandar-p1-capa-v2.jpg'
+- FLORESTA P1: nota 'Série nova · PC do Matheus: passos/out/floresta-ep01-v4.mp4' → 'Série nova · PC do Matheus: passos/out/floresta-ep01-v4.mp4 · capa padrão v2 (título na capa: SEUS PASSOS)'
+- FLORESTA P1: img 'img/floresta-p1-capa.jpg' → 'img/floresta-p1-capa-v2.jpg'
+- MARÉ ZERO P1: nota 'Série nova · tsunami · PC do Matheus: marezero/out/marezero-ep01-v2-gemini.mp4' → 'Série nova · tsunami · PC do Matheus: marezero/out/marezero-ep01-v2-gemini.mp4 · capa padrão v2 (título na capa: O COMEÇO)'
+- MARÉ ZERO P1: img 'img/marezero-p1-capa.jpg' → 'img/marezero-p1-capa-v2.jpg'
+- ÚLTIMA CHAMADA P1: nota 'Série nova · PC do Matheus: ultimachamada/out/ep01-ultimachamada-v2.mp4' → 'Série nova · PC do Matheus: ultimachamada/out/ep01-ultimachamada-v2.mp4 · capa padrão v2 (título na capa: O QUINTO)'
+- ÚLTIMA CHAMADA P1: img 'img/ultimachamada-p1-capa.jpg' → 'img/ultimachamada-p1-capa-v2.jpg'
+- CERCADOS PELO FOGO P1: nota 'Série nova · escolha TODOS NO ÔNIBUS × BUSCAR AJUDA · 2:25 · no DUDE’S Play 14/12' → 'Série nova · escolha TODOS NO ÔNIBUS × BUSCAR AJUDA · 2:25 · no DUDE’S Play 14/12 · capa padrão v2 (título na capa: SEM SAÍDA) · trocar a capa no Instagram'
+- CERCADOS PELO FOGO P1: img 'img/cercados-p1-capa.jpg' → 'img/cercados-p1-capa-v2.jpg'
+- NATAL SOMBRIO P1: nota 'Série nova · escolha ENTRAR NO TÚNEL DE MANUTENÇÃO × SE ESCONDER NA SALA DO PAPAI NOEL · 2:18 · no DUDE’S Play 14/12' → 'Série nova · escolha ENTRAR NO TÚNEL DE MANUTENÇÃO × SE ESCONDER NA SALA DO PAPAI NOEL · 2:18 · no DUDE’S Play 14/12 · capa padrão v2 (título na capa: NO SHOPPING) · trocar a capa no Instagram'
+- NATAL SOMBRIO P1: img 'img/natal-p1-capa.jpg' → 'img/natalsombrio-p1-capa-v2.jpg'
+
 ## 2026-12-15 21:06 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
