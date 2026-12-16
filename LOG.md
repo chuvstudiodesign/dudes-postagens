@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 18:08 · Claude
+GRAVIDADE ZERO P5 → codigo: roteiro novo ÓRBITA pronto (docs/08-arco-orbita.md); montando cena nova
+
+- GRAVIDADE ZERO P5: estado 'roteiro' → 'codigo'
+
+## 2026-12-16 18:08 · Claude
 GRAVIDADE ZERO P4 → codigo: roteiro novo ÓRBITA pronto (docs/08-arco-orbita.md); montando cena nova
 
 - GRAVIDADE ZERO P4: estado 'roteiro' → 'codigo'
