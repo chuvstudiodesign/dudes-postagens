@@ -3,6 +3,14 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-16 16:45 · Claude
+ZUMBIDO EP08 → esperando: refeito + cópias: prévia 2 pronta; 12 falas esperando cota
+
+- ROCINHA P3 [duardo]: agenda '2026-12-16T19:00' → '2026-12-17T19:00'
+- PONTO CEGO P5 [duardo]: agenda '2026-12-18T12:00' → '2026-12-17T12:00'
+- PONTO CEGO P4 [duardo]: agenda '2026-12-17T19:00' → '2026-12-16T19:00'
+- A ÚLTIMA NOITE QUENTE P2 [duardo]: agenda '2026-12-17T12:00' → '2026-12-18T12:00'
+
+## 2026-12-16 16:45 · Claude
 ÚLTIMA SESSÃO P2 → vozes: Ep02 'A Onda': gerando vozes (Bento, Lia, Tonico)
 
 - novo: ÚLTIMA SESSÃO P2 em criado

@@ -90,7 +90,7 @@
    "img": "img/ultimanoite-p2-capa-v4.jpg",
    "cor": "#6ED6F0",
    "nota": "V3.1 aprovada · baixada do Drive PARA POSTAR (16/12) · AGENDADO pela API no @duardo.odu: 17/12 às 12h (Play 11h) · capa refeita no padrão v2 (O CINEMA, azul #69D8F0)",
-   "agenda": "2026-12-17T12:00",
+   "agenda": "2026-12-18T12:00",
    "conta": "duardo",
    "video": "/Volumes/PortableSSD/Animation/novas-drive/ultima-noite-quente/drive-1612/ep02.mp4"
   },
@@ -171,7 +171,7 @@
    "img": "img/rocinha-p3-capa-v3.jpg",
    "cor": "#FF6B2C",
    "nota": "V7 do Drive PARA POSTAR (16/12) · capa nova padrão v2 \"A FUGA\" · AGENDADO pela API no @duardo.odu 16/12 19h · Play 18h · escolha ESQUERDA: VIDIGAL × PARAR NA BLITZ",
-   "agenda": "2026-12-16T19:00",
+   "agenda": "2026-12-17T19:00",
    "conta": "duardo",
    "video": "/Volumes/PortableSSD/Animation/novas-drive/rocinha/drive-1612/ep03.mp4"
   },
@@ -1357,7 +1357,7 @@
    "estado": "pronto",
    "video": "/Volumes/PortableSSD/Animation/caminhao/out/ponto-cego-ep04-o-mural-v2.mp4",
    "nota": "v2 aprovada (16/12) · AGENDADO pela API no @duardo.odu 17/12 19h · Play 18h · escolha PULAR PELA JANELA × PASSAR PELO MIÚDO NA PORTA",
-   "agenda": "2026-12-17T19:00",
+   "agenda": "2026-12-16T19:00",
    "conta": "duardo"
   },
   {
@@ -1370,7 +1370,7 @@
    "estado": "pronto",
    "video": "/Volumes/PortableSSD/Animation/caminhao/out/ponto-cego-ep05-km-417.mp4",
    "nota": "FINAL da temporada, aprovado (16/12) · AGENDADO pela API no @duardo.odu 18/12 12h · Play 11h · VOCÊ VENCEU + TEMPORADA 2?",
-   "agenda": "2026-12-18T12:00",
+   "agenda": "2026-12-17T12:00",
    "conta": "duardo"
   },
   {
@@ -1499,8 +1499,8 @@
    "cor": "#E8323C",
    "img": "img/zumbido-ep07-capa.jpg",
    "estado": "esperando",
-   "fazendo": "refeito: prévias prontas; vozes faltando (cota), termina-refeito.sh armado",
-   "desde": "2026-12-16T16:37"
+   "fazendo": "refeito + cópias: prévia 2 pronta; 12 falas esperando cota",
+   "desde": "2026-12-16T16:45"
   },
   {
    "secao": "criado",
