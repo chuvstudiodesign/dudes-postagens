@@ -1534,10 +1534,10 @@
    "titulo": "A Mancha",
    "cor": "#FF2EAA",
    "img": "img/tintaviva-p01-capa.jpg",
-   "estado": "roteiro",
+   "estado": "vozes",
    "video": "/Volumes/PortableSSD/Animation/tintaviva/out/tintaviva-ep01-v1.mp4",
-   "fazendo": "V2: mais corrida, troca de cenário e final na beirada",
-   "desde": "2026-12-17T11:59"
+   "fazendo": "V2: 10 falas novas da fuga",
+   "desde": "2026-12-17T12:07"
   },
   {
    "secao": "criado",
@@ -1732,7 +1732,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Lucas",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",
