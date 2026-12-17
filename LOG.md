@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 16:49 · Claude
+JESUS P10 → doublecheck: prévia v2 e Blender
+
+- JESUS P10: estado 'som' → 'doublecheck'
+
 ## 2026-12-17 16:45 · Claude
 JESUS P12 → doublecheck: 1º DC: prévias e Blender
 
