@@ -1664,9 +1664,9 @@
    "titulo": "A MARGARIDA",
    "cor": "#EE1844",
    "img": "",
-   "estado": "doublecheck",
-   "fazendo": "1º DC ok, na fila do render",
-   "desde": "2026-12-17T19:50"
+   "estado": "renderizando",
+   "fazendo": "Blender EEVEE, 817 quadros",
+   "desde": "2026-12-17T19:55"
   },
   {
    "secao": "criado",
@@ -1957,7 +1957,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",
