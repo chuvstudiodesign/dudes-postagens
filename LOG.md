@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:15 · Lucas
+TINTA VIVA P1 → renderizando: V2: render final 1080×1920 25 fps
+
+- TINTA VIVA P1: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-17 12:13 · Lucas
 TINTA VIVA P1 → doublecheck: V2: conferindo quadro a quadro antes do render
 
