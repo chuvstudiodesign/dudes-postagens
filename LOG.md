@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-17 19:50 · Claude
+JESUS P12 → doublecheck: 1º DC ok (pele e gesto corrigidos), na fila do render
+
+- (sem mudança nos itens; só texto ou ordem)
+
+## 2026-12-17 19:50 · Claude
 JESUS P10 → doublecheck: 1º DC ok, na fila do render
 
 - (sem mudança nos itens; só texto ou ordem)
