@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 13:22 · Claude
+AS REGRAS P1 → capa: capa padrão v2
+
+- AS REGRAS P1: estado 'renderizando' → 'capa'
+
 ## 2026-12-17 13:21 · Claude
 AS REGRAS P1 → renderizando: render do Ep01 v1 (3292 quadros)
 
