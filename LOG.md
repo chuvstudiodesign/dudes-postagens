@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 10:49 · Lucas
+A CADEIRA P1 → som: cena ok nos stills; buscando efeitos reais CC0 (valsa, passos, alçapão)
+
+- A CADEIRA P1: estado 'codigo' → 'som'
+
 ## 2026-12-17 10:35 · Lucas
 A CADEIRA P1 → codigo: teatro nível 2 + elenco novo montados; primeiros stills
 
