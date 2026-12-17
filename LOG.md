@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 16:05 · Claude
+GINCANA P1 → roteiro: roteiro da corrida: 7 desafios gigantes, Téo × Bia
+
+- novo: GINCANA P1 em criado
+
 ## 2026-12-17 15:36 · Claude
 JESUS P9 → doublecheck: 1º double check feito, capa pronta, na fila do render
 
