@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-17 11:03 · Lucas
+A CADEIRA P1 → renderizando: Render final do Ep01 (56 s)
+
+- A CADEIRA P1: estado 'doublecheck' → 'renderizando'
+
+## 2026-12-17 11:03 · Lucas
 TINTA VIVA P1 → som: mixando efeitos reais e vozes do grupo
 
 - TINTA VIVA P1: estado 'vozes' → 'som'

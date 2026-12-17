@@ -1538,9 +1538,9 @@
    "titulo": "A Cadeira",
    "cor": "#EE1844",
    "img": "",
-   "estado": "doublecheck",
-   "fazendo": "DOUBLE CHECK pré-render: quadros de todo o ep",
-   "desde": "2026-12-17T10:54"
+   "estado": "renderizando",
+   "fazendo": "Render final do Ep01 (56 s)",
+   "desde": "2026-12-17T11:03"
   },
   {
    "secao": "criado",
