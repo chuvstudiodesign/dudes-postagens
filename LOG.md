@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 20:33 · Claude
+GINCANA P1 → criado
+
+- GINCANA P1 [duardo]: estado 'esperando' → 'criado'
+
 ## 2026-12-17 20:30 · Lucas
 COPO CERTO P1 → codigo: montando cena 3D: mesa, copos, balões e elenco
 
