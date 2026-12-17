@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T11:56",
+ "atualizado": "2026-12-17T11:58",
  "itens": [
   {
    "secao": "criado",
@@ -1565,9 +1565,9 @@
    "titulo": "",
    "cor": "#C98A4B",
    "img": "img/cabana-p2.jpg",
-   "estado": "renderizando",
-   "fazendo": "DOUBLE CHECK pré: 114 quadros + numérico, 6 bugs corrigidos; render final",
-   "desde": "2026-12-17T11:55"
+   "estado": "esperando",
+   "fazendo": "P5 FINAL entregue: DOUBLE CHECK 114+57 quadros, 6 bugs corrigidos, 0 pendentes; leve 10,9 MB",
+   "desde": "2026-12-17T11:58"
   }
  ],
  "responsaveis": {
@@ -1740,7 +1740,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",

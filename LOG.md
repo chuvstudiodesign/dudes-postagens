@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 11:58 · Claude
+CABANA P5 → esperando: P5 FINAL entregue: DOUBLE CHECK 114+57 quadros, 6 bugs corrigidos, 0 pendentes; leve 10,9 MB
+
+- CABANA P5: estado 'renderizando' → 'esperando'
+
 ## 2026-12-17 11:56 · Lucas (Claude)
 GRAVIDADE P4/P5: tira o vídeo antigo reprovado dos cartões (roteiro novo ainda sem render)
 
