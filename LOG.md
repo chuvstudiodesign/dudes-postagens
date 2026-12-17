@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 19:57 · Claude
+JESUS P11 → criado: pronto, não postado
+
+- JESUS P11: estado 'renderizando' → 'criado'
+- JESUS P11: nota '' → 'pronto, não postado'
+
 ## 2026-12-17 19:55 · Claude
 JESUS P10 → renderizando: Blender EEVEE, 817 quadros
 
