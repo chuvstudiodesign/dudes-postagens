@@ -2,6 +2,18 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:02 · Agendador do Mac
+BATATINHA P3 postado no @lucas.inmotions (agendador)
+
+- saiu: BATATINHA P2 [lucas] (estava em postadas)
+- BATATINHA P3 [lucas]: prontos → postadas
+- BATATINHA P3 [lucas]: agenda '2026-12-17T12:00' → ''
+- BATATINHA P3 [lucas]: postado '' → '2026-12-17'
+- BATATINHA P3 [lucas]: nota 'V4 aprovada · AGENDADO pela API no @lucas.inmotions: 17/12 às 12h (legenda: Batatinha Epi: 03 #fyp #pov #viralreels)' → 'No Instagram 17/12 12:02 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhDc5x0tbuK/)'
+- BATATINHA P3 [lucas]: episódio P1 entrou na lista
+- BATATINHA P3 [lucas]: episódio P2 entrou na lista
+- BATATINHA P3 [lucas]: episódio P3 entrou na lista
+
 ## 2026-12-17 11:59 · Lucas
 TINTA VIVA P1 → roteiro: V2: mais corrida, troca de cenário e final na beirada
 

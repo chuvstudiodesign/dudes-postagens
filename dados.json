@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T11:59",
+ "atualizado": "2026-12-17T12:02",
  "itens": [
   {
    "secao": "criado",
@@ -380,17 +380,40 @@
    "conta": "lucas"
   },
   {
-   "secao": "prontos",
+   "secao": "postadas",
    "serie": "BATATINHA",
    "parte": "P3",
    "titulo": "O Apito",
-   "estado": "pronto",
+   "estado": "postado",
    "img": "img/batatinha-p3.jpg",
    "cor": "#6BFF4F",
-   "nota": "V4 aprovada · AGENDADO pela API no @lucas.inmotions: 17/12 às 12h (legenda: Batatinha Epi: 03 #fyp #pov #viralreels)",
+   "nota": "No Instagram 17/12 12:02 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhDc5x0tbuK/)",
    "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep03-v4.mp4",
-   "agenda": "2026-12-17T12:00",
-   "conta": "lucas"
+   "conta": "lucas",
+   "postado": "2026-12-17",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "Um, Dois, Três",
+     "insta": true,
+     "dudes": false,
+     "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep01-v3.mp4"
+    },
+    {
+     "parte": "P2",
+     "titulo": "A Queda",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep02-v3.mp4"
+    },
+    {
+     "parte": "P3",
+     "titulo": "O Apito",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep03-v4.mp4"
+    }
+   ]
   },
   {
    "secao": "prontos",
@@ -417,35 +440,6 @@
    "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep05-v5.mp4",
    "agenda": "2026-12-18T19:00",
    "conta": "lucas"
-  },
-  {
-   "secao": "postadas",
-   "serie": "BATATINHA",
-   "parte": "P2",
-   "titulo": "A Queda",
-   "estado": "postado",
-   "img": "img/batatinha-p2.jpg",
-   "cor": "#6BFF4F",
-   "nota": "No Instagram 16/12 18:58 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhBnyeNhLAX/)",
-   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep02-v3.mp4",
-   "conta": "lucas",
-   "postado": "2026-12-16",
-   "eps": [
-    {
-     "parte": "P1",
-     "titulo": "Um, Dois, Três",
-     "insta": true,
-     "dudes": false,
-     "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep01-v3.mp4"
-    },
-    {
-     "parte": "P2",
-     "titulo": "A Queda",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep02-v3.mp4"
-    }
-   ]
   },
   {
    "secao": "postadas",
@@ -1742,7 +1736,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
