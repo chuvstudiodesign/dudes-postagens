@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:38 · Claude
+CABANA P4 → renderizando: P4 v2 'A Trilha' renderizando (bicho rápido, lanterna, nó do barco)
+
+- CABANA P4: estado 'som' → 'renderizando'
+
 ## 2026-12-17 12:37 · Claude
 DESAPARECIDO P5 → codigo: P5 6H12 (final): cena 3D, caminhão leva a névoa, amanhecer
 
