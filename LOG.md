@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 20:19 · Lucas (Claude)
+A GINCANA vai para o @duardo.odu
+
+- novo: GINCANA P1 [duardo] em criado
+- saiu: GINCANA P1 (estava em criado)
+- contas A GINCANA: None → ['duardo']
+
 ## 2026-12-17 20:16 · Claude
 NÃO DESÇA P1 → renderizando: render v1 (97 s, 25 fps)
 

@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T20:16",
+ "atualizado": "2026-12-17T20:19",
  "itens": [
   {
    "secao": "criado",
@@ -1656,7 +1656,8 @@
    "estado": "renderizando",
    "video": "/Volumes/PortableSSD/Animation/gincana/out/gincana-ep01-v1.mp4",
    "fazendo": "V2 com comenta, 1x0 e parte 2",
-   "desde": "2026-12-17T17:20"
+   "desde": "2026-12-17T17:20",
+   "conta": "duardo"
   },
   {
    "secao": "criado",
@@ -1972,9 +1973,12 @@
   ],
   "TINTA": [
    "duardo"
+  ],
+  "A GINCANA": [
+   "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",
