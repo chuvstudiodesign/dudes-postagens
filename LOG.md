@@ -2,6 +2,15 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 19:04 · Agendador do Mac
+TINTA P1 postado no @duardo.odu (agendador)
+
+- TINTA P1: prontos → postadas
+- TINTA P1: agenda '2026-12-17T19:00' → ''
+- TINTA P1: postado '' → '2026-12-17'
+- TINTA P1: nota '' → 'No Instagram 17/12 19:04 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhENVmLOAep/)'
+- TINTA P1: episódio P1 entrou na lista
+
 ## 2026-12-17 19:00 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
