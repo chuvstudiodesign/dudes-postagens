@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T12:36",
+ "atualizado": "2026-12-17T12:37",
  "itens": [
   {
    "secao": "criado",
@@ -366,7 +366,7 @@
    "nota": "V7b aprovada · FINAL da temporada · AGENDADO pela API no @lucas.inmotions: 20/12 às 12h (legenda: Migalha Epi: 06 #fyp #pov #viralreels) · Play 11h",
    "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep06-v7b.mp4",
    "conta": "lucas",
-   "agenda": "2026-12-20T12:00"
+   "agenda": "2026-12-17T19:00"
   },
   {
    "secao": "prontos",
@@ -427,7 +427,7 @@
    "cor": "#6BFF4F",
    "nota": "V4 aprovada · AGENDADO pela API no @lucas.inmotions: 17/12 às 19h (legenda: Batatinha Epi: 04 #fyp #pov #viralreels)",
    "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep04-v4.mp4",
-   "agenda": "2026-12-17T19:00",
+   "agenda": "2026-12-18T19:00",
    "conta": "lucas"
   },
   {
@@ -440,7 +440,7 @@
    "cor": "#6BFF4F",
    "nota": "V5 aprovada · AGENDADO pela API no @lucas.inmotions: 18/12 às 19h (legenda: Batatinha Epi: 05 #fyp #pov #viralreels)",
    "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep05-v5.mp4",
-   "agenda": "2026-12-18T19:00",
+   "agenda": "2026-12-19T17:00",
    "conta": "lucas"
   },
   {
@@ -1747,7 +1747,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",
@@ -2200,14 +2200,14 @@
   {
    "quando": "2026-12-17T19:00",
    "conta": "lucas",
-   "serie": "BATATINHA",
-   "parte": "P4",
-   "titulo": "O Cano",
+   "serie": "MIGALHA",
+   "parte": "P6",
+   "titulo": "A Colônia",
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "batatinha-p04",
-   "img": "img/cal-batatinha-p04.jpg"
+   "id": "migalha-p06",
+   "img": "img/cal-migalha-p06.jpg"
   },
   {
    "quando": "2026-12-18T12:00",
@@ -2261,13 +2261,13 @@
    "quando": "2026-12-18T19:00",
    "conta": "lucas",
    "serie": "BATATINHA",
-   "parte": "P5",
-   "titulo": "Lá Fora",
+   "parte": "P4",
+   "titulo": "O Cano",
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "batatinha-p05",
-   "img": "img/cal-batatinha-p05.jpg"
+   "id": "batatinha-p04",
+   "img": "img/cal-batatinha-p04.jpg"
   },
   {
    "quando": "2026-12-19T12:00",
@@ -2284,14 +2284,14 @@
   {
    "quando": "2026-12-19T17:00",
    "conta": "lucas",
-   "serie": "PLANTÃO",
-   "parte": "P8",
-   "titulo": "A Barreira",
+   "serie": "BATATINHA",
+   "parte": "P5",
+   "titulo": "Lá Fora",
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "plantao-p08",
-   "img": "img/cal-plantao-p08.jpg"
+   "id": "batatinha-p05",
+   "img": "img/cal-batatinha-p05.jpg"
   },
   {
    "quando": "2026-12-19T19:00",
@@ -2320,14 +2320,14 @@
   {
    "quando": "2026-12-20T12:00",
    "conta": "lucas",
-   "serie": "MIGALHA",
-   "parte": "P6",
-   "titulo": "A Colônia",
+   "serie": "PLANTÃO",
+   "parte": "P8",
+   "titulo": "A Barreira",
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "migalha-p06",
-   "img": "img/cal-migalha-p06.jpg"
+   "id": "plantao-p08",
+   "img": "img/cal-plantao-p08.jpg"
   },
   {
    "quando": "2026-12-20T17:00",

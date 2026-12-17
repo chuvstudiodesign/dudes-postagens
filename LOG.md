@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:37 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- MIGALHA P6 [lucas]: agenda '2026-12-20T12:00' → '2026-12-17T19:00'
+- BATATINHA P5 [lucas]: agenda '2026-12-18T19:00' → '2026-12-19T17:00'
+- BATATINHA P4 [lucas]: agenda '2026-12-17T19:00' → '2026-12-18T19:00'
+
 ## 2026-12-17 12:36 · Claude
 CABANA P4 → som: P4 v2: som novo (guincho na luz, lanterna falhando)
 
