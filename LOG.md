@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 10:57 · Claude
+GRAVIDADE ZERO P3 → doublecheck: A BORDA: stills de novo após corrigir peito na câmera (17–22 s)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-17 10:54 · Lucas
 A CADEIRA P1 → doublecheck: DOUBLE CHECK pré-render: quadros de todo o ep
 
