@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 17:20 · Claude
+GINCANA P1 → renderizando: V2 com comenta, 1x0 e parte 2
+
+- GINCANA P1: estado 'codigo' → 'renderizando'
+
 ## 2026-12-17 17:17 · Claude
 GINCANA P1 → codigo: V2: textos de comentar, placar 1x0 e parte 2
 
