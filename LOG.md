@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-17 12:27 · Claude
+DESAPARECIDO P4 → doublecheck: P4 Diesel: DOUBLE CHECK pré-render (quadro a cada 0,5 s)
+
+- DESAPARECIDO P4: estado 'som' → 'doublecheck'
+
+## 2026-12-17 12:27 · Claude
 GRAVIDADE ZERO P3 → roteiro: A BORDA v2: começo novo (0–25 s): Juca escapa, a torre pisca, a corda
 
 - (sem mudança nos itens; só texto ou ordem)
