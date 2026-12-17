@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 20:52 · Claude
+NÃO DESÇA P1 → criado: v2 pronta: vídeo, versão leve e capa (não postado)
+
+- NÃO DESÇA P1: titulo '' → 'O Alerta'
+- NÃO DESÇA P1: estado 'doublecheck' → 'criado'
+- NÃO DESÇA P1: nota '' → 'v2 pronta: vídeo, versão leve e capa (não postado)'
+
 ## 2026-12-17 20:51 · Claude
 NÃO DESÇA P1 → doublecheck: double check pós-render v2
 
