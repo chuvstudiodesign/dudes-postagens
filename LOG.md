@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 20:49 · Lucas (Claude)
+A GINCANA P1 V2 agendada no @duardo.odu 19/12 14h
+
+- GINCANA P1 [duardo]: criado → prontos
+- GINCANA P1 [duardo]: agenda '' → '2026-12-19T14:00'
+- GINCANA P1 [duardo]: nota '' → 'V2 aprovada (comenta, 1×0, PARTE 2, meta 500) · AGENDADO pela API no @duardo.odu: 19/12 às 14h (Play 13h)'
+
 ## 2026-12-17 20:46 · Claude
 NÃO DESÇA P1 → renderizando: render v2 (celular na mão, casal e pai visíveis)
 
