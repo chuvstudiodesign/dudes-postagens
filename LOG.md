@@ -2,6 +2,15 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 17:01 · Agendador do Mac
+A CADEIRA P1 postado no @lucas.inmotions (agendador)
+
+- A CADEIRA P1 [lucas]: prontos → postadas
+- A CADEIRA P1 [lucas]: agenda '2026-12-17T17:00' → ''
+- A CADEIRA P1 [lucas]: postado '' → '2026-12-17'
+- A CADEIRA P1 [lucas]: nota 'V3 aprovada · AGENDADO pela API no @lucas.inmotions: 17/12 às 17h (legenda: A Cadeira Epi: 01 #fyp #pov #viralreels) · Play 16h' → 'No Instagram 17/12 17:01 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhD_RRnvqkj/)'
+- A CADEIRA P1 [lucas]: episódio P1 entrou na lista
+
 ## 2026-12-17 16:56 · Claude
 JESUS P8 → renderizando: Blender EEVEE, 816 quadros
 
