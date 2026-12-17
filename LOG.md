@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:02 · Claude
+DESAPARECIDO P3 → doublecheck: Som da P3 mixado (29 efeitos reais, voz ≥ 6 dB); DOUBLE CHECK por quadros antes do render
+
+- DESAPARECIDO P3: estado 'codigo' → 'doublecheck'
+
 ## 2026-12-17 12:02 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 

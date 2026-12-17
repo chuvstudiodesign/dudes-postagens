@@ -1550,9 +1550,9 @@
    "titulo": "",
    "cor": "#FF4FA3",
    "img": "img/play-posto.jpg",
-   "estado": "codigo",
-   "fazendo": "Vozes P3–P5 prontas (gasto Gemini R$ 0,68); montando a cena 3D da P3",
-   "desde": "2026-12-17T11:30"
+   "estado": "doublecheck",
+   "fazendo": "Som da P3 mixado (29 efeitos reais, voz ≥ 6 dB); DOUBLE CHECK por quadros antes do render",
+   "desde": "2026-12-17T12:02"
   },
   {
    "secao": "criado",
@@ -1736,7 +1736,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",
