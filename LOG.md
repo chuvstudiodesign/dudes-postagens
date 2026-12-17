@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:39 · Claude
+DESAPARECIDO P5 → som: P5 6H12: mixando o som
+
+- DESAPARECIDO P5: estado 'codigo' → 'som'
+
 ## 2026-12-17 12:38 · Claude
 CABANA P4 → renderizando: P4 v2 'A Trilha' renderizando (bicho rápido, lanterna, nó do barco)
 
