@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 10:23 · Lucas
+A CADEIRA P1 → codigo: vozes ok (Whisper bate); montando teatro e elenco 3D
+
+- A CADEIRA P1: estado 'vozes' → 'codigo'
+
 ## 2026-12-17 10:22 · Lucas
 TINTA VIVA P1 → vozes: Gerando vozes (Gemini): Jujuba, Tatu, Vareta, Cuca
 
