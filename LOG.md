@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:13 · Lucas
+TINTA VIVA P1 → doublecheck: V2: conferindo quadro a quadro antes do render
+
+- TINTA VIVA P1: estado 'codigo' → 'doublecheck'
+
 ## 2026-12-17 12:11 · Claude
 DESAPARECIDO P4 → codigo: P4 'Diesel': vozes prontas; montando a cena 3D (bomba 3, carro de 94, caminhão do Dirceu)
 
