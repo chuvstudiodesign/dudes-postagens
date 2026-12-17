@@ -1575,6 +1575,17 @@
    "estado": "capa",
    "fazendo": "P4 Diesel: render ok, DOUBLE CHECK pós ok, fazendo a capa",
    "desde": "2026-12-17T12:37"
+  },
+  {
+   "secao": "criado",
+   "serie": "AS REGRAS",
+   "parte": "P1",
+   "titulo": "Regra Um",
+   "cor": "#EE1844",
+   "img": "",
+   "estado": "roteiro",
+   "fazendo": "mapeando o reel e escrevendo o roteiro PT-BR",
+   "desde": "2026-12-17T12:37"
   }
  ],
  "responsaveis": {
@@ -1748,7 +1759,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",

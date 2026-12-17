@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:37 · Claude
+AS REGRAS P1 → roteiro: mapeando o reel e escrevendo o roteiro PT-BR
+
+- novo: AS REGRAS P1 em criado
+
 ## 2026-12-17 12:37 · Lucas (Claude)
 AS REGRAS (série nova do reel Dg9_GAut4-V): responsável Lucas
 
