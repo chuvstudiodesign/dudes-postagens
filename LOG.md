@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 19:46 · Lucas (Claude)
+JESUS ganha responsável Lucas (sumia no filtro Quem posta)
+
+- responsaveis JESUS: None → Lucas
+
 ## 2026-12-17 19:44 · Lucas (Claude)
 JESUS P1–P8 de análise para criado (em revisão)
 
