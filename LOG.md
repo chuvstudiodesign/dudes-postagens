@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:19 · Lucas (Claude)
+A CADEIRA P1 'O Maestro' aprovada e agendada no @lucas.inmotions 17/12 17h (pedido do CEO); PLANTÃO P7–P14 desceram um dia (P7 18/12 … P14 25/12, 17h)
+
+- novo: A CADEIRA P1 [lucas] em prontos
+- saiu: A CADEIRA P1 (estava em criado)
+- contas A CADEIRA: ['duardo'] → ['lucas']
+
 ## 2026-12-17 12:18 · Claude
 CABANA P4 → roteiro: v2: roteiro novo (CEO: bicho sem lógica, celular, barco 'no fim')
 
