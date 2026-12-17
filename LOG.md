@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-17 10:52 · Claude
+GRAVIDADE ZERO P3 → doublecheck: A BORDA: retomando o DOUBLE CHECK antes do render
+
+- (sem mudança nos itens; só texto ou ordem)
+
+## 2026-12-17 10:52 · Claude
 GRAVIDADE ZERO P3 → doublecheck: P3 A BORDA retomada: mix pronta, DOUBLE CHECK antes do render
 
 - GRAVIDADE ZERO P3: estado 'som' → 'doublecheck'
