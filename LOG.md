@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 10:52 · Claude
+GRAVIDADE ZERO P3 → doublecheck: P3 A BORDA retomada: mix pronta, DOUBLE CHECK antes do render
+
+- GRAVIDADE ZERO P3: estado 'som' → 'doublecheck'
+
 ## 2026-12-17 10:49 · Lucas
 A CADEIRA P1 → som: cena ok nos stills; buscando efeitos reais CC0 (valsa, passos, alçapão)
 
