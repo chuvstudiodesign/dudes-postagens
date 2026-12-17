@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-17 13:00 · Claude
+GRAVIDADE ZERO P3 → renderizando: A BORDA: render final (nice, render-vez)
+
+- GRAVIDADE ZERO P3: estado 'som' → 'renderizando'
+
+## 2026-12-17 13:00 · Claude
 GRAVIDADE ZERO P3 → som: A BORDA: vozes completas; mixando o som 360°
 
 - GRAVIDADE ZERO P3: estado 'doublecheck' → 'som'

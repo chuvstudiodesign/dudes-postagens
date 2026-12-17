@@ -60,12 +60,12 @@
    "serie": "GRAVIDADE ZERO",
    "parte": "P3",
    "titulo": "A BORDA",
-   "estado": "som",
+   "estado": "renderizando",
    "img": "img/gravidade-p3-borda.jpg",
    "cor": "#46C4FF",
    "nota": "v1 pronta (falta você ver) · v2 com começo novo em produção",
    "video": "/Volumes/PortableSSD/Animation/parque/out/gravidade-p3-borda-leve.mp4",
-   "fazendo": "A BORDA: vozes completas; mixando o som 360°",
+   "fazendo": "A BORDA: render final (nice, render-vez)",
    "desde": "2026-12-17T13:00"
   },
   {
