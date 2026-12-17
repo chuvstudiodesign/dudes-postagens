@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T15:13",
+ "atualizado": "2026-12-17T15:14",
  "itens": [
   {
    "secao": "criado",
@@ -1612,6 +1612,17 @@
    "estado": "roteiro",
    "fazendo": "Escrevendo: a mala na rodoviária",
    "desde": "2026-12-17T15:13"
+  },
+  {
+   "secao": "criado",
+   "serie": "JESUS",
+   "parte": "P8",
+   "titulo": "A TRILHA",
+   "cor": "#EE1844",
+   "img": "",
+   "estado": "roteiro",
+   "fazendo": "Escrevendo: trilha à noite com lampião",
+   "desde": "2026-12-17T15:14"
   }
  ],
  "responsaveis": {
