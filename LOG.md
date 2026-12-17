@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 13:05 · Claude
+GRAVIDADE ZERO P3 → criado: v2 começo novo · DOUBLE CHECK: 269 quadros, 8 bugs corrigidos, 0 pendentes
+
+- GRAVIDADE ZERO P3: estado 'doublecheck' → 'criado'
+- GRAVIDADE ZERO P3: nota 'v1 pronta (falta você ver) · v2 com começo novo em produção' → 'v2 começo novo · DOUBLE CHECK: 269 quadros, 8 bugs corrigidos, 0 pendentes'
+
 ## 2026-12-17 13:04 · Claude
 GRAVIDADE ZERO P3 → doublecheck: v2: double check depois do render
 
