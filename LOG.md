@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 11:11 · Claude
+DESAPARECIDO P3 → roteiro: Lendo a série e escrevendo o arco P3–P5 (P3 A PORTA)
+
+- novo: DESAPARECIDO P3 em criado
+
 ## 2026-12-17 11:09 · Claude
 CABANA P4 → codigo: vozes P4+P5 prontas (Gemini R$ 0,68); montando cena 3D da P4
 
