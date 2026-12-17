@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 16:44 · Claude
+JESUS P12 → som: mix -16 LUFS
+
+- JESUS P12: estado 'codigo' → 'som'
+
 ## 2026-12-17 16:43 · Claude
 JESUS P10 → som: rua acordando, pássaros, pombos
 
