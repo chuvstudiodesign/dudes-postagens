@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T19:04",
+ "atualizado": "2026-12-17T19:05",
  "itens": [
   {
    "secao": "criado",
@@ -2304,8 +2304,8 @@
    "serie": "TINTA",
    "parte": "P1",
    "titulo": "A Mancha",
-   "status": "agendado",
-   "link": null,
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DhENVmLOAep/",
    "origem": "agenda",
    "id": "tinta-p01",
    "img": "img/cal-tinta-p01.jpg"
