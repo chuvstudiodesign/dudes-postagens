@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 16:35 · Claude
+GINCANA P1 → capa: capa padrao v2
+
+- GINCANA P1: estado 'renderizando' → 'capa'
+
 ## 2026-12-17 16:31 · Claude
 GINCANA P1 → renderizando: render final v1 em 1080x1920
 
