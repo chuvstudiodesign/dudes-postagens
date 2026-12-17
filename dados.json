@@ -1663,9 +1663,9 @@
    "titulo": "FORNADA NOVA",
    "cor": "#EE1844",
    "img": "",
-   "estado": "vozes",
-   "fazendo": "gerando vozes",
-   "desde": "2026-12-17T16:25"
+   "estado": "doublecheck",
+   "fazendo": "prévia v1 e folhas",
+   "desde": "2026-12-17T16:38"
   },
   {
    "secao": "criado",

@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-17 16:38 · Claude
+JESUS P11 → doublecheck: prévia v1 e folhas
+
+- JESUS P11: estado 'vozes' → 'doublecheck'
+
+## 2026-12-17 16:38 · Claude
 JESUS P10 → codigo: Bia, banca de flores e cena
 
 - JESUS P10: estado 'vozes' → 'codigo'
