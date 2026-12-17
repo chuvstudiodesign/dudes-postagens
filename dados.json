@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T13:19",
+ "atualizado": "2026-12-17T13:21",
  "itens": [
   {
    "secao": "criado",
@@ -1585,9 +1585,9 @@
    "titulo": "Regra Um",
    "cor": "#EE1844",
    "img": "",
-   "estado": "doublecheck",
-   "fazendo": "DOUBLE CHECK por quadros antes do render",
-   "desde": "2026-12-17T13:19"
+   "estado": "renderizando",
+   "fazendo": "render do Ep01 v1 (3292 quadros)",
+   "desde": "2026-12-17T13:21"
   },
   {
    "secao": "criado",

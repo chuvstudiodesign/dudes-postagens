@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 13:21 · Claude
+AS REGRAS P1 → renderizando: render do Ep01 v1 (3292 quadros)
+
+- AS REGRAS P1: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-17 13:19 · Claude
 AS REGRAS P1 → doublecheck: DOUBLE CHECK por quadros antes do render
 
