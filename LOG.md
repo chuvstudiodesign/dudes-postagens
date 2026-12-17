@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-17 15:14 · Claude
+JESUS P9 → roteiro: Escrevendo: dois cafés, cadeira vazia
+
+- novo: JESUS P9 em criado
+
+## 2026-12-17 15:14 · Claude
 JESUS P8 → roteiro: Escrevendo: trilha à noite com lampião
 
 - novo: JESUS P8 em criado
