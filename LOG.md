@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 20:00 · Claude
+NÃO DESÇA P1 → codigo: vozes prontas, conferindo a cena
+
+- NÃO DESÇA P1: estado 'vozes' → 'codigo'
+
 ## 2026-12-17 19:57 · Claude
 JESUS P11 → criado: pronto, não postado
 
