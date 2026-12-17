@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 15:13 · Claude
+JESUS P7 → roteiro: Escrevendo: a mala na rodoviária
+
+- novo: JESUS P7 em criado
+
 ## 2026-12-17 13:25 · Claude
 AS REGRAS P1 → esperando: Ep01 v1 pronto com capa; aguardando ok do CEO
 
