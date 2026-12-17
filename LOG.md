@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 11:04 · Claude
+CABANA P4 → vozes: gerando vozes P4+P5 (gasto R$ 0,68)
+
+- CABANA P4: estado 'roteiro' → 'vozes'
+
 ## 2026-12-17 11:03 · Lucas
 A CADEIRA P1 → renderizando: Render final do Ep01 (56 s)
 
