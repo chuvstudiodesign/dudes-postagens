@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:09 · Lucas
+A CADEIRA P1 → criado
+
+- A CADEIRA P1: estado 'renderizando' → 'criado'
+
 ## 2026-12-17 12:07 · Lucas
 TINTA VIVA P1 → vozes: V2: 10 falas novas da fuga
 

@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T12:07",
+ "atualizado": "2026-12-17T12:09",
  "itens": [
   {
    "secao": "criado",
@@ -1522,10 +1522,8 @@
    "titulo": "O Alçapão",
    "cor": "#F0BE3C",
    "img": "img/cadeira-p01-capa.jpg",
-   "estado": "renderizando",
-   "video": "/Volumes/PortableSSD/Animation/cadeira/out/cadeira-ep01-v2.mp4",
-   "fazendo": "v3: pernas fora da cadeira, Mara nova, pontas dos dedos",
-   "desde": "2026-12-17T12:05"
+   "estado": "criado",
+   "video": "/Volumes/PortableSSD/Animation/cadeira/out/cadeira-ep01-v3.mp4"
   },
   {
    "secao": "criado",
