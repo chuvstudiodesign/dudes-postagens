@@ -2,6 +2,14 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 01:09 · Matheus (Claude)
+ILHA SEM SAÍDA P1 e P2: novo copy em produção (PC do Matheus)
+
+- ILHA SEM SAÍDA P1: criado → analise
+- ILHA SEM SAÍDA P1: nota 'Série nova · PC do Matheus: ilha/out/ep01-ilha-v2.mp4 · capa padrão v2 (título na capa: TUDO PAGO) · título do episódio ainda a confirmar' → 'Novo copy em produção (17/12) · versão anterior: ilha/out/ep01-ilha-v2.mp4 · capa padrão v2 (título na capa: TUDO PAGO) · título do episódio ainda a confirmar'
+- ILHA SEM SAÍDA P2: criado → analise
+- ILHA SEM SAÍDA P2: nota 'V3 · vozes provisórias · PC do Matheus: ilha/out/ilha-ep02-v3-nivel3.mp4 · capa padrão v2 (título na capa: DE NOVO)' → 'Novo copy em produção (17/12) · versão anterior: ilha/out/ilha-ep02-v3-nivel3.mp4 (V3) · capa padrão v2 (título na capa: DE NOVO)'
+
 ## 2026-12-17 01:08 · Matheus (Claude)
 Abas do topo sem o número da etapa (só nome + total de peças)
 

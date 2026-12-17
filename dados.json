@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T01:08",
+ "atualizado": "2026-12-17T01:09",
  "itens": [
   {
    "secao": "criado",
@@ -226,24 +226,24 @@
    "nota": "V3 pronta (17/12) · escolha METRÔ × PRÉDIO · PC do Matheus: QUANDO-AS-LUZES-SE-APAGARAM/series/luzes/out/ep02-luzes-v3.mp4 (leve: ep02-luzes-v3-leve.mp4) · capa padrão v2 (título na capa: O ELEVADOR)"
   },
   {
-   "secao": "criado",
+   "secao": "analise",
    "serie": "ILHA SEM SAÍDA",
    "parte": "P1",
    "titulo": "Parte 1",
-   "estado": "criado",
+   "estado": "producao",
    "img": "img/ilha-p1-capa-v2.jpg",
    "cor": "#2FD39A",
-   "nota": "Série nova · PC do Matheus: ilha/out/ep01-ilha-v2.mp4 · capa padrão v2 (título na capa: TUDO PAGO) · título do episódio ainda a confirmar"
+   "nota": "Novo copy em produção (17/12) · versão anterior: ilha/out/ep01-ilha-v2.mp4 · capa padrão v2 (título na capa: TUDO PAGO) · título do episódio ainda a confirmar"
   },
   {
-   "secao": "criado",
+   "secao": "analise",
    "serie": "ILHA SEM SAÍDA",
    "parte": "P2",
    "titulo": "Todos Juntos de Novo",
-   "estado": "criado",
+   "estado": "producao",
    "img": "img/ilha-p2-capa-v2.jpg",
    "cor": "#2FD39A",
-   "nota": "V3 · vozes provisórias · PC do Matheus: ilha/out/ilha-ep02-v3-nivel3.mp4 · capa padrão v2 (título na capa: DE NOVO)"
+   "nota": "Novo copy em produção (17/12) · versão anterior: ilha/out/ilha-ep02-v3-nivel3.mp4 (V3) · capa padrão v2 (título na capa: DE NOVO)"
   },
   {
    "secao": "criado",
