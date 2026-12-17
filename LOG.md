@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 11:36 · Claude
+CABANA P4 → renderizando: DOUBLE CHECK pré: 101 quadros + numérico, 3 bugs corrigidos; render final
+
+- CABANA P4: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-17 11:30 · Claude
 DESAPARECIDO P3 → codigo: Vozes P3–P5 prontas (gasto Gemini R$ 0,68); montando a cena 3D da P3
 
