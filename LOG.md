@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:10 · Lucas
+TINTA VIVA P1 → codigo: V2: fuga nova com 3 realidades e final na beirada
+
+- TINTA VIVA P1: estado 'vozes' → 'codigo'
+
 ## 2026-12-17 12:09 · Lucas
 A CADEIRA P1 → criado
 

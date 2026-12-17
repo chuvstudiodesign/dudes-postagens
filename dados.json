@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T12:09",
+ "atualizado": "2026-12-17T12:10",
  "itens": [
   {
    "secao": "criado",
@@ -1532,10 +1532,10 @@
    "titulo": "A Mancha",
    "cor": "#FF2EAA",
    "img": "img/tintaviva-p01-capa.jpg",
-   "estado": "vozes",
+   "estado": "codigo",
    "video": "/Volumes/PortableSSD/Animation/tintaviva/out/tintaviva-ep01-v1.mp4",
-   "fazendo": "V2: 10 falas novas da fuga",
-   "desde": "2026-12-17T12:07"
+   "fazendo": "V2: fuga nova com 3 realidades e final na beirada",
+   "desde": "2026-12-17T12:10"
   },
   {
    "secao": "criado",
