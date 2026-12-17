@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:55 · Claude
+CABANA P4 → esperando: P4 v2 entregue (roteiro novo)
+
+- CABANA P4: estado 'renderizando' → 'esperando'
+
 ## 2026-12-17 12:52 · Lucas (Claude)
 ÚLTIMA SESSÃO P2 aprovada: @lucas 20/12 19h (Play 18h)
 
