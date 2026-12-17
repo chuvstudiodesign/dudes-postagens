@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 11:59 · Lucas
+TINTA VIVA P1 → roteiro: V2: mais corrida, troca de cenário e final na beirada
+
+- TINTA VIVA P1: estado 'criado' → 'roteiro'
+
 ## 2026-12-17 11:58 · Claude
 CABANA P5 → esperando: P5 FINAL entregue: DOUBLE CHECK 114+57 quadros, 6 bugs corrigidos, 0 pendentes; leve 10,9 MB
 
