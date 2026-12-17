@@ -1483,9 +1483,9 @@
    "titulo": "",
    "cor": "#EE1844",
    "img": "",
-   "estado": "renderizando",
-   "fazendo": "DOUBLE CHECK pré: 101 quadros + numérico, 3 bugs corrigidos; render final",
-   "desde": "2026-12-17T11:36"
+   "estado": "doublecheck",
+   "fazendo": "render pronto (54,6 MB); DOUBLE CHECK pós",
+   "desde": "2026-12-17T11:48"
   },
   {
    "secao": "criado",
