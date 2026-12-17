@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 20:12 · Claude
+NÃO DESÇA P1 → doublecheck: corrigindo IK e pescoço, stills de todo o ep
+
+- NÃO DESÇA P1: estado 'codigo' → 'doublecheck'
+
 ## 2026-12-17 20:09 · Claude
 JESUS P12 → renderizando: Blender EEVEE, 816 quadros
 
