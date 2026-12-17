@@ -1483,9 +1483,9 @@
    "titulo": "",
    "cor": "#EE1844",
    "img": "",
-   "estado": "doublecheck",
-   "fazendo": "render pronto (54,6 MB); DOUBLE CHECK pós",
-   "desde": "2026-12-17T11:48"
+   "estado": "esperando",
+   "fazendo": "P4 entregue: DOUBLE CHECK 101+101 quadros, 0 pendentes; leve 8,5 MB",
+   "desde": "2026-12-17T11:49"
   },
   {
    "secao": "criado",
@@ -1735,7 +1735,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
