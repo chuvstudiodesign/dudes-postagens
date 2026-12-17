@@ -5,6 +5,20 @@ O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 ## 2026-12-17 19:43 · Lucas (Claude)
 JESUS P1–P8 em análise: ímpares no @lucas.inmotions, pares no @duardo.odu
 
+- novo: JESUS P7 [lucas] em analise
+- novo: JESUS P6 [duardo] em analise
+- novo: JESUS P2 [duardo] em analise
+- novo: JESUS P8 [duardo] em analise
+- novo: JESUS P4 [duardo] em analise
+- novo: JESUS P5 [lucas] em analise
+- novo: JESUS P1 [lucas] em analise
+- novo: JESUS P3 [lucas] em analise
+- saiu: JESUS P8 (estava em criado)
+- saiu: JESUS P7 (estava em criado)
+
+## 2026-12-17 19:43 · Lucas (Claude)
+JESUS P1–P8 em análise: ímpares no @lucas.inmotions, pares no @duardo.odu
+
 - novo: NÃO DESÇA P1 em criado
 
 ## 2026-12-17 19:43 · Claude
