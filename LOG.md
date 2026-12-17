@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:02 · Claude
+DESAPARECIDO P3 → som: Cena 3D da P3 montada; mixando efeitos reais (Freesound CC0) com as vozes
+
+- DESAPARECIDO P3: estado 'codigo' → 'som'
+
 ## 2026-12-17 12:02 · Agendador do Mac
 BATATINHA P3 postado no @lucas.inmotions (agendador)
 
