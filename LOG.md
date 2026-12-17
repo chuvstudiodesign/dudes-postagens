@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 20:52 · Lucas
+COPO CERTO P1 → esperando: prévia v1 pronta, esperando ok do Lucas p/ render final no Blender e capa
+
+- COPO CERTO P1: estado 'renderizando' → 'esperando'
+
 ## 2026-12-17 20:52 · Claude
 NÃO DESÇA P1 → criado: v2 pronta: vídeo, versão leve e capa (não postado)
 

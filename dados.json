@@ -1797,9 +1797,9 @@
    "titulo": "Copo Certo",
    "cor": "#EE1844",
    "img": "",
-   "estado": "renderizando",
-   "fazendo": "prévia 1080×1920 25 fps",
-   "desde": "2026-12-17T20:51"
+   "estado": "esperando",
+   "fazendo": "prévia v1 pronta, esperando ok do Lucas p/ render final no Blender e capa",
+   "desde": "2026-12-17T20:52"
   }
  ],
  "responsaveis": {
@@ -1979,7 +1979,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",
