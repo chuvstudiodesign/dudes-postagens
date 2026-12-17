@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T19:42",
+ "atualizado": "2026-12-17T19:43",
  "itens": [
   {
    "secao": "criado",
@@ -1686,6 +1686,17 @@
    "estado": "doublecheck",
    "fazendo": "1º DC: prévias e Blender",
    "desde": "2026-12-17T16:45"
+  },
+  {
+   "secao": "criado",
+   "serie": "NÃO DESÇA",
+   "parte": "P1",
+   "titulo": "",
+   "cor": "#EE1844",
+   "img": "",
+   "estado": "vozes",
+   "fazendo": "gerando as vozes (Gemini) da Parte 1 O Alerta",
+   "desde": "2026-12-17T19:43"
   }
  ],
  "responsaveis": {
@@ -1860,7 +1871,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",

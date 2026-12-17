@@ -2,6 +2,16 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 19:43 · Lucas (Claude)
+JESUS P1–P8 em análise: ímpares no @lucas.inmotions, pares no @duardo.odu
+
+- novo: NÃO DESÇA P1 em criado
+
+## 2026-12-17 19:43 · Claude
+NÃO DESÇA P1 → vozes: gerando as vozes (Gemini) da Parte 1 O Alerta
+
+- novo: NÃO DESÇA P1 em criado
+
 ## 2026-12-17 19:42 · Claude
 JESUS P11 → renderizando: Blender EEVEE, 938 quadros
 
