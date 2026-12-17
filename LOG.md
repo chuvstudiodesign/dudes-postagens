@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-17 18:48 · Claude
+JESUS P10 → doublecheck: parado: Mac sem memória antes do render final
+
+- (sem mudança nos itens; só texto ou ordem)
+
+## 2026-12-17 18:48 · Claude
 JESUS P11 → renderizando: render parado por falta de memória: 787/938 quadros; falta retomar final.sh 12
 
 - (sem mudança nos itens; só texto ou ordem)
