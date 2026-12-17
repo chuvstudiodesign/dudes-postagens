@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 20:16 · Claude
+NÃO DESÇA P1 → renderizando: render v1 (97 s, 25 fps)
+
+- NÃO DESÇA P1: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-17 20:14 · Lucas
 COPO CERTO P1 → roteiro: decupando o reel do balão e dos copos
 
