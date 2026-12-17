@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:02 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- DESAPARECIDO P3: estado 'som' → 'codigo'
+
 ## 2026-12-17 12:02 · Claude
 DESAPARECIDO P3 → som: Cena 3D da P3 montada; mixando efeitos reais (Freesound CC0) com as vozes
 

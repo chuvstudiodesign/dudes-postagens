@@ -1550,9 +1550,9 @@
    "titulo": "",
    "cor": "#FF4FA3",
    "img": "img/play-posto.jpg",
-   "estado": "som",
-   "fazendo": "Cena 3D da P3 montada; mixando efeitos reais (Freesound CC0) com as vozes",
-   "desde": "2026-12-17T12:02"
+   "estado": "codigo",
+   "fazendo": "Vozes P3–P5 prontas (gasto Gemini R$ 0,68); montando a cena 3D da P3",
+   "desde": "2026-12-17T11:30"
   },
   {
    "secao": "criado",
@@ -1736,58 +1736,8 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
-  {
-   "quando": "2026-11-25T15:18",
-   "conta": "lucas",
-   "serie": "DEBAIXO DA CAMA",
-   "parte": "P1",
-   "titulo": "",
-   "status": "publicado",
-   "link": "https://www.instagram.com/reel/DgLJw9_tyaK/",
-   "origem": "instagram"
-  },
-  {
-   "quando": "2026-11-25T15:19",
-   "conta": "duardo",
-   "serie": "STRIKE",
-   "parte": "P1",
-   "titulo": "",
-   "status": "publicado",
-   "link": "https://www.instagram.com/reel/DgLJYQ6pxlN/",
-   "origem": "instagram"
-  },
-  {
-   "quando": "2026-11-25T19:19",
-   "conta": "duardo",
-   "serie": "GRAVIDADE ZERO",
-   "parte": "P1",
-   "titulo": "",
-   "status": "publicado",
-   "link": "https://www.instagram.com/reel/DgLhzdSpQmu/",
-   "origem": "instagram"
-  },
-  {
-   "quando": "2026-11-25T20:08",
-   "conta": "lucas",
-   "serie": "ENCHENTE",
-   "parte": "P2",
-   "titulo": "",
-   "status": "publicado",
-   "link": "https://www.instagram.com/reel/DgLrFbnt8R6/",
-   "origem": "instagram"
-  },
-  {
-   "quando": "2026-11-25T23:17",
-   "conta": "duardo",
-   "serie": "PLANTÃO",
-   "parte": "P12",
-   "titulo": "",
-   "status": "publicado",
-   "link": "https://www.instagram.com/reel/DgMAqXXpmnK/",
-   "origem": "instagram"
-  },
   {
    "quando": "2026-11-26T14:33",
    "conta": "duardo",
@@ -2194,8 +2144,8 @@
    "serie": "BATATINHA",
    "parte": "P3",
    "titulo": "O Apito",
-   "status": "agendado",
-   "link": null,
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DhDc5x0tbuK/",
    "origem": "agenda",
    "id": "batatinha-p03",
    "img": "img/cal-batatinha-p03.jpg"
