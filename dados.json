@@ -1538,9 +1538,8 @@
    "titulo": "A Cadeira",
    "cor": "#EE1844",
    "img": "",
-   "estado": "renderizando",
-   "fazendo": "Render final do Ep01 (56 s)",
-   "desde": "2026-12-17T11:03"
+   "estado": "criado",
+   "video": "/Volumes/PortableSSD/Animation/cadeira/out/cadeira-ep01-v1.mp4"
   },
   {
    "secao": "criado",
