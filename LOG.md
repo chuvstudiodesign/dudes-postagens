@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 10:54 · Lucas
+A CADEIRA P1 → doublecheck: DOUBLE CHECK pré-render: quadros de todo o ep
+
+- A CADEIRA P1: estado 'som' → 'doublecheck'
+
 ## 2026-12-17 10:52 · Claude
 GRAVIDADE ZERO P3 → doublecheck: A BORDA: retomando o DOUBLE CHECK antes do render
 
