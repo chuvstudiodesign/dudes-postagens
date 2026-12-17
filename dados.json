@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T18:48",
+ "atualizado": "2026-12-17T19:00",
  "itens": [
   {
    "secao": "criado",
@@ -306,15 +306,15 @@
   {
    "secao": "postadas",
    "serie": "MIGALHA",
-   "parte": "P5",
-   "titulo": "O Túnel Velho",
+   "parte": "P6",
+   "titulo": "A Colônia",
    "estado": "postado",
-   "img": "img/migalha-p5.jpg",
+   "img": "img/migalha-p6.jpg",
    "cor": "#FFB627",
-   "nota": "No Instagram 16/12 12h12 (https://www.instagram.com/reel/DhA5T9gvy8f/) e no Play",
-   "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep05-v2.mp4",
+   "nota": "No Instagram 17/12 19:00 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhEMvtJKCtw/)",
+   "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep06-v7b.mp4",
    "conta": "lucas",
-   "postado": "2026-12-16",
+   "postado": "2026-12-17",
    "eps": [
     {
      "parte": "P1",
@@ -350,21 +350,15 @@
      "insta": true,
      "dudes": true,
      "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep05-v2.mp4"
+    },
+    {
+     "parte": "P6",
+     "titulo": "A Colônia",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep06-v7b.mp4"
     }
    ]
-  },
-  {
-   "secao": "prontos",
-   "serie": "MIGALHA",
-   "parte": "P6",
-   "titulo": "A Colônia",
-   "estado": "pronto",
-   "img": "img/migalha-p6.jpg",
-   "cor": "#FFB627",
-   "nota": "V7b aprovada · FINAL da temporada · AGENDADO pela API no @lucas.inmotions: 20/12 às 12h (legenda: Migalha Epi: 06 #fyp #pov #viralreels) · Play 11h",
-   "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep06-v7b.mp4",
-   "conta": "lucas",
-   "agenda": "2026-12-17T19:00"
   },
   {
    "secao": "prontos",
@@ -1856,7 +1850,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",

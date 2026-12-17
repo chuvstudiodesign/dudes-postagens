@@ -2,6 +2,21 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 19:00 · Agendador do Mac
+MIGALHA P6 postado no @lucas.inmotions (agendador)
+
+- saiu: MIGALHA P5 [lucas] (estava em postadas)
+- MIGALHA P6 [lucas]: prontos → postadas
+- MIGALHA P6 [lucas]: agenda '2026-12-17T19:00' → ''
+- MIGALHA P6 [lucas]: postado '' → '2026-12-17'
+- MIGALHA P6 [lucas]: nota 'V7b aprovada · FINAL da temporada · AGENDADO pela API no @lucas.inmotions: 20/12 às 12h (legenda: Migalha Epi: 06 #fyp #pov #viralreels) · Play 11h' → 'No Instagram 17/12 19:00 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhEMvtJKCtw/)'
+- MIGALHA P6 [lucas]: episódio P1 entrou na lista
+- MIGALHA P6 [lucas]: episódio P2 entrou na lista
+- MIGALHA P6 [lucas]: episódio P3 entrou na lista
+- MIGALHA P6 [lucas]: episódio P4 entrou na lista
+- MIGALHA P6 [lucas]: episódio P5 entrou na lista
+- MIGALHA P6 [lucas]: episódio P6 entrou na lista
+
 ## 2026-12-17 18:48 · Claude
 JESUS P10 → doublecheck: parado: Mac sem memória antes do render final
 
