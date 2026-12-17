@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 20:01 · Lucas (Claude)
+JESUS P3/P4/P6/P8 agendados nos horários novos (14h/21h); calendário põe 14h e 21h na coluna certa
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-17 20:01 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
