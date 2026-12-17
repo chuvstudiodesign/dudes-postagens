@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 11:12 · Lucas
+TINTA VIVA P1 → renderizando: render final 1080×1920 25 fps
+
+- TINTA VIVA P1: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-17 11:11 · Claude
 DESAPARECIDO P3 → roteiro: Lendo a série e escrevendo o arco P3–P5 (P3 A PORTA)
 
