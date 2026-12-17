@@ -2,6 +2,20 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 01:02 · Matheus (Claude)
+PC do Matheus: ROCINHA P4 V1 pronta (ajustes em andamento); BLACKOUT P2 V3 para revisar; CERCADOS P2 e NATAL SOMBRIO P2 em V2 (produção); série nova ESTAGIÁRIO P3 em produção
+
+- novo: ESTAGIÁRIO P3 em criado
+- NATAL SOMBRIO P2: criado → analise
+- NATAL SOMBRIO P2: nota 'Segue a escolha A (túnel) · ~2:03 · PC do Matheus: natalsombrio/out/natalsombrio-ep02-nivel3.mp4 + natalsombrio-ep02-capa.png' → 'V2 em produção (17/12): roteiro v2 e arco de 5 episódios revistos · segue a escolha A (túnel) · V1: natalsombrio/out/natalsombrio-ep02-nivel3.mp4'
+- ROCINHA P4 [duardo]: criado → analise
+- ROCINHA P4 [duardo]: nota 'Em produção no PC do Matheus (começou 16/12): roteiro v1 pronto, cenário em construção · continua da escolha ESQUERDA: VIDIGAL do Ep03' → 'V1 pronta (16/12, 102 s) · escolha PEGAR A PIPA × PUXAR A VÓ · ajustes no cenário (Niemeyer e morros) em andamento (17/12) · PC do Matheus: rocinha/out/rocinha-ep04-vidigal-INSTAGRAM.mp4 + rocinha-ep04-vidigal-capa.jpg'
+- ROCINHA P4 [duardo]: img 'img/rocinha-p3-capa-v3.jpg' → 'img/rocinha-p4-capa.jpg'
+- CERCADOS PELO FOGO P2: criado → analise
+- CERCADOS PELO FOGO P2: nota 'PC do Matheus: cercados-ep02/out/cercados-ep02.mp4 · capa padrão v2 (título na capa: NINGUÉM FICA)' → 'V2 em produção (17/12): ajustes de elenco, som e colisão · V1: cercados-ep02/out/cercados-ep02.mp4 · capa padrão v2 (título na capa: NINGUÉM FICA)'
+- BLACKOUT P2: criado → analise
+- BLACKOUT P2: nota 'Vozes provisórias; falta trocar o nome antigo da série que aparece no vídeo · capa padrão v2 (título na capa: O ELEVADOR)' → 'V3 pronta (17/12) · escolha METRÔ × PRÉDIO · PC do Matheus: QUANDO-AS-LUZES-SE-APAGARAM/series/luzes/out/ep02-luzes-v3.mp4 (leve: ep02-luzes-v3-leve.mp4) · capa padrão v2 (título na capa: O ELEVADOR)'
+
 ## 2026-12-17 00:58 · Matheus (Claude)
 FLORESTA P1 A Caverna V5.2 pronta (sem agenda, segue em análise)
 
