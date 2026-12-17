@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:45 · Claude
+DESAPARECIDO P5 → capa: P5 6H12: capa
+
+- DESAPARECIDO P5: estado 'renderizando' → 'capa'
+
 ## 2026-12-17 12:42 · Claude
 DESAPARECIDO P5 → renderizando: P5 6H12: renderizando o final
 
