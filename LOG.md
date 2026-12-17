@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:11 · Claude
+DESAPARECIDO P3 → capa: Render ok + DOUBLE CHECK depois (0 pendentes); capa A PORTA pronta
+
+- DESAPARECIDO P3: estado 'renderizando' → 'capa'
+
 ## 2026-12-17 12:10 · Lucas
 TINTA VIVA P1 → codigo: V2: fuga nova com 3 realidades e final na beirada
 
