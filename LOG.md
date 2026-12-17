@@ -2,6 +2,17 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:50 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- novo: TINTA P1 em prontos
+- saiu: TINTA VIVA P1 (estava em criado)
+- ROCINHA P3 [duardo]: agenda '2026-12-17T19:00' → '2026-12-18T17:00'
+- contas TINTA: None → ['duardo']
+- contas TINTA VIVA: ['duardo'] → None
+- responsaveis TINTA: None → Lucas
+- responsaveis TINTA VIVA: Lucas → None
+
 ## 2026-12-17 12:49 · Claude
 CABANA P5 → renderizando: P5 v2 final renderizando
 
