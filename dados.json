@@ -1572,9 +1572,9 @@
    "titulo": "",
    "cor": "#FF4FA3",
    "img": "img/play-posto.jpg",
-   "estado": "renderizando",
-   "fazendo": "P4 Diesel: render final 80 s (DOUBLE CHECK pré ok)",
-   "desde": "2026-12-17T12:30"
+   "estado": "capa",
+   "fazendo": "P4 Diesel: render ok, DOUBLE CHECK pós ok, fazendo a capa",
+   "desde": "2026-12-17T12:37"
   }
  ],
  "responsaveis": {
@@ -1747,7 +1747,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",
