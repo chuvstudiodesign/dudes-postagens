@@ -2,6 +2,22 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 20:01 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- JESUS P8 [duardo]: analise → prontos
+- JESUS P8 [duardo]: agenda '' → '2026-12-18T21:00'
+- JESUS P8 [duardo]: nota 'Pronto, em revisão · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p08-a-trilha.jpg' → 'Aprovado 17/12 · AGENDADO pela API no @duardo.odu: 18/12 às 21h (Play 20h)'
+- JESUS P6 [duardo]: analise → prontos
+- JESUS P6 [duardo]: agenda '' → '2026-12-18T14:00'
+- JESUS P6 [duardo]: nota 'Pronto, em revisão · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p06-a-sala.jpg' → 'Aprovado 17/12 · AGENDADO pela API no @duardo.odu: 18/12 às 14h (Play 13h)'
+- JESUS P3 [lucas]: analise → prontos
+- JESUS P3 [lucas]: agenda '' → '2026-12-18T14:00'
+- JESUS P3 [lucas]: nota 'Não postado ainda (conferido no Instagram 17/12) · @lucas.inmotions' → 'Aprovado 17/12 · AGENDADO pela API no @lucas.inmotions: 18/12 às 14h (Play 13h)'
+- JESUS P4 [duardo]: analise → prontos
+- JESUS P4 [duardo]: agenda '' → '2026-12-17T21:00'
+- JESUS P4 [duardo]: nota 'Pronto, em revisão · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p04-carro-velho.jpg' → 'Aprovado 17/12 · AGENDADO pela API no @duardo.odu: hoje 17/12 às 21h (Play 20h)'
+
 ## 2026-12-17 20:00 · Claude
 NÃO DESÇA P1 → codigo: vozes prontas, conferindo a cena
 

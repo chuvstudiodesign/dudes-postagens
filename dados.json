@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T20:00",
+ "atualizado": "2026-12-17T20:01",
  "itens": [
   {
    "secao": "criado",
@@ -1623,16 +1623,17 @@
    "agenda": "2026-12-17T21:00"
   },
   {
-   "secao": "analise",
+   "secao": "prontos",
    "serie": "JESUS",
    "parte": "P8",
    "titulo": "A TRILHA",
    "cor": "#EE1844",
    "img": "img/jesus-p08-a-trilha.jpg",
-   "estado": "analise",
+   "estado": "pronto",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-09/out/jesus-p08-a-trilha.mp4",
    "conta": "duardo",
-   "nota": "Pronto, em revisão · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p08-a-trilha.jpg"
+   "nota": "Aprovado 17/12 · AGENDADO pela API no @duardo.odu: 18/12 às 21h (Play 20h)",
+   "agenda": "2026-12-18T21:00"
   },
   {
    "secao": "criado",
@@ -1705,25 +1706,27 @@
    "serie": "JESUS",
    "parte": "P4",
    "cor": "#EE1844",
-   "secao": "analise",
-   "estado": "analise",
+   "secao": "prontos",
+   "estado": "pronto",
    "titulo": "CARRO VELHO",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-04/out/video-excecao-04.mp4",
    "img": "img/jesus-p04-carro-velho.jpg",
    "conta": "duardo",
-   "nota": "Pronto, em revisão · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p04-carro-velho.jpg"
+   "nota": "Aprovado 17/12 · AGENDADO pela API no @duardo.odu: hoje 17/12 às 21h (Play 20h)",
+   "agenda": "2026-12-17T21:00"
   },
   {
    "serie": "JESUS",
    "parte": "P6",
    "cor": "#EE1844",
-   "secao": "analise",
-   "estado": "analise",
+   "secao": "prontos",
+   "estado": "pronto",
    "titulo": "A SALA",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-07/out/video-excecao-07.mp4",
    "img": "img/jesus-p06-a-sala.jpg",
    "conta": "duardo",
-   "nota": "Pronto, em revisão · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p06-a-sala.jpg"
+   "nota": "Aprovado 17/12 · AGENDADO pela API no @duardo.odu: 18/12 às 14h (Play 13h)",
+   "agenda": "2026-12-18T14:00"
   },
   {
    "serie": "JESUS",
@@ -1777,11 +1780,12 @@
    "parte": "P3",
    "titulo": "A CONTA",
    "conta": "lucas",
-   "secao": "analise",
-   "estado": "analise",
+   "secao": "prontos",
+   "estado": "pronto",
    "img": "img/jesus-p03-a-conta.jpg",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-03/out/video-excecao-03.mp4",
-   "nota": "Não postado ainda (conferido no Instagram 17/12) · @lucas.inmotions"
+   "nota": "Aprovado 17/12 · AGENDADO pela API no @lucas.inmotions: 18/12 às 14h (Play 13h)",
+   "agenda": "2026-12-18T14:00"
   }
  ],
  "responsaveis": {
@@ -1957,7 +1961,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",
@@ -2421,6 +2425,18 @@
   },
   {
    "quando": "2026-12-17T21:00",
+   "conta": "duardo",
+   "serie": "JESUS",
+   "parte": "P4",
+   "titulo": "Carro Velho",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "jesus-p04",
+   "img": "img/cal-jesus-p04.jpg"
+  },
+  {
+   "quando": "2026-12-17T21:00",
    "conta": "lucas",
    "serie": "JESUS",
    "parte": "P7",
@@ -2454,6 +2470,30 @@
    "origem": "agenda",
    "id": "altofalante-p02",
    "img": "img/cal-altofalante-p02.jpg"
+  },
+  {
+   "quando": "2026-12-18T14:00",
+   "conta": "duardo",
+   "serie": "JESUS",
+   "parte": "P6",
+   "titulo": "A Sala",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "jesus-p06",
+   "img": "img/cal-jesus-p06.jpg"
+  },
+  {
+   "quando": "2026-12-18T14:00",
+   "conta": "lucas",
+   "serie": "JESUS",
+   "parte": "P3",
+   "titulo": "A Conta",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "jesus-p03",
+   "img": "img/cal-jesus-p03.jpg"
   },
   {
    "quando": "2026-12-18T17:00",
@@ -2502,6 +2542,18 @@
    "origem": "agenda",
    "id": "batatinha-p04",
    "img": "img/cal-batatinha-p04.jpg"
+  },
+  {
+   "quando": "2026-12-18T21:00",
+   "conta": "duardo",
+   "serie": "JESUS",
+   "parte": "P8",
+   "titulo": "A Trilha",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "jesus-p08",
+   "img": "img/cal-jesus-p08.jpg"
   },
   {
    "quando": "2026-12-19T12:00",

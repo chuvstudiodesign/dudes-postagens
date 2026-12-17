@@ -96,7 +96,7 @@ let FILTRO = new URLSearchParams(location.search).get("conta") || localStorage.g
 let ANTES = 0; // semanas anteriores visíveis
 let EVENTOS = [];
 
-const slotDe = hhmm => { const [h, m] = hhmm.split(":").map(Number), t = h + m / 60; return t < 14.5 ? 12 : t < 18 ? 17 : 19; };
+const slotDe = hhmm => { const [h, m] = hhmm.split(":").map(Number), t = h + m / 60; return t < 13 ? 12 : t < 15.5 ? 14 : t < 18 ? 17 : t < 20 ? 19 : 21; };
 const ymd = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 
 function juntar(d) {
