@@ -1587,6 +1587,17 @@
    "estado": "roteiro",
    "fazendo": "mapeando o reel e escrevendo o roteiro PT-BR",
    "desde": "2026-12-17T12:37"
+  },
+  {
+   "secao": "criado",
+   "serie": "DESAPARECIDO",
+   "parte": "P5",
+   "titulo": "",
+   "cor": "#FF4FA3",
+   "img": "img/play-posto.jpg",
+   "estado": "codigo",
+   "fazendo": "P5 6H12 (final): cena 3D, caminhão leva a névoa, amanhecer",
+   "desde": "2026-12-17T12:37"
   }
  ],
  "responsaveis": {

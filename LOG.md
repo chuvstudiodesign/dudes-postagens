@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-17 12:37 · Claude
+DESAPARECIDO P5 → codigo: P5 6H12 (final): cena 3D, caminhão leva a névoa, amanhecer
+
+- novo: DESAPARECIDO P5 em criado
+
+## 2026-12-17 12:37 · Claude
 DESAPARECIDO P4 → esperando: P4 Diesel pronta: vídeo leve + capa (não agendada)
 
 - DESAPARECIDO P4: titulo '' → 'Diesel'
