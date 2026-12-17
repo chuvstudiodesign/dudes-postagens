@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 16:21 · Claude
+GINCANA P1 → codigo: corpos, pista e 7 desafios em 3D
+
+- GINCANA P1: estado 'roteiro' → 'codigo'
+
 ## 2026-12-17 16:05 · Claude
 GINCANA P1 → roteiro: roteiro da corrida: 7 desafios gigantes, Téo × Bia
 

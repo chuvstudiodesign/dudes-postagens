@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T16:05",
+ "atualizado": "2026-12-17T16:21",
  "itens": [
   {
    "secao": "criado",
@@ -1642,9 +1642,9 @@
    "titulo": "A GINCANA",
    "cor": "#EE1844",
    "img": "",
-   "estado": "roteiro",
-   "fazendo": "roteiro da corrida: 7 desafios gigantes, Téo × Bia",
-   "desde": "2026-12-17T16:05"
+   "estado": "codigo",
+   "fazendo": "corpos, pista e 7 desafios em 3D",
+   "desde": "2026-12-17T16:21"
   }
  ],
  "responsaveis": {
