@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T13:22",
+ "atualizado": "2026-12-17T13:25",
  "itens": [
   {
    "secao": "criado",
@@ -1582,12 +1582,13 @@
    "secao": "criado",
    "serie": "AS REGRAS",
    "parte": "P1",
-   "titulo": "Regra Um",
+   "titulo": "AS REGRAS",
    "cor": "#EE1844",
    "img": "",
-   "estado": "capa",
-   "fazendo": "capa padrão v2",
-   "desde": "2026-12-17T13:22"
+   "estado": "esperando",
+   "fazendo": "Ep01 v1 pronto com capa; aguardando ok do CEO",
+   "desde": "2026-12-17T13:25",
+   "video": "/Volumes/PortableSSD/Animation/piscina/out/regras-ep01-v1.mp4"
   },
   {
    "secao": "criado",

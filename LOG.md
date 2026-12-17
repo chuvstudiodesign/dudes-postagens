@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 13:25 · Claude
+AS REGRAS P1 → esperando: Ep01 v1 pronto com capa; aguardando ok do CEO
+
+- AS REGRAS P1: titulo 'Regra Um' → 'AS REGRAS'
+- AS REGRAS P1: estado 'capa' → 'esperando'
+
 ## 2026-12-17 13:22 · Claude
 AS REGRAS P1 → capa: capa padrão v2
 
