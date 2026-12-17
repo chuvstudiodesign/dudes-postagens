@@ -2,6 +2,18 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 19:47 · Lucas (Claude)
+JESUS P1–P8 em análise
+
+- JESUS P1 [lucas]: criado → analise
+- JESUS P2 [duardo]: criado → analise
+- JESUS P6 [duardo]: criado → analise
+- JESUS P4 [duardo]: criado → analise
+- JESUS P7 [lucas]: criado → analise
+- JESUS P5 [lucas]: criado → analise
+- JESUS P3 [lucas]: criado → analise
+- JESUS P8 [duardo]: criado → analise
+
 ## 2026-12-17 19:46 · Lucas (Claude)
 JESUS ganha responsável Lucas (sumia no filtro Quem posta)
 
