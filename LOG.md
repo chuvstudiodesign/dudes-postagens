@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 16:37 · Claude
+JESUS P12 → codigo: Davi + laje no morro + cena
+
+- JESUS P12: estado 'vozes' → 'codigo'
+
 ## 2026-12-17 16:36 · Lucas (Claude)
 GINCANA P1 entregue (v1), capa e responsável Lucas; conta ainda não definida
 
