@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 16:42 · Claude
+JESUS P11 → som: mixando
+
+- JESUS P11: estado 'doublecheck' → 'som'
+
 ## 2026-12-17 16:38 · Claude
 JESUS P11 → doublecheck: prévia v1 e folhas
 
