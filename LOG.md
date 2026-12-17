@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 10:35 · Lucas
+A CADEIRA P1 → codigo: teatro nível 2 + elenco novo montados; primeiros stills
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-17 10:23 · Lucas
 A CADEIRA P1 → codigo: vozes ok (Whisper bate); montando teatro e elenco 3D
 
