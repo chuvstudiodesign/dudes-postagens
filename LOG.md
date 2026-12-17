@@ -2,6 +2,20 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 17:07 · Agendador do Mac
+ENTRE ESTAÇÕES P5 postado no @duardo.odu (agendador)
+
+- saiu: ENTRE ESTAÇÕES P4 [duardo] (estava em postadas)
+- ENTRE ESTAÇÕES P5 [duardo]: prontos → postadas
+- ENTRE ESTAÇÕES P5 [duardo]: agenda '2026-12-17T17:00' → ''
+- ENTRE ESTAÇÕES P5 [duardo]: postado '' → '2026-12-17'
+- ENTRE ESTAÇÕES P5 [duardo]: nota 'V2 aprovada · FINAL da série · AGENDADO pela API no @duardo.odu: 17/12 às 17h (trocado com ROCINHA P3; Play 16h)' → 'No Instagram 17/12 17:07 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhD_2-btU8F/)'
+- ENTRE ESTAÇÕES P5 [duardo]: episódio P1 entrou na lista
+- ENTRE ESTAÇÕES P5 [duardo]: episódio P2 entrou na lista
+- ENTRE ESTAÇÕES P5 [duardo]: episódio P3 entrou na lista
+- ENTRE ESTAÇÕES P5 [duardo]: episódio P4 entrou na lista
+- ENTRE ESTAÇÕES P5 [duardo]: episódio P5 entrou na lista
+
 ## 2026-12-17 17:01 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 

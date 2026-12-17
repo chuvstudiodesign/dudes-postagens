@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T17:01",
+ "atualizado": "2026-12-17T17:07",
  "itens": [
   {
    "secao": "criado",
@@ -1333,30 +1333,17 @@
    ]
   },
   {
-   "secao": "prontos",
+   "secao": "postadas",
    "serie": "ENTRE ESTAÇÕES",
    "parte": "P5",
    "titulo": "A Saída",
    "cor": "#9FB4C8",
    "img": "img/entreestacoes-p5.jpg",
-   "estado": "pronto",
-   "video": "/Volumes/PortableSSD/Animation/metro/out/entre-estacoes-ep05-3d-v2.mp4",
-   "nota": "V2 aprovada · FINAL da série · AGENDADO pela API no @duardo.odu: 17/12 às 17h (trocado com ROCINHA P3; Play 16h)",
-   "agenda": "2026-12-17T17:00",
-   "conta": "duardo"
-  },
-  {
-   "secao": "postadas",
-   "serie": "ENTRE ESTAÇÕES",
-   "parte": "P4",
-   "titulo": "Zero Hora",
-   "cor": "#9FB4C8",
-   "img": "img/entreestacoes-p4.jpg",
    "estado": "postado",
-   "video": "/Volumes/PortableSSD/Animation/metro/out/entre-estacoes-ep04-3d-v2.mp4",
-   "nota": "No Instagram 16/12 17:05 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhBazDEKmG9/)",
+   "video": "/Volumes/PortableSSD/Animation/metro/out/entre-estacoes-ep05-3d-v2.mp4",
+   "nota": "No Instagram 17/12 17:07 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhD_2-btU8F/)",
    "conta": "duardo",
-   "postado": "2026-12-16",
+   "postado": "2026-12-17",
    "eps": [
     {
      "parte": "P1",
@@ -1385,6 +1372,13 @@
      "insta": true,
      "dudes": true,
      "video": "/Volumes/PortableSSD/Animation/metro/out/entre-estacoes-ep04-3d-v2.mp4"
+    },
+    {
+     "parte": "P5",
+     "titulo": "A Saída",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/metro/out/entre-estacoes-ep05-3d-v2.mp4"
     }
    ]
   },
