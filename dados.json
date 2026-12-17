@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T12:50",
+ "atualizado": "2026-12-17T12:52",
  "itens": [
   {
    "secao": "criado",
@@ -1509,15 +1509,16 @@
    "nota": "v3 FINAL refeito 16/12; esperando ok do CEO"
   },
   {
-   "secao": "criado",
+   "secao": "prontos",
    "serie": "ÚLTIMA SESSÃO",
    "parte": "P2",
    "titulo": "O Desabamento",
    "cor": "#D9483B",
    "img": "img/ultima-p2-capa.jpg",
-   "estado": "criado",
+   "estado": "pronto",
    "video": "/Volumes/PortableSSD/Animation/cinema/out/ultima-sessao-ep02-o-desabamento-v3.mp4",
-   "nota": "v3 \"O Desabamento\" pronta 16/12 · ENTRAR NA PORTA × SUBIR A ESCADA · falta você ver"
+   "nota": "v3 \"O Desabamento\" pronta 16/12 · ENTRAR NA PORTA × SUBIR A ESCADA · falta você ver",
+   "agenda": "2026-12-20T19:00"
   },
   {
    "secao": "prontos",
@@ -2379,6 +2380,18 @@
    "origem": "agenda",
    "id": "plantao-p09",
    "img": "img/cal-plantao-p09.jpg"
+  },
+  {
+   "quando": "2026-12-20T19:00",
+   "conta": "lucas",
+   "serie": "ULTIMA",
+   "parte": "P2",
+   "titulo": "O Desabamento",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "ultima-p02",
+   "img": "img/cal-ultima-p02.jpg"
   },
   {
    "quando": "2026-12-21T17:00",

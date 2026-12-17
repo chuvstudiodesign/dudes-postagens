@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:52 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- ÚLTIMA SESSÃO P2: criado → prontos
+- ÚLTIMA SESSÃO P2: agenda '' → '2026-12-20T19:00'
+
 ## 2026-12-17 12:50 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
