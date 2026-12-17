@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:05 · Claude
+DESAPARECIDO P3 → renderizando: DOUBLE CHECK antes: 11 bugs corrigidos; render final da P3 (1080×1920, 80 s)
+
+- DESAPARECIDO P3: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-17 12:05 · Lucas
 A CADEIRA P1 → renderizando: v3: pernas fora da cadeira, Mara nova, pontas dos dedos
 
