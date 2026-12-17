@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T12:30",
+ "atualizado": "2026-12-17T12:31",
  "itens": [
   {
    "secao": "criado",
@@ -60,13 +60,13 @@
    "serie": "GRAVIDADE ZERO",
    "parte": "P3",
    "titulo": "A BORDA",
-   "estado": "roteiro",
+   "estado": "vozes",
    "img": "img/gravidade-p3.jpg",
    "cor": "#46C4FF",
    "nota": "A BORDA pronta. DOUBLE CHECK: 498 quadros, 3 bugs corrigidos, 0 pendentes",
    "video": "/Volumes/PortableSSD/Animation/parque/out/gravidade-p3-borda-leve.mp4",
-   "fazendo": "A BORDA v2: começo novo (0–25 s): Juca escapa, a torre pisca, a corda",
-   "desde": "2026-12-17T12:27"
+   "fazendo": "A BORDA v2: 6 falas novas do começo (Gemini R$ 0,68 antes)",
+   "desde": "2026-12-17T12:31"
   },
   {
    "secao": "criado",

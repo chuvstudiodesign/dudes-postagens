@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:31 · Claude
+GRAVIDADE ZERO P3 → vozes: A BORDA v2: 6 falas novas do começo (Gemini R$ 0,68 antes)
+
+- GRAVIDADE ZERO P3: estado 'roteiro' → 'vozes'
+
 ## 2026-12-17 12:30 · Claude
 DESAPARECIDO P4 → renderizando: P4 Diesel: render final 80 s (DOUBLE CHECK pré ok)
 
