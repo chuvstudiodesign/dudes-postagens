@@ -2,6 +2,20 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:07 · Agendador do Mac
+PONTO CEGO P5 postado no @duardo.odu (agendador)
+
+- saiu: PONTO CEGO P4 [duardo] (estava em postadas)
+- PONTO CEGO P5 [duardo]: prontos → postadas
+- PONTO CEGO P5 [duardo]: agenda '2026-12-17T12:00' → ''
+- PONTO CEGO P5 [duardo]: postado '' → '2026-12-17'
+- PONTO CEGO P5 [duardo]: nota 'FINAL da temporada, aprovado (16/12) · AGENDADO pela API no @duardo.odu 18/12 12h · Play 11h · VOCÊ VENCEU + TEMPORADA 2?' → 'No Instagram 17/12 12:07 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhDdf_BqNEX/)'
+- PONTO CEGO P5 [duardo]: episódio EP01 entrou na lista
+- PONTO CEGO P5 [duardo]: episódio EP02 entrou na lista
+- PONTO CEGO P5 [duardo]: episódio EP03 entrou na lista
+- PONTO CEGO P5 [duardo]: episódio P4 entrou na lista
+- PONTO CEGO P5 [duardo]: episódio P5 entrou na lista
+
 ## 2026-12-17 12:05 · Claude
 DESAPARECIDO P3 → renderizando: DOUBLE CHECK antes: 11 bugs corrigidos; render final da P3 (1080×1920, 80 s)
 

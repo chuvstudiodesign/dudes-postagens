@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T12:05",
+ "atualizado": "2026-12-17T12:07",
  "itens": [
   {
    "secao": "criado",
@@ -1285,15 +1285,15 @@
   {
    "secao": "postadas",
    "serie": "PONTO CEGO",
-   "parte": "P4",
-   "titulo": "O Mural",
+   "parte": "P5",
+   "titulo": "KM 417",
    "cor": "#FFC21A",
-   "img": "img/pontocego-ep04-capa.jpg",
+   "img": "img/pontocego-ep05-capa.jpg",
    "estado": "postado",
-   "video": "/Volumes/PortableSSD/Animation/caminhao/out/ponto-cego-ep04-o-mural-v2.mp4",
-   "nota": "No Instagram 16/12 19:03 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhBoTiDTgjH/)",
+   "video": "/Volumes/PortableSSD/Animation/caminhao/out/ponto-cego-ep05-km-417.mp4",
+   "nota": "No Instagram 17/12 12:07 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhDdf_BqNEX/)",
    "conta": "duardo",
-   "postado": "2026-12-16",
+   "postado": "2026-12-17",
    "eps": [
     {
      "parte": "EP01",
@@ -1322,21 +1322,15 @@
      "insta": true,
      "dudes": true,
      "video": "/Volumes/PortableSSD/Animation/caminhao/out/ponto-cego-ep04-o-mural-v2.mp4"
+    },
+    {
+     "parte": "P5",
+     "titulo": "KM 417",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/caminhao/out/ponto-cego-ep05-km-417.mp4"
     }
    ]
-  },
-  {
-   "secao": "prontos",
-   "serie": "PONTO CEGO",
-   "parte": "P5",
-   "titulo": "KM 417",
-   "cor": "#FFC21A",
-   "img": "img/pontocego-ep05-capa.jpg",
-   "estado": "pronto",
-   "video": "/Volumes/PortableSSD/Animation/caminhao/out/ponto-cego-ep05-km-417.mp4",
-   "nota": "FINAL da temporada, aprovado (16/12) · AGENDADO pela API no @duardo.odu 18/12 12h · Play 11h · VOCÊ VENCEU + TEMPORADA 2?",
-   "agenda": "2026-12-17T12:00",
-   "conta": "duardo"
   },
   {
    "secao": "prontos",
@@ -1738,7 +1732,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",
