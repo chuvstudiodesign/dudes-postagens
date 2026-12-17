@@ -2,6 +2,22 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 20:06 · Lucas (Claude)
+JESUS: capas sem PARTE e legenda sem número nos 6 agendados
+
+- JESUS P7 [lucas]: nota 'AGENDADO pela API no @lucas.inmotions: hoje 17/12 às 21h (Play 20h)' → 'AGENDADO pela API no @lucas.inmotions: hoje 17/12 às 21h (Play 20h) · capa sem PARTE e legenda sem número (17/12)'
+- JESUS P7 [lucas]: img 'img/jesus-p07-a-mala.jpg' → 'img/jesus-p07-a-mala-semparte.jpg'
+- JESUS P4 [duardo]: nota 'Aprovado 17/12 · AGENDADO pela API no @duardo.odu: hoje 17/12 às 21h (Play 20h)' → 'Aprovado 17/12 · AGENDADO pela API no @duardo.odu: hoje 17/12 às 21h (Play 20h) · capa sem PARTE e legenda sem número (17/12)'
+- JESUS P4 [duardo]: img 'img/jesus-p04-carro-velho.jpg' → 'img/jesus-p04-carro-velho-semparte.jpg'
+- JESUS P6 [duardo]: nota 'Aprovado 17/12 · AGENDADO pela API no @duardo.odu: 18/12 às 14h (Play 13h)' → 'Aprovado 17/12 · AGENDADO pela API no @duardo.odu: 18/12 às 14h (Play 13h) · capa sem PARTE e legenda sem número (17/12)'
+- JESUS P6 [duardo]: img 'img/jesus-p06-a-sala.jpg' → 'img/jesus-p06-a-sala-semparte.jpg'
+- JESUS P3 [lucas]: nota 'Aprovado 17/12 · AGENDADO pela API no @lucas.inmotions: 18/12 às 14h (Play 13h)' → 'Aprovado 17/12 · AGENDADO pela API no @lucas.inmotions: 18/12 às 14h (Play 13h) · capa sem PARTE e legenda sem número (17/12)'
+- JESUS P3 [lucas]: img 'img/jesus-p03-a-conta.jpg' → 'img/jesus-p03-a-conta-semparte.jpg'
+- JESUS P8 [duardo]: nota 'Aprovado 17/12 · AGENDADO pela API no @duardo.odu: 18/12 às 21h (Play 20h)' → 'Aprovado 17/12 · AGENDADO pela API no @duardo.odu: 18/12 às 21h (Play 20h) · capa sem PARTE e legenda sem número (17/12)'
+- JESUS P8 [duardo]: img 'img/jesus-p08-a-trilha.jpg' → 'img/jesus-p08-a-trilha-semparte.jpg'
+- JESUS P11 [duardo]: nota 'Aprovado 17/12 · AGENDADO pela API no @duardo.odu: 19/12 às 12h (Play 11h)' → 'Aprovado 17/12 · AGENDADO pela API no @duardo.odu: 19/12 às 12h (Play 11h) · capa sem PARTE e legenda sem número (17/12)'
+- JESUS P11 [duardo]: img 'img/jesus-p11-fornada-nova-v2.jpg' → 'img/jesus-p11-fornada-nova-semparte.jpg'
+
 ## 2026-12-17 20:04 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
