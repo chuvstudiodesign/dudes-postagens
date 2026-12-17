@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 20:51 · Lucas
+COPO CERTO P1 → renderizando: prévia 1080×1920 25 fps
+
+- COPO CERTO P1: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-17 20:49 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
