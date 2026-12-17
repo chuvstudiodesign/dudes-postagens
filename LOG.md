@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 20:20 · Lucas (Claude)
+NÃO DESÇA: responsável Lucas, sem conta definida
+
+- responsaveis NÃO DESÇA: None → Lucas
+
 ## 2026-12-17 20:19 · Lucas (Claude)
 A GINCANA vai para o @duardo.odu
 
