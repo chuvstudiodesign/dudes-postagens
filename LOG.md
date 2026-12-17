@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 00:58 · Matheus (Claude)
+FLORESTA P1 A Caverna V5.2 pronta (sem agenda, segue em análise)
+
+- FLORESTA P1: estado 'analise' → 'pronto'
+- FLORESTA P1: nota 'V5 "A Caverna" pronta (16/12): roteiro novo pedido pelo CEO · escolha ENTRAR NA CAVERNA × CONFIAR NO HOMEM · PC do Matheus: passos/out/floresta-ep01-a-caverna-instagram.mp4' → 'V5.2 "A Caverna" PRONTA (17/12), sem agenda (fica em análise até marcar dia e hora) · fim: morcegos na boca da caverna · escolha A ENTRAR NA CAVERNA × B CONTINUAR PROCURANDO NA FLORESTA · PC do Matheus: passos/out/floresta-ep01-a-caverna-v5.2-instagram.mp4'
+
 ## 2026-12-16 19:03 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 

@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-16T19:03",
+ "atualizado": "2026-12-17T00:58",
  "itens": [
   {
    "secao": "criado",
@@ -261,10 +261,10 @@
    "serie": "FLORESTA",
    "parte": "P1",
    "titulo": "A Caverna",
-   "estado": "analise",
+   "estado": "pronto",
    "img": "img/floresta-p1-a-caverna.jpg",
    "cor": "#FFA31A",
-   "nota": "V5 \"A Caverna\" pronta (16/12): roteiro novo pedido pelo CEO · escolha ENTRAR NA CAVERNA × CONFIAR NO HOMEM · PC do Matheus: passos/out/floresta-ep01-a-caverna-instagram.mp4"
+   "nota": "V5.2 \"A Caverna\" PRONTA (17/12), sem agenda (fica em análise até marcar dia e hora) · fim: morcegos na boca da caverna · escolha A ENTRAR NA CAVERNA × B CONTINUAR PROCURANDO NA FLORESTA · PC do Matheus: passos/out/floresta-ep01-a-caverna-v5.2-instagram.mp4"
   },
   {
    "secao": "criado",
@@ -1675,7 +1675,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Matheus (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
