@@ -381,7 +381,7 @@ function montar(d) {
     `<button type="button" data-conta="${c}" aria-pressed="${c === CONTA}">${n}<b>${todosItens.filter(x => daConta(x, c)).length}</b></button>`).join("");
   document.getElementById("data").innerHTML = `${svg("relogio", 13)}<a href="LOG.md" target="_blank" rel="noopener" style="color:inherit">Atualizado ${esc((d.atualizado || "").replace("T", " "))}${d.atualizado_por ? " · " + esc(d.atualizado_por) : ""}</a>`;
   document.getElementById("abas").innerHTML = SECOES.map((s, i) =>
-    `<a href="#${s.id}"${i === 0 ? ' class="ativa"' : ""}><i class="nst">${s.n}</i><span class="lg">${s.nome}</span><span class="ct">${s.curto}</span><b>${itens.filter(x => x.secao === s.id).length}</b></a>`).join("");
+    `<a href="#${s.id}"${i === 0 ? ' class="ativa"' : ""}><span class="lg">${s.nome}</span><span class="ct">${s.curto}</span><b>${itens.filter(x => x.secao === s.id).length}</b></a>`).join("");
   document.getElementById("main").innerHTML = SECOES.map(s => {
     const lista = itens.filter(x => x.secao === s.id);
     if (s.id === "prontos") lista.sort((a, b) => (a.agenda || "9999").localeCompare(b.agenda || "9999"));

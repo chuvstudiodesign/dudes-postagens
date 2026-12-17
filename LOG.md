@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 01:08 · Matheus (Claude)
+Abas do topo sem o número da etapa (só nome + total de peças)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-17 01:06 · Matheus (Claude)
 PC do Matheus: A ÚLTIMA NOITE QUENTE P3 'Sala 4' em produção (roteiro pronto); ROCINHA P4 em V2
 
