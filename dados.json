@@ -1602,7 +1602,9 @@
   "O ÚLTIMO ANDAR": "Matheus",
   "MARÉ ZERO": "Matheus",
   "RAIZ": "Lucas",
-  "NÃO PARA": "Lucas"
+  "NÃO PARA": "Lucas",
+  "A CADEIRA": "Lucas",
+  "TINTA VIVA": "Lucas"
  },
  "contas": {
   "MIGALHA": [
@@ -1725,9 +1727,15 @@
   ],
   "NÃO PARA": [
    "duardo"
+  ],
+  "A CADEIRA": [
+   "duardo"
+  ],
+  "TINTA VIVA": [
+   "duardo"
   ]
  },
- "atualizado_por": "Lucas",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",

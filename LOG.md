@@ -2,6 +2,14 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 11:48 · Lucas (Claude)
+A CADEIRA e TINTA VIVA: do Lucas, no @duardo.odu
+
+- contas A CADEIRA: None → ['duardo']
+- contas TINTA VIVA: None → ['duardo']
+- responsaveis A CADEIRA: None → Lucas
+- responsaveis TINTA VIVA: None → Lucas
+
 ## 2026-12-17 11:48 · Lucas
 A CADEIRA P1 → renderizando: v2: pescoço flexível e ombros colados
 
