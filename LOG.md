@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:37 · Lucas (Claude)
+@lucas: MIGALHA P6 17/12 19h, BATATINHA P4 18/12 19h, BATATINHA P5 19/12 17h, PLANTÃO P8 20/12 12h
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-17 12:37 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
