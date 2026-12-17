@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-17 12:40 · Claude
+DESAPARECIDO P5 → doublecheck: P5 6H12: DOUBLE CHECK pré-render
+
+- DESAPARECIDO P5: estado 'som' → 'doublecheck'
+
+## 2026-12-17 12:40 · Claude
 GRAVIDADE ZERO P3 → doublecheck: v2: double check antes do render
 
 - GRAVIDADE ZERO P3: estado 'som' → 'doublecheck'
