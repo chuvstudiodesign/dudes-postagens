@@ -3,6 +3,12 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-17 12:37 · Claude
+DESAPARECIDO P4 → esperando: P4 Diesel pronta: vídeo leve + capa (não agendada)
+
+- DESAPARECIDO P4: titulo '' → 'Diesel'
+- DESAPARECIDO P4: estado 'capa' → 'esperando'
+
+## 2026-12-17 12:37 · Claude
 AS REGRAS P1 → roteiro: mapeando o reel e escrevendo o roteiro PT-BR
 
 - novo: AS REGRAS P1 em criado
