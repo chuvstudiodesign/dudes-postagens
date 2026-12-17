@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 11:50 · Claude
+GRAVIDADE ZERO P3 → criado: A BORDA pronta. DOUBLE CHECK: 498 quadros, 3 bugs corrigidos, 0 pendentes
+
+- GRAVIDADE ZERO P3: titulo 'O CINTO' → 'A BORDA'
+- GRAVIDADE ZERO P3: estado 'capa' → 'criado'
+- GRAVIDADE ZERO P3: nota 'P3 v2 O CINTO: miolo novo (carro em quadro, faíscas, bicicleta, carrinho de pipoca, banco), Juca fora da caixa; DOUBLE CHECK 354 quadros, 9 bugs corrigidos, 0 pendentes' → 'A BORDA pronta. DOUBLE CHECK: 498 quadros, 3 bugs corrigidos, 0 pendentes'
+
 ## 2026-12-17 11:49 · Claude
 CABANA P5 → codigo: cena, elenco, barco, van e som prontos; DOUBLE CHECK
 
