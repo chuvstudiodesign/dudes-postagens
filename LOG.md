@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:36 · Lucas
+TINTA VIVA P1 → criado
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-17 12:34 · Lucas (Claude)
 Painel arrumado: capas novas (CABANA P3/P4/P5, ÚLTIMA SESSÃO P2, TINTA VIVA P1 v2, GRAVIDADE P3, DESAPARECIDO P3), vídeos mais novos e estados certos
 
