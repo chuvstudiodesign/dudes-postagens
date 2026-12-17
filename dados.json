@@ -1701,9 +1701,9 @@
    "titulo": "",
    "cor": "#EE1844",
    "img": "",
-   "estado": "renderizando",
-   "fazendo": "render v2 (celular na mão, casal e pai visíveis)",
-   "desde": "2026-12-17T20:46"
+   "estado": "doublecheck",
+   "fazendo": "double check pós-render v2",
+   "desde": "2026-12-17T20:51"
   },
   {
    "serie": "JESUS",
@@ -1979,7 +1979,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",

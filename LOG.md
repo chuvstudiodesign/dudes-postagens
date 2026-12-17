@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 20:51 · Claude
+NÃO DESÇA P1 → doublecheck: double check pós-render v2
+
+- NÃO DESÇA P1: estado 'renderizando' → 'doublecheck'
+
 ## 2026-12-17 20:51 · Lucas
 COPO CERTO P1 → renderizando: prévia 1080×1920 25 fps
 
