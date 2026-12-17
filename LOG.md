@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 20:44 · Lucas
+COPO CERTO P1 → som: sons CC0 mixados (copos, balão, sala, música leve)
+
+- COPO CERTO P1: estado 'codigo' → 'som'
+
 ## 2026-12-17 20:42 · Claude
 NÃO DESÇA P1 → doublecheck: double check pós-render
 
