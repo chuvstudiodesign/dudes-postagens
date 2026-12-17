@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 11:56 · Lucas (Claude)
+GRAVIDADE P4/P5: tira o vídeo antigo reprovado dos cartões (roteiro novo ainda sem render)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-17 11:55 · Claude
 CABANA P5 → renderizando: DOUBLE CHECK pré: 114 quadros + numérico, 6 bugs corrigidos; render final
 
