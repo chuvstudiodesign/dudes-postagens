@@ -2,6 +2,26 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 19:44 · Lucas (Claude)
+JESUS P1–P8 de análise para criado (em revisão)
+
+- JESUS P6 [duardo]: analise → criado
+- JESUS P6 [duardo]: nota 'Pronto, revisar · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p06-a-sala.jpg' → 'Pronto, em revisão · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p06-a-sala.jpg'
+- JESUS P3 [lucas]: analise → criado
+- JESUS P3 [lucas]: nota 'Pronto, revisar · @lucas.inmotions · capa: capas/padrao-novo/finais/jesus/jesus-p03-a-conta.jpg' → 'Pronto, em revisão · @lucas.inmotions · capa: capas/padrao-novo/finais/jesus/jesus-p03-a-conta.jpg'
+- JESUS P2 [duardo]: analise → criado
+- JESUS P2 [duardo]: nota 'Pronto, revisar · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p02-o-onibus.jpg' → 'Pronto, em revisão · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p02-o-onibus.jpg'
+- JESUS P1 [lucas]: analise → criado
+- JESUS P1 [lucas]: nota 'Pronto, revisar · @lucas.inmotions · capa: capas/padrao-novo/finais/jesus/jesus-p01-o-elevador.jpg' → 'Pronto, em revisão · @lucas.inmotions · capa: capas/padrao-novo/finais/jesus/jesus-p01-o-elevador.jpg'
+- JESUS P5 [lucas]: analise → criado
+- JESUS P5 [lucas]: nota 'Pronto, revisar · @lucas.inmotions · capa: capas/padrao-novo/finais/jesus/jesus-p05-a-mancha.jpg' → 'Pronto, em revisão · @lucas.inmotions · capa: capas/padrao-novo/finais/jesus/jesus-p05-a-mancha.jpg'
+- JESUS P4 [duardo]: analise → criado
+- JESUS P4 [duardo]: nota 'Pronto, revisar · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p04-carro-velho.jpg' → 'Pronto, em revisão · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p04-carro-velho.jpg'
+- JESUS P7 [lucas]: analise → criado
+- JESUS P7 [lucas]: nota 'Pronto, revisar · @lucas.inmotions · capa: capas/padrao-novo/finais/jesus/jesus-p07-a-mala.jpg' → 'Pronto, em revisão · @lucas.inmotions · capa: capas/padrao-novo/finais/jesus/jesus-p07-a-mala.jpg'
+- JESUS P8 [duardo]: analise → criado
+- JESUS P8 [duardo]: nota 'Pronto, revisar · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p08-a-trilha.jpg' → 'Pronto, em revisão · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p08-a-trilha.jpg'
+
 ## 2026-12-17 19:43 · Lucas (Claude)
 JESUS P1–P8 em análise: ímpares no @lucas.inmotions, pares no @duardo.odu
 
