@@ -2,6 +2,33 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:34 · Lucas (Claude)
+Painel arrumado: capas novas (CABANA P3/P4/P5, ÚLTIMA SESSÃO P2, TINTA VIVA P1 v2, GRAVIDADE P3, DESAPARECIDO P3), vídeos mais novos e estados certos
+
+- TINTA VIVA P1: estado 'renderizando' → 'criado'
+- TINTA VIVA P1: nota '' → 'v2 pronta 17/12 · 90 s · PULAR NA PAREDE × DESCER NA TIROLESA · falta você ver'
+- TINTA VIVA P1: img 'img/tintaviva-p01-capa.jpg' → 'img/tintaviva-p01-capa-v2.jpg'
+- ÚLTIMA SESSÃO P2: estado 'analise' → 'criado'
+- ÚLTIMA SESSÃO P2: nota 'v3 recriada 16/12: catástrofe contínua; ENTRAR NA PORTA × SUBIR A ESCADA; esperando ok do CEO' → 'v3 "O Desabamento" pronta 16/12 · ENTRAR NA PORTA × SUBIR A ESCADA · falta você ver'
+- ÚLTIMA SESSÃO P2: img 'img/ultima-capa.jpg' → 'img/ultima-p2-capa.jpg'
+- CABANA P3: titulo 'Pela janela' → 'A Janela'
+- CABANA P3: nota 'v2 pronta: mata em camadas + bicho novo longe (sem agendar)' → 'v2 pronta (mata em camadas + o Esguio longe) · falta você ver'
+- CABANA P3: img '' → 'img/cabana-p3-capa.jpg'
+- GRAVIDADE ZERO P3: estado 'vozes' → 'criado'
+- GRAVIDADE ZERO P3: nota 'A BORDA pronta. DOUBLE CHECK: 498 quadros, 3 bugs corrigidos, 0 pendentes' → 'v1 pronta (falta você ver) · v2 com começo novo em produção'
+- GRAVIDADE ZERO P3: img 'img/gravidade-p3.jpg' → 'img/gravidade-p3-borda.jpg'
+- CABANA P4: titulo '' → 'O Lago'
+- CABANA P4: estado 'vozes' → 'criado'
+- CABANA P4: nota '' → 'pronta 17/12 · 50 s · ENTRAR NO BARCO × CORRER PELA MARGEM · falta você ver'
+- CABANA P4: img '' → 'img/cabana-p4-capa.jpg'
+- DESAPARECIDO P3: estado 'esperando' → 'criado'
+- DESAPARECIDO P3: nota '' → 'pronta 17/12 · 80 s · SAIR AGORA × FICAR NO ESCURO · falta você ver'
+- DESAPARECIDO P3: img 'img/play-posto.jpg' → 'img/desaparecido-p3-capa.jpg'
+- CABANA P5: titulo '' → 'A Outra Margem'
+- CABANA P5: estado 'vozes' → 'criado'
+- CABANA P5: nota '' → 'FINAL da série · pronta 17/12 · 57 s · VOCÊ VENCEU + TEMPORADA 2? · falta você ver'
+- CABANA P5: img 'img/cabana-p2.jpg' → 'img/cabana-p5-capa.jpg'
+
 ## 2026-12-17 12:32 · Lucas
 TINTA VIVA P1 → renderizando: V3: passos, Mancha em volta, fala nova, final com a tirolesa
 
