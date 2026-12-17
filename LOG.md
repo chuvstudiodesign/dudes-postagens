@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 20:45 · Lucas
+COPO CERTO P1 → doublecheck: folhas de quadros antes do render
+
+- COPO CERTO P1: estado 'som' → 'doublecheck'
+
 ## 2026-12-17 20:44 · Lucas
 COPO CERTO P1 → som: sons CC0 mixados (copos, balão, sala, música leve)
 
