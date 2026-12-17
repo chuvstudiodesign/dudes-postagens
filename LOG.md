@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-17 13:19 · Claude
+AS REGRAS P1 → doublecheck: DOUBLE CHECK por quadros antes do render
+
+- AS REGRAS P1: estado 'som' → 'doublecheck'
+
+## 2026-12-17 13:19 · Claude
 AS REGRAS P1 → som: SFX reais CC0 em 360° + vozes mixadas
 
 - AS REGRAS P1: estado 'codigo' → 'som'

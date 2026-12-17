@@ -1585,8 +1585,8 @@
    "titulo": "Regra Um",
    "cor": "#EE1844",
    "img": "",
-   "estado": "som",
-   "fazendo": "SFX reais CC0 em 360° + vozes mixadas",
+   "estado": "doublecheck",
+   "fazendo": "DOUBLE CHECK por quadros antes do render",
    "desde": "2026-12-17T13:19"
   },
   {
