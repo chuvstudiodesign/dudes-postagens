@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T01:02",
+ "atualizado": "2026-12-17T01:06",
  "itens": [
   {
    "secao": "criado",
@@ -104,6 +104,16 @@
    "video": "/Volumes/PortableSSD/Animation/novas-drive/ultima-noite-quente/drive-1612/ep02.mp4"
   },
   {
+   "secao": "criado",
+   "serie": "A ÚLTIMA NOITE QUENTE",
+   "parte": "P3",
+   "titulo": "Sala 4",
+   "estado": "producao",
+   "cor": "#6ED6F0",
+   "nota": "Ep03 em produção no PC do Matheus (17/12): roteiro pronto, continua da escolha AJUDAR NO CINEMA do Ep02 · sem vídeo e sem capa ainda",
+   "conta": "duardo"
+  },
+  {
    "secao": "postadas",
    "serie": "A NÉVOA",
    "parte": "P4",
@@ -193,7 +203,7 @@
    "img": "img/rocinha-p4-capa.jpg",
    "cor": "#FF6B2C",
    "conta": "duardo",
-   "nota": "V1 pronta (16/12, 102 s) · escolha PEGAR A PIPA × PUXAR A VÓ · ajustes no cenário (Niemeyer e morros) em andamento (17/12) · PC do Matheus: rocinha/out/rocinha-ep04-vidigal-INSTAGRAM.mp4 + rocinha-ep04-vidigal-capa.jpg"
+   "nota": "V1 pronta (16/12, 102 s) · escolha PEGAR A PIPA × PUXAR A VÓ · V2 em produção (17/12): roteiro v2 e cenário (Niemeyer e morros) refeitos · PC do Matheus: rocinha/out/rocinha-ep04-vidigal-INSTAGRAM.mp4 + rocinha-ep04-vidigal-capa.jpg"
   },
   {
    "secao": "analise",

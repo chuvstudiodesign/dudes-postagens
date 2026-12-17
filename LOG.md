@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 01:06 · Matheus (Claude)
+PC do Matheus: A ÚLTIMA NOITE QUENTE P3 'Sala 4' em produção (roteiro pronto); ROCINHA P4 em V2
+
+- novo: A ÚLTIMA NOITE QUENTE P3 [duardo] em criado
+- ROCINHA P4 [duardo]: nota 'V1 pronta (16/12, 102 s) · escolha PEGAR A PIPA × PUXAR A VÓ · ajustes no cenário (Niemeyer e morros) em andamento (17/12) · PC do Matheus: rocinha/out/rocinha-ep04-vidigal-INSTAGRAM.mp4 + rocinha-ep04-vidigal-capa.jpg' → 'V1 pronta (16/12, 102 s) · escolha PEGAR A PIPA × PUXAR A VÓ · V2 em produção (17/12): roteiro v2 e cenário (Niemeyer e morros) refeitos · PC do Matheus: rocinha/out/rocinha-ep04-vidigal-INSTAGRAM.mp4 + rocinha-ep04-vidigal-capa.jpg'
+
 ## 2026-12-17 01:02 · Matheus (Claude)
 PC do Matheus: ROCINHA P4 V1 pronta (ajustes em andamento); BLACKOUT P2 V3 para revisar; CERCADOS P2 e NATAL SOMBRIO P2 em V2 (produção); série nova ESTAGIÁRIO P3 em produção
 
