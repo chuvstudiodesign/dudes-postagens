@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-17 12:21 · Claude
+CABANA P5 → vozes: v2: roteiro novo (holofotes, van, estrada) + vozes
+
+- CABANA P5: estado 'esperando' → 'vozes'
+
+## 2026-12-17 12:21 · Claude
 CABANA P4 → vozes: v2: vozes novas prontas (Gemini R$ 0,68)
 
 - CABANA P4: estado 'roteiro' → 'vozes'

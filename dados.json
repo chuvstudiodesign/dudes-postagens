@@ -1557,9 +1557,9 @@
    "titulo": "",
    "cor": "#C98A4B",
    "img": "img/cabana-p2.jpg",
-   "estado": "esperando",
-   "fazendo": "P5 FINAL entregue: DOUBLE CHECK 114+57 quadros, 6 bugs corrigidos, 0 pendentes; leve 10,9 MB",
-   "desde": "2026-12-17T11:58"
+   "estado": "vozes",
+   "fazendo": "v2: roteiro novo (holofotes, van, estrada) + vozes",
+   "desde": "2026-12-17T12:21"
   },
   {
    "secao": "criado",
