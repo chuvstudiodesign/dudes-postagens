@@ -2,6 +2,15 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 19:55 · Lucas (Claude)
+JESUS conferido no Instagram: postados @lucas P1+P2, @duardo P1+P5; P3 A CONTA não saiu, volta para análise
+
+- novo: JESUS P5 [duardo] em postadas
+- novo: JESUS P2 [lucas] em postadas
+- novo: JESUS P3 [lucas] em analise
+- saiu: JESUS P2 [duardo] (estava em analise)
+- saiu: JESUS P5 [lucas] (estava em postadas)
+
 ## 2026-12-17 19:54 · Lucas (Claude)
 JESUS P1/P3/P5 postados (+Play), P7 A MALA agendada hoje 21h no @lucas; calendário com 5 horários (12/14/17/19/21)
 

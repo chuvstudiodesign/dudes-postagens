@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T19:54",
+ "atualizado": "2026-12-17T19:55",
  "itens": [
   {
    "secao": "criado",
@@ -1703,18 +1703,6 @@
   },
   {
    "serie": "JESUS",
-   "parte": "P2",
-   "cor": "#EE1844",
-   "secao": "analise",
-   "estado": "analise",
-   "titulo": "O ÔNIBUS",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-02/out/video-excecao-02-v2.mp4",
-   "img": "img/jesus-p02-o-onibus.jpg",
-   "conta": "duardo",
-   "nota": "Pronto, em revisão · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p02-o-onibus.jpg"
-  },
-  {
-   "serie": "JESUS",
    "parte": "P4",
    "cor": "#EE1844",
    "secao": "analise",
@@ -1727,32 +1715,6 @@
   },
   {
    "serie": "JESUS",
-   "parte": "P5",
-   "cor": "#EE1844",
-   "secao": "postadas",
-   "estado": "postado",
-   "titulo": "A MANCHA",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-05/out/video-excecao-05.mp4",
-   "img": "img/jesus-p05-a-mancha.jpg",
-   "conta": "lucas",
-   "nota": "Já postados no @lucas.inmotions: P1 O ELEVADOR, P3 A CONTA, P5 A MANCHA · Play 17/12",
-   "eps": [
-    {
-     "parte": "P1",
-     "titulo": "O ELEVADOR"
-    },
-    {
-     "parte": "P3",
-     "titulo": "A CONTA"
-    },
-    {
-     "parte": "P5",
-     "titulo": "A MANCHA"
-    }
-   ]
-  },
-  {
-   "serie": "JESUS",
    "parte": "P6",
    "cor": "#EE1844",
    "secao": "analise",
@@ -1762,6 +1724,64 @@
    "img": "img/jesus-p06-a-sala.jpg",
    "conta": "duardo",
    "nota": "Pronto, em revisão · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p06-a-sala.jpg"
+  },
+  {
+   "serie": "JESUS",
+   "cor": "#EE1844",
+   "secao": "postadas",
+   "estado": "postado",
+   "parte": "P2",
+   "titulo": "O ÔNIBUS",
+   "conta": "lucas",
+   "img": "img/jesus-p02-o-onibus.jpg",
+   "video": "/Volumes/PortableSSD/Animation/excecao/video-02/out/video-excecao-02-v2.mp4",
+   "postado": "2026-11-22",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "O ELEVADOR"
+    },
+    {
+     "parte": "P2",
+     "titulo": "O ÔNIBUS"
+    }
+   ],
+   "nota": "Conferido no Instagram 17/12: @lucas.inmotions postou P1 O ELEVADOR (20/11) e P2 O ÔNIBUS (22/11)"
+  },
+  {
+   "serie": "JESUS",
+   "cor": "#EE1844",
+   "secao": "postadas",
+   "estado": "postado",
+   "parte": "P5",
+   "titulo": "A MANCHA",
+   "conta": "duardo",
+   "img": "img/jesus-p05-a-mancha.jpg",
+   "video": "/Volumes/PortableSSD/Animation/excecao/video-05/out/video-excecao-05.mp4",
+   "postado": "2026-11-24",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "O ELEVADOR"
+    },
+    {
+     "parte": "P5",
+     "titulo": "A MANCHA"
+    }
+   ],
+   "nota": "Conferido no Instagram 17/12: @duardo.odu postou P1 O ELEVADOR (21/11) e P5 A MANCHA (24/11)"
+  },
+  {
+   "serie": "JESUS",
+   "cor": "#EE1844",
+   "parte": "P3",
+   "titulo": "A CONTA",
+   "conta": "lucas",
+   "secao": "analise",
+   "estado": "analise",
+   "img": "img/jesus-p03-a-conta.jpg",
+   "video": "/Volumes/PortableSSD/Animation/excecao/video-03/out/video-excecao-03.mp4",
+   "nota": "Não postado ainda (conferido no Instagram 17/12) · @lucas.inmotions"
   }
  ],
  "responsaveis": {
