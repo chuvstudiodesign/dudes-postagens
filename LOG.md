@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 11:14 · Claude
+DESAPARECIDO P3 → vozes: Gerando vozes P3–P5 (gasto Gemini R$ 0,68)
+
+- DESAPARECIDO P3: estado 'roteiro' → 'vozes'
+
 ## 2026-12-17 11:12 · Lucas
 A CADEIRA P1 → criado
 
