@@ -2,6 +2,18 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 20:58 · Agendador do Mac
+JESUS P7 postado no @lucas.inmotions (agendador)
+
+- saiu: JESUS P2 [lucas] (estava em postadas)
+- JESUS P7 [lucas]: prontos → postadas
+- JESUS P7 [lucas]: agenda '2026-12-17T21:00' → ''
+- JESUS P7 [lucas]: postado '' → '2026-12-17'
+- JESUS P7 [lucas]: nota 'AGENDADO pela API no @lucas.inmotions: hoje 17/12 às 21h (Play 20h) · capa sem PARTE e legenda sem número (17/12)' → 'No Instagram 17/12 20:58 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhEaSlyv2NN/)'
+- JESUS P7 [lucas]: episódio P1 entrou na lista
+- JESUS P7 [lucas]: episódio P2 entrou na lista
+- JESUS P7 [lucas]: episódio P7 entrou na lista
+
 ## 2026-12-17 20:58 · Lucas
 COPO CERTO P1 → renderizando: final 1080×1920 com música nova de suspense
 

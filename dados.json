@@ -1610,17 +1610,34 @@
    "video": "/Volumes/PortableSSD/Animation/posto/out/desaparecido-ep05-6h12-leve.mp4"
   },
   {
-   "secao": "prontos",
+   "secao": "postadas",
    "serie": "JESUS",
    "parte": "P7",
    "titulo": "A MALA",
    "cor": "#EE1844",
    "img": "img/jesus-p07-a-mala-semparte.jpg",
-   "estado": "pronto",
+   "estado": "postado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-08/out/jesus-p07-a-mala.mp4",
    "conta": "lucas",
-   "nota": "AGENDADO pela API no @lucas.inmotions: hoje 17/12 às 21h (Play 20h) · capa sem PARTE e legenda sem número (17/12)",
-   "agenda": "2026-12-17T21:00"
+   "nota": "No Instagram 17/12 20:58 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhEaSlyv2NN/)",
+   "postado": "2026-12-17",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "O ELEVADOR"
+    },
+    {
+     "parte": "P2",
+     "titulo": "O ÔNIBUS"
+    },
+    {
+     "parte": "P7",
+     "titulo": "A Mala",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/excecao/video-08/out/jesus-p07-a-mala.mp4"
+    }
+   ]
   },
   {
    "secao": "prontos",
@@ -1730,29 +1747,6 @@
    "conta": "duardo",
    "nota": "Aprovado 17/12 · AGENDADO pela API no @duardo.odu: 18/12 às 14h (Play 13h) · capa sem PARTE e legenda sem número (17/12)",
    "agenda": "2026-12-18T14:00"
-  },
-  {
-   "serie": "JESUS",
-   "cor": "#EE1844",
-   "secao": "postadas",
-   "estado": "postado",
-   "parte": "P2",
-   "titulo": "O ÔNIBUS",
-   "conta": "lucas",
-   "img": "img/jesus-p02-o-onibus.jpg",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-02/out/video-excecao-02-v2.mp4",
-   "postado": "2026-11-22",
-   "eps": [
-    {
-     "parte": "P1",
-     "titulo": "O ELEVADOR"
-    },
-    {
-     "parte": "P2",
-     "titulo": "O ÔNIBUS"
-    }
-   ],
-   "nota": "Conferido no Instagram 17/12: @lucas.inmotions postou P1 O ELEVADOR (20/11) e P2 O ÔNIBUS (22/11)"
   },
   {
    "serie": "JESUS",
@@ -1979,7 +1973,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",
