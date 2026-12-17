@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-17 11:49 · Claude
+CABANA P5 → codigo: cena, elenco, barco, van e som prontos; DOUBLE CHECK
+
+- novo: CABANA P5 em criado
+
+## 2026-12-17 11:49 · Claude
 CABANA P4 → esperando: P4 entregue: DOUBLE CHECK 101+101 quadros, 0 pendentes; leve 8,5 MB
 
 - CABANA P4: estado 'doublecheck' → 'esperando'

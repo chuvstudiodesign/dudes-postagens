@@ -1563,6 +1563,17 @@
    "estado": "codigo",
    "fazendo": "Vozes P3–P5 prontas (gasto Gemini R$ 0,68); montando a cena 3D da P3",
    "desde": "2026-12-17T11:30"
+  },
+  {
+   "secao": "criado",
+   "serie": "CABANA",
+   "parte": "P5",
+   "titulo": "",
+   "cor": "#C98A4B",
+   "img": "img/cabana-p2.jpg",
+   "estado": "codigo",
+   "fazendo": "cena, elenco, barco, van e som prontos; DOUBLE CHECK",
+   "desde": "2026-12-17T11:49"
   }
  ],
  "responsaveis": {
