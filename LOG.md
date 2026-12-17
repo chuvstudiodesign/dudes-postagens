@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-17 12:11 · Claude
+DESAPARECIDO P4 → codigo: P4 'Diesel': vozes prontas; montando a cena 3D (bomba 3, carro de 94, caminhão do Dirceu)
+
+- novo: DESAPARECIDO P4 em criado
+
+## 2026-12-17 12:11 · Claude
 DESAPARECIDO P3 → esperando: P3 'A Porta' pronta (80 s, SAIR AGORA × FICAR NO ESCURO); não agendada
 
 - DESAPARECIDO P3: titulo '' → 'A Porta'
