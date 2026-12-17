@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:18 · Claude
+CABANA P4 → roteiro: v2: roteiro novo (CEO: bicho sem lógica, celular, barco 'no fim')
+
+- CABANA P4: estado 'esperando' → 'roteiro'
+
 ## 2026-12-17 12:18 · Lucas
 TINTA VIVA P1 → criado
 
