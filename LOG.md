@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 13:04 · Claude
+GRAVIDADE ZERO P3 → doublecheck: v2: double check depois do render
+
+- GRAVIDADE ZERO P3: estado 'renderizando' → 'doublecheck'
+
 ## 2026-12-17 13:00 · Claude
 AS REGRAS P1 → codigo: câmera, elenco e cena do Ep01
 
