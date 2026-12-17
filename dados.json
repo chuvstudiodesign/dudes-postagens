@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T13:05",
+ "atualizado": "2026-12-17T13:10",
  "itens": [
   {
    "secao": "criado",
@@ -1773,7 +1773,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",
@@ -2382,7 +2382,7 @@
   {
    "quando": "2026-12-20T19:00",
    "conta": "lucas",
-   "serie": "ULTIMA",
+   "serie": "ÚLTIMA SESSÃO",
    "parte": "P2",
    "titulo": "O Desabamento",
    "status": "agendado",
