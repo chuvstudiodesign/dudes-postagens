@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T12:59",
+ "atualizado": "2026-12-17T13:00",
  "itens": [
   {
    "secao": "criado",
@@ -60,13 +60,13 @@
    "serie": "GRAVIDADE ZERO",
    "parte": "P3",
    "titulo": "A BORDA",
-   "estado": "doublecheck",
+   "estado": "som",
    "img": "img/gravidade-p3-borda.jpg",
    "cor": "#46C4FF",
    "nota": "v1 pronta (falta você ver) · v2 com começo novo em produção",
    "video": "/Volumes/PortableSSD/Animation/parque/out/gravidade-p3-borda-leve.mp4",
-   "fazendo": "v2: double check antes do render",
-   "desde": "2026-12-17T12:40"
+   "fazendo": "A BORDA: vozes completas; mixando o som 360°",
+   "desde": "2026-12-17T13:00"
   },
   {
    "secao": "criado",
