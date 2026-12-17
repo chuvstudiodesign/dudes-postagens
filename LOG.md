@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:20 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-17 12:19 · Lucas (Claude)
 A CADEIRA P1 'O Maestro' aprovada e agendada no @lucas.inmotions 17/12 17h (pedido do CEO); PLANTÃO P7–P14 desceram um dia (P7 18/12 … P14 25/12, 17h)
 

@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T12:19",
+ "atualizado": "2026-12-17T12:20",
  "itens": [
   {
    "secao": "criado",
@@ -1743,7 +1743,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",
@@ -2172,14 +2172,14 @@
   {
    "quando": "2026-12-17T17:00",
    "conta": "lucas",
-   "serie": "PLANTÃO",
-   "parte": "P7",
-   "titulo": "A Estrada",
+   "serie": "A CADEIRA",
+   "parte": "P1",
+   "titulo": "O Maestro",
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "plantao-p07",
-   "img": "img/cal-plantao-p07.jpg"
+   "id": "cadeira-p01",
+   "img": "img/cal-cadeira-p01.jpg"
   },
   {
    "quando": "2026-12-17T19:00",
@@ -2233,13 +2233,13 @@
    "quando": "2026-12-18T17:00",
    "conta": "lucas",
    "serie": "PLANTÃO",
-   "parte": "P8",
-   "titulo": "A Barreira",
+   "parte": "P7",
+   "titulo": "A Estrada",
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "plantao-p08",
-   "img": "img/cal-plantao-p08.jpg"
+   "id": "plantao-p07",
+   "img": "img/cal-plantao-p07.jpg"
   },
   {
    "quando": "2026-12-18T19:00",
@@ -2281,13 +2281,13 @@
    "quando": "2026-12-19T17:00",
    "conta": "lucas",
    "serie": "PLANTÃO",
-   "parte": "P9",
-   "titulo": "A Serra",
+   "parte": "P8",
+   "titulo": "A Barreira",
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "plantao-p09",
-   "img": "img/cal-plantao-p09.jpg"
+   "id": "plantao-p08",
+   "img": "img/cal-plantao-p08.jpg"
   },
   {
    "quando": "2026-12-19T19:00",
@@ -2329,6 +2329,18 @@
    "quando": "2026-12-20T17:00",
    "conta": "lucas",
    "serie": "PLANTÃO",
+   "parte": "P9",
+   "titulo": "A Serra",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "plantao-p09",
+   "img": "img/cal-plantao-p09.jpg"
+  },
+  {
+   "quando": "2026-12-21T17:00",
+   "conta": "lucas",
+   "serie": "PLANTÃO",
    "parte": "P10",
    "titulo": "A Torre",
    "status": "agendado",
@@ -2338,7 +2350,7 @@
    "img": "img/cal-plantao-p10.jpg"
   },
   {
-   "quando": "2026-12-21T17:00",
+   "quando": "2026-12-22T17:00",
    "conta": "lucas",
    "serie": "PLANTÃO",
    "parte": "P11",
@@ -2350,7 +2362,7 @@
    "img": "img/cal-plantao-p11.jpg"
   },
   {
-   "quando": "2026-12-22T17:00",
+   "quando": "2026-12-23T17:00",
    "conta": "lucas",
    "serie": "PLANTÃO",
    "parte": "P12",
@@ -2362,7 +2374,7 @@
    "img": "img/cal-plantao-p12.jpg"
   },
   {
-   "quando": "2026-12-23T17:00",
+   "quando": "2026-12-24T17:00",
    "conta": "lucas",
    "serie": "PLANTÃO",
    "parte": "P13",
@@ -2374,7 +2386,7 @@
    "img": "img/cal-plantao-p13.jpg"
   },
   {
-   "quando": "2026-12-24T17:00",
+   "quando": "2026-12-25T17:00",
    "conta": "lucas",
    "serie": "PLANTÃO",
    "parte": "P14",
