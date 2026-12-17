@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 20:58 · Lucas
+COPO CERTO P1 → renderizando: final 1080×1920 com música nova de suspense
+
+- COPO CERTO P1: estado 'esperando' → 'renderizando'
+
 ## 2026-12-17 20:53 · Claude
 JESUS P12 → renderizando: Blender EEVEE, 816 quadros
 
