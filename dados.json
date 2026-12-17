@@ -1700,7 +1700,7 @@
    "parte": "P1",
    "titulo": "O Alerta",
    "cor": "#EE1844",
-   "img": "",
+   "img": "img/naodesca-p01-capa.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/roda/out/naodesca-ep01-v2.mp4",
    "nota": "v2 pronta: vídeo, versão leve e capa (não postado)"
@@ -1979,7 +1979,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",

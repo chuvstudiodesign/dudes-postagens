@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 20:52 · Lucas (Claude)
+NÃO DESÇA P1: capa no cartão
+
+- NÃO DESÇA P1: img '' → 'img/naodesca-p01-capa.jpg'
+
 ## 2026-12-17 20:52 · Lucas
 COPO CERTO P1 → esperando: prévia v1 pronta, esperando ok do Lucas p/ render final no Blender e capa
 
