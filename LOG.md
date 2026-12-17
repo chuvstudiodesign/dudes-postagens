@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 20:14 · Lucas
+COPO CERTO P1 → roteiro: decupando o reel do balão e dos copos
+
+- novo: COPO CERTO P1 em criado
+
 ## 2026-12-17 20:12 · Claude
 NÃO DESÇA P1 → doublecheck: corrigindo IK e pescoço, stills de todo o ep
 
