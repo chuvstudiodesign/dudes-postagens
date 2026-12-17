@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 20:20 · Claude
+GINCANA P1 → esperando: V2 na fila do render (2 renders do Jesus na frente)
+
+- GINCANA P1 [duardo]: estado 'renderizando' → 'esperando'
+
 ## 2026-12-17 20:20 · Lucas (Claude)
 NÃO DESÇA: responsável Lucas, sem conta definida
 
