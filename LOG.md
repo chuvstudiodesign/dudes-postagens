@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 20:09 · Claude
+JESUS P12 → renderizando: Blender EEVEE, 816 quadros
+
+- JESUS P12: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-17 20:06 · Lucas (Claude)
 JESUS: capas sem PARTE e legenda sem número nos 6 agendados
 
