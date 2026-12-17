@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:21 · Claude
+CABANA P4 → vozes: v2: vozes novas prontas (Gemini R$ 0,68)
+
+- CABANA P4: estado 'roteiro' → 'vozes'
+
 ## 2026-12-17 12:20 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
