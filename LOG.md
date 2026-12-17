@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 10:22 · Lucas
+TINTA VIVA P1 → vozes: Gerando vozes (Gemini): Jujuba, Tatu, Vareta, Cuca
+
+- TINTA VIVA P1: estado 'roteiro' → 'vozes'
+
 ## 2026-12-17 10:21 · Lucas
 TINTA VIVA P1 → roteiro: Roteiro do Ep01 no mundo do GRUDE
 
