@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:36 · Claude
+CABANA P4 → som: P4 v2: som novo (guincho na luz, lanterna falhando)
+
+- CABANA P4: estado 'criado' → 'som'
+
 ## 2026-12-17 12:36 · Lucas
 TINTA VIVA P1 → criado
 

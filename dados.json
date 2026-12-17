@@ -1469,9 +1469,11 @@
    "titulo": "O Lago",
    "cor": "#EE1844",
    "img": "img/cabana-p4-capa.jpg",
-   "estado": "criado",
+   "estado": "som",
    "video": "/Volumes/PortableSSD/Animation/reels/reel-02/out/reel-02-parte4-leve.mp4",
-   "nota": "pronta 17/12 · 50 s · ENTRAR NO BARCO × CORRER PELA MARGEM · falta você ver"
+   "nota": "pronta 17/12 · 50 s · ENTRAR NO BARCO × CORRER PELA MARGEM · falta você ver",
+   "fazendo": "P4 v2: som novo (guincho na luz, lanterna falhando)",
+   "desde": "2026-12-17T12:36"
   },
   {
    "secao": "criado",
@@ -1745,7 +1747,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",
