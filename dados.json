@@ -1541,12 +1541,13 @@
    "secao": "criado",
    "serie": "DESAPARECIDO",
    "parte": "P3",
-   "titulo": "",
+   "titulo": "A Porta",
    "cor": "#FF4FA3",
    "img": "img/play-posto.jpg",
-   "estado": "capa",
-   "fazendo": "Render ok + DOUBLE CHECK depois (0 pendentes); capa A PORTA pronta",
-   "desde": "2026-12-17T12:11"
+   "estado": "esperando",
+   "fazendo": "P3 'A Porta' pronta (80 s, SAIR AGORA × FICAR NO ESCURO); não agendada",
+   "desde": "2026-12-17T12:11",
+   "video": "/Volumes/PortableSSD/Animation/posto/out/desaparecido-ep03-a-porta-leve.mp4"
   },
   {
    "secao": "criado",

@@ -3,6 +3,12 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-17 12:11 · Claude
+DESAPARECIDO P3 → esperando: P3 'A Porta' pronta (80 s, SAIR AGORA × FICAR NO ESCURO); não agendada
+
+- DESAPARECIDO P3: titulo '' → 'A Porta'
+- DESAPARECIDO P3: estado 'capa' → 'esperando'
+
+## 2026-12-17 12:11 · Claude
 DESAPARECIDO P3 → capa: Render ok + DOUBLE CHECK depois (0 pendentes); capa A PORTA pronta
 
 - DESAPARECIDO P3: estado 'renderizando' → 'capa'
