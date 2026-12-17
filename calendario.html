@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <!-- Calendário de postagens: lê dados.json → "calendario" (Instagram + agendas do publicador, via plantao/conexoes/calendario.py)
-     e os cartões em "Pronto para postar" que têm "agenda". Horários fixos: 12h, 17h e 19h. -->
+     e os cartões em "Pronto para postar" que têm "agenda". Horários fixos: 12h, 14h, 17h, 19h e 21h. -->
 <style>
 :root{--bg:#0b0809;--s1:#181114;--s2:#22181b;--ln:#3a282d;--tx:#F4ECE8;--tx2:#b8aba6;--red:#EE1844;--sh:#6E0C20;
   --amb:#F4A63A;--ok:#4FD67A;--lu:#F4A63A;--du:#EE1844;--r:14px;--r2:8px}
@@ -34,7 +34,7 @@ h1{font:400 clamp(30px,5vw,44px)/1 Anton,Impact,sans-serif;text-transform:upperc
 .sub{color:var(--tx2);font:500 13px Inter;margin-bottom:20px}
 .mais{margin:0 0 12px;font:700 12px Inter;letter-spacing:.06em;text-transform:uppercase;color:var(--tx2);border:1px dashed var(--ln);border-radius:var(--r2);padding:8px 12px}
 .mais:hover{color:var(--tx);border-color:var(--red)}
-.cab,.dia{display:grid;grid-template-columns:110px repeat(3,minmax(0,1fr));gap:8px}
+.cab,.dia{display:grid;grid-template-columns:110px repeat(5,minmax(0,1fr));gap:8px}
 .cab{position:sticky;top:96px;z-index:5;background:var(--bg);padding:8px 0;font:800 11px Inter;letter-spacing:.08em;text-transform:uppercase;color:var(--tx2)}
 .cab span:not(:first-child){text-align:center;font:400 20px/1 Anton,Impact,sans-serif;letter-spacing:.02em;color:var(--tx)}
 .dia{padding:8px 0;border-top:1px solid var(--ln)}
@@ -79,16 +79,16 @@ footer{padding:32px 0 48px;color:var(--tx2);font:500 12px Inter}
 </div></header>
 <main class="wrap">
   <h1>Calendário de postagens</h1>
-  <p class="sub">Três horários por dia em cada conta: 12h, 17h e 19h. Verde = já saiu · amarelo = agendado pela API · lilás = planejado no painel.</p>
+  <p class="sub">Cinco horários por dia em cada conta: 12h, 14h, 17h, 19h e 21h. Verde = já saiu · amarelo = agendado pela API · lilás = planejado no painel.</p>
   <button class="mais" id="mais" type="button">Mostrar semanas anteriores</button>
-  <div class="cab" aria-hidden="true"><span>Dia</span><span>12h</span><span>17h</span><span>19h</span></div>
+  <div class="cab" aria-hidden="true"><span>Dia</span><span>12h</span><span>14h</span><span>17h</span><span>19h</span><span>21h</span></div>
   <div id="dias"></div>
 </main>
 <footer class="wrap">Dados: dados.json → "calendario" (atualiza sozinho depois de cada post da API) + cartões com "agenda".</footer>
 <script>
 const CONTAS = {lucas: "@lucas.inmotions", duardo: "@duardo.odu"};
 const LETRA = {lucas: "L", duardo: "D"};
-const SLOTS = [12, 17, 19];
+const SLOTS = [12, 14, 17, 19, 21];
 const DIAS = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
 const chave = s => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toUpperCase().trim();

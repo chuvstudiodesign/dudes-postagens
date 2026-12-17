@@ -2,6 +2,20 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 19:54 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- saiu: JESUS P3 [lucas] (estava em analise)
+- saiu: JESUS P1 [lucas] (estava em analise)
+- JESUS P7 [lucas]: analise → prontos
+- JESUS P7 [lucas]: agenda '' → '2026-12-17T21:00'
+- JESUS P7 [lucas]: nota 'Pronto, em revisão · @lucas.inmotions · capa: capas/padrao-novo/finais/jesus/jesus-p07-a-mala.jpg' → 'AGENDADO pela API no @lucas.inmotions: hoje 17/12 às 21h (Play 20h)'
+- JESUS P5 [lucas]: analise → postadas
+- JESUS P5 [lucas]: nota 'Pronto, em revisão · @lucas.inmotions · capa: capas/padrao-novo/finais/jesus/jesus-p05-a-mancha.jpg' → 'Já postados no @lucas.inmotions: P1 O ELEVADOR, P3 A CONTA, P5 A MANCHA · Play 17/12'
+- JESUS P5 [lucas]: episódio P1 entrou na lista
+- JESUS P5 [lucas]: episódio P3 entrou na lista
+- JESUS P5 [lucas]: episódio P5 entrou na lista
+
 ## 2026-12-17 19:50 · Claude
 JESUS P12 → doublecheck: 1º DC ok (pele e gesto corrigidos), na fila do render
 
