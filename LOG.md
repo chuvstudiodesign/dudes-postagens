@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 10:20 · Lucas
+A CADEIRA P1 → vozes: gerando vozes no Gemini (Leo, Mara, Cinza, Maestro)
+
+- A CADEIRA P1: estado 'roteiro' → 'vozes'
+
 ## 2026-12-17 10:19 · Lucas
 A CADEIRA P1 → roteiro: reel baixado e decupado; roteiro em PT-BR
 
