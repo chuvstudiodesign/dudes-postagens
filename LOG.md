@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 16:28 · Claude
+GINCANA P1 → som: efeitos reais sincronizados com a física
+
+- GINCANA P1: estado 'codigo' → 'som'
+
 ## 2026-12-17 16:26 · Claude
 JESUS P12 → vozes: gerando vozes
 
