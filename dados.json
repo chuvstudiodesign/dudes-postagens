@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T12:21",
+ "atualizado": "2026-12-17T12:26",
  "itens": [
   {
    "secao": "criado",
@@ -1568,9 +1568,9 @@
    "titulo": "",
    "cor": "#FF4FA3",
    "img": "img/play-posto.jpg",
-   "estado": "codigo",
-   "fazendo": "P4 'Diesel': vozes prontas; montando a cena 3D (bomba 3, carro de 94, caminhão do Dirceu)",
-   "desde": "2026-12-17T12:11"
+   "estado": "som",
+   "fazendo": "P4 Diesel: mixando o som (Freesound CC0)",
+   "desde": "2026-12-17T12:26"
   }
  ],
  "responsaveis": {

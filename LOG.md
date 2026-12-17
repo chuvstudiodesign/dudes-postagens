@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:26 · Claude
+DESAPARECIDO P4 → som: P4 Diesel: mixando o som (Freesound CC0)
+
+- DESAPARECIDO P4: estado 'codigo' → 'som'
+
 ## 2026-12-17 12:21 · Claude
 CABANA P5 → vozes: v2: roteiro novo (holofotes, van, estrada) + vozes
 
