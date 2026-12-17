@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 11:54 · Lucas
+A CADEIRA P1 → criado
+
+- A CADEIRA P1: estado 'renderizando' → 'criado'
+
 ## 2026-12-17 11:50 · Claude
 GRAVIDADE ZERO P3 → criado: A BORDA pronta. DOUBLE CHECK: 498 quadros, 3 bugs corrigidos, 0 pendentes
 
