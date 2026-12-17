@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:46 · Claude
+DESAPARECIDO P5 → esperando: P5 6H12 (final) pronta: VOCÊ VENCEU + pista + TEMPORADA 2?
+
+- DESAPARECIDO P5: titulo '' → '6h12'
+- DESAPARECIDO P5: estado 'capa' → 'esperando'
+
 ## 2026-12-17 12:45 · Claude
 DESAPARECIDO P5 → capa: P5 6H12: capa
 
