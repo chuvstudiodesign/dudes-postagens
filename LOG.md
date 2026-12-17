@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:49 · Claude
+CABANA P5 → som: P5 v2: mixando o som novo (holofotes, van, fuga)
+
+- CABANA P5: estado 'criado' → 'som'
+
 ## 2026-12-17 12:46 · Claude
 DESAPARECIDO P5 → esperando: P5 6H12 (final) pronta: VOCÊ VENCEU + pista + TEMPORADA 2?
 
