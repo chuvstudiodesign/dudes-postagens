@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 11:00 · Claude
+CABANA P4 → roteiro: P4 e P5 (final da temporada) começando
+
+- CABANA P4: estado 'esperando' → 'roteiro'
+
 ## 2026-12-17 10:57 · Claude
 GRAVIDADE ZERO P3 → doublecheck: A BORDA: stills de novo após corrigir peito na câmera (17–22 s)
 
