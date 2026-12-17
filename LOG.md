@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 11:03 · Lucas
+TINTA VIVA P1 → som: mixando efeitos reais e vozes do grupo
+
+- TINTA VIVA P1: estado 'vozes' → 'som'
+
 ## 2026-12-17 11:00 · Claude
 CABANA P4 → roteiro: P4 e P5 (final da temporada) começando
 
