@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:30 · Claude
+DESAPARECIDO P4 → renderizando: P4 Diesel: render final 80 s (DOUBLE CHECK pré ok)
+
+- DESAPARECIDO P4: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-17 12:27 · Claude
 DESAPARECIDO P4 → doublecheck: P4 Diesel: DOUBLE CHECK pré-render (quadro a cada 0,5 s)
 
