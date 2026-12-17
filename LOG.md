@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 11:26 · Lucas
+TINTA VIVA P1 → criado
+
+- TINTA VIVA P1: estado 'renderizando' → 'criado'
+
 ## 2026-12-17 11:26 · Claude
 GRAVIDADE ZERO P3 → renderizando: A BORDA: render final (nice, render-vez)
 

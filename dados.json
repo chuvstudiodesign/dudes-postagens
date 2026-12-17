@@ -1548,9 +1548,8 @@
    "titulo": "",
    "cor": "#EE1844",
    "img": "",
-   "estado": "renderizando",
-   "fazendo": "render final 1080×1920 25 fps",
-   "desde": "2026-12-17T11:12"
+   "estado": "criado",
+   "video": "/Volumes/PortableSSD/Animation/tintaviva/out/tintaviva-ep01-v1.mp4"
   },
   {
    "secao": "criado",
@@ -1726,7 +1725,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
