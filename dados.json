@@ -1549,9 +1549,9 @@
    "titulo": "",
    "cor": "#EE1844",
    "img": "",
-   "estado": "som",
-   "fazendo": "mixando efeitos reais e vozes do grupo",
-   "desde": "2026-12-17T11:03"
+   "estado": "doublecheck",
+   "fazendo": "conferindo quadro a quadro antes do render",
+   "desde": "2026-12-17T11:04"
   }
  ],
  "responsaveis": {
@@ -1716,7 +1716,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
