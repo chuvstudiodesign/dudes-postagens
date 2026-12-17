@@ -1979,7 +1979,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",
@@ -2596,6 +2596,18 @@
    "origem": "agenda",
    "id": "furacao-p02",
    "img": "img/cal-furacao-p02.jpg"
+  },
+  {
+   "quando": "2026-12-19T14:00",
+   "conta": "duardo",
+   "serie": "A GINCANA",
+   "parte": "P1",
+   "titulo": "A Gincana",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "gincana-p01",
+   "img": "img/cal-gincana-p01.jpg"
   },
   {
    "quando": "2026-12-19T17:00",
