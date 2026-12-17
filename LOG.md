@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 11:27 · Claude
+CABANA P4 → doublecheck: som pronto (−14 LUFS); double check antes do render
+
+- CABANA P4: estado 'codigo' → 'doublecheck'
+
 ## 2026-12-17 11:26 · Lucas
 TINTA VIVA P1 → criado
 
