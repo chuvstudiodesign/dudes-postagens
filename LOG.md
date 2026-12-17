@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 19:54 · Lucas (Claude)
+JESUS P1/P3/P5 postados (+Play), P7 A MALA agendada hoje 21h no @lucas; calendário com 5 horários (12/14/17/19/21)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-17 19:54 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
