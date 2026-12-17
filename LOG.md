@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 16:23 · Claude
+GINCANA P1 → codigo: conferindo quadros e corrigindo a cena
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-17 16:21 · Claude
 GINCANA P1 → codigo: corpos, pista e 7 desafios em 3D
 
