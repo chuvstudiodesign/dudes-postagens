@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 11:55 · Claude
+CABANA P5 → renderizando: DOUBLE CHECK pré: 114 quadros + numérico, 6 bugs corrigidos; render final
+
+- CABANA P5: estado 'codigo' → 'renderizando'
+
 ## 2026-12-17 11:54 · Lucas
 A CADEIRA P1 → criado
 
