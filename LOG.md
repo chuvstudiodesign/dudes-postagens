@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 11:09 · Claude
+CABANA P4 → codigo: vozes P4+P5 prontas (Gemini R$ 0,68); montando cena 3D da P4
+
+- CABANA P4: estado 'vozes' → 'codigo'
+
 ## 2026-12-17 11:04 · Lucas
 TINTA VIVA P1 → doublecheck: conferindo quadro a quadro antes do render
 
