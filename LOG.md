@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-17 12:39 · Claude
+GRAVIDADE ZERO P3 → som: v2: começo novo, mixando
+
+- GRAVIDADE ZERO P3: estado 'criado' → 'som'
+
+## 2026-12-17 12:39 · Claude
 DESAPARECIDO P5 → som: P5 6H12: mixando o som
 
 - DESAPARECIDO P5: estado 'codigo' → 'som'
