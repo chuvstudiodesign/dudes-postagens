@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 15:32 · Claude
+JESUS P7 → renderizando: Blender EEVEE, 933 quadros
+
+- JESUS P7: estado 'roteiro' → 'renderizando'
+
 ## 2026-12-17 15:14 · Claude
 JESUS P9 → roteiro: Escrevendo: dois cafés, cadeira vazia
 
