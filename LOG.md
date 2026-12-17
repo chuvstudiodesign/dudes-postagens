@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 11:24 · Claude
+GRAVIDADE ZERO P3 → renderizando: A BORDA: DOUBLE CHECK pré-render limpo; render final na fila (render-vez)
+
+- GRAVIDADE ZERO P3: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-17 11:14 · Claude
 DESAPARECIDO P3 → vozes: Gerando vozes P3–P5 (gasto Gemini R$ 0,68)
 
