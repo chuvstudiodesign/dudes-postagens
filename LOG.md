@@ -2,6 +2,14 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 11:49 · Lucas (Claude)
+A CADEIRA P1 e TINTA VIVA P1: capas, @duardo, responsável Lucas
+
+- TINTA VIVA P1: titulo '' → 'A Mancha'
+- TINTA VIVA P1: img '' → 'img/tintaviva-p01-capa.jpg'
+- A CADEIRA P1: titulo 'A Cadeira' → 'O Alçapão'
+- A CADEIRA P1: img '' → 'img/cadeira-p01-capa.jpg'
+
 ## 2026-12-17 11:48 · Lucas (Claude)
 A CADEIRA e TINTA VIVA: do Lucas, no @duardo.odu
 
