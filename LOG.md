@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 11:30 · Claude
+DESAPARECIDO P3 → codigo: Vozes P3–P5 prontas (gasto Gemini R$ 0,68); montando a cena 3D da P3
+
+- DESAPARECIDO P3: estado 'vozes' → 'codigo'
+
 ## 2026-12-17 11:27 · Claude
 CABANA P4 → doublecheck: som pronto (−14 LUFS); double check antes do render
 
