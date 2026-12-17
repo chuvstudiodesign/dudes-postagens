@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 16:31 · Claude
+GINCANA P1 → renderizando: render final v1 em 1080x1920
+
+- GINCANA P1: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-17 16:29 · Claude
 GINCANA P1 → doublecheck: 150 quadros antes do render
 
