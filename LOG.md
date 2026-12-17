@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 20:30 · Lucas
+COPO CERTO P1 → codigo: montando cena 3D: mesa, copos, balões e elenco
+
+- COPO CERTO P1: estado 'roteiro' → 'codigo'
+
 ## 2026-12-17 20:20 · Claude
 GINCANA P1 → esperando: V2 na fila do render (2 renders do Jesus na frente)
 
