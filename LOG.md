@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-17 12:26 · Claude
+GRAVIDADE ZERO P3 → roteiro: P3 v2: começo novo aprovado pelo CEO (Juca vai embora, carro despenca, corda do Juca)
+
+- GRAVIDADE ZERO P3: estado 'criado' → 'roteiro'
+
+## 2026-12-17 12:26 · Claude
 DESAPARECIDO P4 → som: P4 Diesel: mixando o som (Freesound CC0)
 
 - DESAPARECIDO P4: estado 'codigo' → 'som'
