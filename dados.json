@@ -1640,8 +1640,8 @@
    "serie": "GINCANA",
    "parte": "P1",
    "titulo": "A GINCANA",
-   "cor": "#EE1844",
-   "img": "",
+   "cor": "#FF5C14",
+   "img": "img/gincana-p01-capa.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/gincana/out/gincana-ep01-v1.mp4"
   },
@@ -1719,7 +1719,8 @@
   "NÃO PARA": "Lucas",
   "A CADEIRA": "Lucas",
   "AS REGRAS": "Lucas",
-  "TINTA": "Lucas"
+  "TINTA": "Lucas",
+  "GINCANA": "Lucas"
  },
  "contas": {
   "MIGALHA": [
@@ -1850,7 +1851,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",

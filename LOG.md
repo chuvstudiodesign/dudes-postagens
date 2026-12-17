@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 16:36 · Lucas (Claude)
+GINCANA P1 entregue (v1), capa e responsável Lucas; conta ainda não definida
+
+- GINCANA P1: img '' → 'img/gincana-p01-capa.jpg'
+- responsaveis GINCANA: None → Lucas
+
 ## 2026-12-17 16:36 · Claude
 GINCANA P1 → criado
 
