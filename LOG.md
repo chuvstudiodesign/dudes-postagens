@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-17 19:00 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- (sem mudança nos itens; só texto ou ordem)
+
+## 2026-12-17 19:00 · Agendador do Mac
 MIGALHA P6 postado no @lucas.inmotions (agendador)
 
 - saiu: MIGALHA P5 [lucas] (estava em postadas)
