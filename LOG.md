@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 11:48 · Lucas
+A CADEIRA P1 → renderizando: v2: pescoço flexível e ombros colados
+
+- A CADEIRA P1: estado 'criado' → 'renderizando'
+
 ## 2026-12-17 11:48 · Claude
 CABANA P4 → doublecheck: render pronto (54,6 MB); DOUBLE CHECK pós
 

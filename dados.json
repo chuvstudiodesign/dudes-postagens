@@ -1538,8 +1538,10 @@
    "titulo": "A Cadeira",
    "cor": "#EE1844",
    "img": "",
-   "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/cadeira/out/cadeira-ep01-v1.mp4"
+   "estado": "renderizando",
+   "video": "/Volumes/PortableSSD/Animation/cadeira/out/cadeira-ep01-v1.mp4",
+   "fazendo": "v2: pescoço flexível e ombros colados",
+   "desde": "2026-12-17T11:48"
   },
   {
    "secao": "criado",
@@ -1725,7 +1727,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
