@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-17 13:00 · Claude
+AS REGRAS P1 → codigo: câmera, elenco e cena do Ep01
+
+- AS REGRAS P1: estado 'vozes' → 'codigo'
+
+## 2026-12-17 13:00 · Claude
 GRAVIDADE ZERO P3 → renderizando: A BORDA: render final (nice, render-vez)
 
 - GRAVIDADE ZERO P3: estado 'som' → 'renderizando'
