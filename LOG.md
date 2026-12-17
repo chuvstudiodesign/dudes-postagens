@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:05 · Lucas
+A CADEIRA P1 → renderizando: v3: pernas fora da cadeira, Mara nova, pontas dos dedos
+
+- A CADEIRA P1: estado 'criado' → 'renderizando'
+
 ## 2026-12-17 12:02 · Claude
 DESAPARECIDO P3 → doublecheck: Som da P3 mixado (29 efeitos reais, voz ≥ 6 dB); DOUBLE CHECK por quadros antes do render
 
