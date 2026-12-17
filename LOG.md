@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:32 · Lucas
+TINTA VIVA P1 → renderizando: V3: passos, Mancha em volta, fala nova, final com a tirolesa
+
+- TINTA VIVA P1: estado 'criado' → 'renderizando'
+
 ## 2026-12-17 12:31 · Claude
 GRAVIDADE ZERO P3 → vozes: A BORDA v2: 6 falas novas do começo (Gemini R$ 0,68 antes)
 
