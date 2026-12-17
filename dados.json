@@ -2292,8 +2292,8 @@
    "serie": "A CADEIRA",
    "parte": "P1",
    "titulo": "O Maestro",
-   "status": "agendado",
-   "link": null,
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DhD_RRnvqkj/",
    "origem": "agenda",
    "id": "cadeira-p01",
    "img": "img/cal-cadeira-p01.jpg"
