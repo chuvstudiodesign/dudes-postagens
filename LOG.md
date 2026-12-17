@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 10:19 · Lucas
+A CADEIRA P1 → roteiro: reel baixado e decupado; roteiro em PT-BR
+
+- novo: A CADEIRA P1 em criado
+
 ## 2026-12-17 01:09 · Matheus (Claude)
 ILHA SEM SAÍDA P1 e P2: novo copy em produção (PC do Matheus)
 

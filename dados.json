@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T01:09",
+ "atualizado": "2026-12-17T10:19",
  "itens": [
   {
    "secao": "criado",
@@ -1530,6 +1530,17 @@
    "estado": "analise",
    "video": "/Volumes/PortableSSD/Animation/cinema/out/ultima-sessao-ep02-o-desabamento-v3.mp4",
    "nota": "v3 recriada 16/12: catástrofe contínua; ENTRAR NA PORTA × SUBIR A ESCADA; esperando ok do CEO"
+  },
+  {
+   "secao": "criado",
+   "serie": "A CADEIRA",
+   "parte": "P1",
+   "titulo": "A Cadeira",
+   "cor": "#EE1844",
+   "img": "",
+   "estado": "roteiro",
+   "fazendo": "reel baixado e decupado; roteiro em PT-BR",
+   "desde": "2026-12-17T10:19"
   }
  ],
  "responsaveis": {
@@ -1694,7 +1705,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Matheus (Claude)",
+ "atualizado_por": "Lucas",
  "calendario": [
   {
    "quando": "2026-11-25T15:18",
