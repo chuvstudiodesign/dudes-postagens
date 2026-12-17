@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:27 · Claude
+GRAVIDADE ZERO P3 → roteiro: A BORDA v2: começo novo (0–25 s): Juca escapa, a torre pisca, a corda
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-17 12:26 · Claude
 GRAVIDADE ZERO P3 → roteiro: P3 v2: começo novo aprovado pelo CEO (Juca vai embora, carro despenca, corda do Juca)
 
