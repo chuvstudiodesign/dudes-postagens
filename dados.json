@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T12:40",
+ "atualizado": "2026-12-17T12:41",
  "itens": [
   {
    "secao": "criado",
@@ -1584,9 +1584,9 @@
    "titulo": "Regra Um",
    "cor": "#EE1844",
    "img": "",
-   "estado": "roteiro",
-   "fazendo": "mapeando o reel e escrevendo o roteiro PT-BR",
-   "desde": "2026-12-17T12:37"
+   "estado": "vozes",
+   "fazendo": "gerando as vozes (Gemini R$ 0,68 até agora)",
+   "desde": "2026-12-17T12:41"
   },
   {
    "secao": "criado",

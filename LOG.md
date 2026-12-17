@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:41 · Claude
+AS REGRAS P1 → vozes: gerando as vozes (Gemini R$ 0,68 até agora)
+
+- AS REGRAS P1: estado 'roteiro' → 'vozes'
+
 ## 2026-12-17 12:40 · Claude
 DESAPARECIDO P5 → doublecheck: P5 6H12: DOUBLE CHECK pré-render
 
