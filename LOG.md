@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 15:36 · Claude
+JESUS P8 → doublecheck: 1º double check feito, capa pronta, na fila do render
+
+- JESUS P8: estado 'roteiro' → 'doublecheck'
+
 ## 2026-12-17 15:32 · Claude
 JESUS P7 → renderizando: Blender EEVEE, 933 quadros
 
