@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 16:25 · Claude
+JESUS P10 → vozes: gerando vozes
+
+- novo: JESUS P10 em criado
+
 ## 2026-12-17 16:23 · Claude
 GINCANA P1 → codigo: conferindo quadros e corrigindo a cena
 
