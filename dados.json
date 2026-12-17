@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T12:55",
+ "atualizado": "2026-12-17T12:59",
  "itens": [
   {
    "secao": "criado",
@@ -1562,11 +1562,11 @@
    "titulo": "A Outra Margem",
    "cor": "#EE1844",
    "img": "img/cabana-p5-capa.jpg",
-   "estado": "renderizando",
+   "estado": "esperando",
    "video": "/Volumes/PortableSSD/Animation/reels/reel-02/out/reel-02-parte5-leve.mp4",
    "nota": "FINAL da série · pronta 17/12 · 57 s · VOCÊ VENCEU + TEMPORADA 2? · falta você ver",
-   "fazendo": "P5 v2 final renderizando",
-   "desde": "2026-12-17T12:49"
+   "fazendo": "P5 v2 FINAL entregue (holofotes + fuga de van)",
+   "desde": "2026-12-17T12:59"
   },
   {
    "secao": "criado",

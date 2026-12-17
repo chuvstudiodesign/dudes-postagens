@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 12:59 · Claude
+CABANA P5 → esperando: P5 v2 FINAL entregue (holofotes + fuga de van)
+
+- CABANA P5: estado 'renderizando' → 'esperando'
+
 ## 2026-12-17 12:55 · Claude
 CABANA P4 → esperando: P4 v2 entregue (roteiro novo)
 
