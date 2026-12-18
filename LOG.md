@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-18 01:13 · Claude
+JESUS P17 → doublecheck: prévia v2 + Blender bl1
+
+- JESUS P17: estado 'som' → 'doublecheck'
+
+## 2026-12-18 01:13 · Claude
 JESUS P17 → som: ateliê, linha, pontos e tesoura (CC0), −16 LUFS
 
 - JESUS P17: estado 'codigo' → 'som'
