@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 02:21 · Claude
+JESUS P20 → codigo: personagem Carla com a bebê, sala às 3h e cena
+
+- novo: JESUS P20 em criado
+
 ## 2026-12-18 02:18 · Claude
 JESUS P19 → doublecheck: 1º double check zerado; pronto p/ render final
 
