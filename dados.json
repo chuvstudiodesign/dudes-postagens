@@ -2670,8 +2670,8 @@
    "serie": "COPO CERTO",
    "parte": "P1",
    "titulo": "A Troca",
-   "status": "agendado",
-   "link": null,
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DhGCRflOcaI/",
    "origem": "agenda",
    "id": "copocerto-p01",
    "img": "img/cal-copocerto-p01.jpg"
