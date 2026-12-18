@@ -31,6 +31,9 @@ Este repositório tem **só** o painel de postagens. Mais de uma pessoa (e mais 
 
 Nunca edite sem registrar no LOG e nunca deixe alteração sem subir: a outra pessoa só vê o que está no GitHub.
 
+## Capa obrigatória (CEO 17/12)
+**Regra do CEO (17/12): o ÚLTIMO passo de todo episódio é a CAPA, com a miniatura no cartão do painel (`postagens-dudes/img/`, `sips -Z 640`). Série nova entra no painel no 1º vídeo. Sem capa no painel = não entregue.**
+
 ## Quando mudar de etapa
 - Episódio gerado (primeira versão pronta) → etapa 1 `criado`.
 - O CEO pediu o primeiro ajuste ou melhoria → etapa 2 `analise` (e continua nela enquanto houver lapidação).
