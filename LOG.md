@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 23:08 · Claude
+JESUS P13 → doublecheck: 1º DC: prévia v1 na fila
+
+- JESUS P13: estado 'som' → 'doublecheck'
+
 ## 2026-12-17 23:05 · Lucas (Claude)
 A GINCANA sem cartão duplicado; capa no COPO CERTO P1
 
