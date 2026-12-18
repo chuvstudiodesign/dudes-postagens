@@ -1683,9 +1683,9 @@
    "titulo": "A MARGARIDA",
    "cor": "#EE1844",
    "img": "",
-   "estado": "renderizando",
-   "fazendo": "Blender EEVEE, 817 quadros",
-   "desde": "2026-12-17T23:04"
+   "estado": "criado",
+   "video": "/Volumes/PortableSSD/Animation/excecao/video-11/out/jesus-p10-a-margarida.mp4",
+   "nota": "Pronto: mp4, leve e capa"
   },
   {
    "secao": "prontos",

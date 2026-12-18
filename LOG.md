@@ -3,6 +3,12 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-18 01:12 · Claude
+JESUS P10 → criado: Pronto: mp4, leve e capa
+
+- JESUS P10: estado 'renderizando' → 'criado'
+- JESUS P10: nota '' → 'Pronto: mp4, leve e capa'
+
+## 2026-12-18 01:12 · Claude
 JESUS P17 → codigo: prévia v1 three.js
 
 - (sem mudança nos itens; só texto ou ordem)
