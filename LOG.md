@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 23:04 · Claude
+JESUS P10 → renderizando: Blender EEVEE, 817 quadros
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-17 23:03 · Lucas (Claude)
 TINTA VIVA P1 entra em Criando; capa no AS REGRAS P1
 

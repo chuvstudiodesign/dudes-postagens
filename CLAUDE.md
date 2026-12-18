@@ -28,6 +28,9 @@ Este repositório tem **só** o painel de postagens. Mais de uma pessoa (e mais 
 
 Nunca edite sem registrar no LOG e nunca deixe alteração sem subir: a outra pessoa só vê o que está no GitHub.
 
+## Capa obrigatória (CEO 17/12)
+Todo episódio que já tem vídeo TEM que ter capa no cartão (`img`). O último passo de toda série é fazer a capa. Cartão sem `img` só enquanto o vídeo não existe.
+
 ## Quando mudar de etapa
 - Episódio gerado (primeira versão pronta) → etapa 1 `criado`.
 - O CEO pediu o primeiro ajuste ou melhoria → etapa 2 `analise` (e continua nela enquanto houver lapidação).
