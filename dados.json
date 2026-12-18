@@ -12,19 +12,8 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T23:09",
+ "atualizado": "2026-12-17T23:11",
  "itens": [
-  {
-   "secao": "criado",
-   "estado": "criado",
-   "serie": "TINTA VIVA",
-   "parte": "P1",
-   "titulo": "Quem Para Vira Parede",
-   "cor": "#B98BFF",
-   "img": "img/tintaviva-p01-capa.jpg",
-   "video": "/Volumes/PortableSSD/Animation/tintaviva/out/tintaviva-ep01-v3.mp4",
-   "nota": "Série nova (17/12), dentro do mundo do jogo GRUDE · v3 · faltava no painel"
-  },
   {
    "secao": "criado",
    "serie": "ESTAGIÁRIO",
@@ -1792,15 +1781,17 @@
    "agenda": "2026-12-18T14:00"
   },
   {
-   "secao": "criado",
+   "secao": "prontos",
    "serie": "COPO CERTO",
    "parte": "P1",
    "titulo": "A Troca",
    "cor": "#EE1844",
    "img": "img/copocerto-p01-capa.jpg",
-   "estado": "criado",
-   "nota": "final v2 pronto: vídeo + capa A TROCA (não postar)",
-   "video": "/Volumes/PortableSSD/Animation/copos/out/copo-certo-p1-final-v2.mp4"
+   "estado": "pronto",
+   "nota": "Aprovado 17/12 · AGENDADO pela API no @duardo.odu 19/12 21h (Play 20h)",
+   "video": "/Volumes/PortableSSD/Animation/copos/out/copo-certo-p1-final-v2.mp4",
+   "conta": "duardo",
+   "agenda": "2026-12-19T21:00"
   },
   {
    "secao": "criado",
@@ -1869,7 +1860,6 @@
   "JESUS": "Lucas",
   "NÃO DESÇA": "Lucas",
   "COPO CERTO": "Lucas",
-  "TINTA VIVA": "Lucas",
   "A GINCANA": "Lucas"
  },
  "contas": {
@@ -2005,9 +1995,12 @@
   ],
   "NÃO DESÇA": [
    "duardo"
+  ],
+  "COPO CERTO": [
+   "duardo"
   ]
  },
- "atualizado_por": "Lucas",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",

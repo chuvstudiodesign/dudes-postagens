@@ -2,6 +2,15 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 23:11 · Lucas (Claude)
+Tira TINTA VIVA duplicada (já postada como TINTA); COPO CERTO agendado @duardo 19/12 21h
+
+- novo: COPO CERTO P1 [duardo] em prontos
+- saiu: TINTA VIVA P1 (estava em criado)
+- saiu: COPO CERTO P1 (estava em criado)
+- contas COPO CERTO: None → ['duardo']
+- responsaveis TINTA VIVA: Lucas → None
+
 ## 2026-12-17 23:09 · Lucas
 COPO CERTO P1 → criado: final v2 pronto: vídeo + capa A TROCA (não postar)
 
