@@ -2061,38 +2061,8 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
-  {
-   "quando": "2026-11-26T14:33",
-   "conta": "duardo",
-   "serie": "ESTÁTUA",
-   "parte": "P1",
-   "titulo": "",
-   "status": "publicado",
-   "link": "https://www.instagram.com/reel/DgNpbWQpKLJ/",
-   "origem": "instagram"
-  },
-  {
-   "quando": "2026-11-26T14:37",
-   "conta": "lucas",
-   "serie": "INTERFONE",
-   "parte": "P1",
-   "titulo": "",
-   "status": "publicado",
-   "link": "https://www.instagram.com/reel/DgNp6xftYLs/",
-   "origem": "instagram"
-  },
-  {
-   "quando": "2026-11-26T22:27",
-   "conta": "duardo",
-   "serie": "PLANTÃO",
-   "parte": "P13",
-   "titulo": "",
-   "status": "publicado",
-   "link": "https://www.instagram.com/reel/DgOd46gJa8N/",
-   "origem": "instagram"
-  },
   {
    "quando": "2026-11-27T16:54",
    "conta": "duardo",
@@ -2656,6 +2626,18 @@
    "img": "img/cal-gincana-p01.jpg"
   },
   {
+   "quando": "2026-12-18T21:00",
+   "conta": "lucas",
+   "serie": "JESUS",
+   "parte": "P9",
+   "titulo": "Dois Cafés",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "jesus-p09",
+   "img": "img/cal-jesus-p09.jpg"
+  },
+  {
    "quando": "2026-12-19T12:00",
    "conta": "duardo",
    "serie": "JESUS",
@@ -2690,6 +2672,18 @@
    "origem": "agenda",
    "id": "jesus-p08",
    "img": "img/cal-jesus-p08.jpg"
+  },
+  {
+   "quando": "2026-12-19T14:00",
+   "conta": "lucas",
+   "serie": "JESUS",
+   "parte": "P12",
+   "titulo": "A Pipa",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "jesus-p12",
+   "img": "img/cal-jesus-p12.jpg"
   },
   {
    "quando": "2026-12-19T17:00",
@@ -2750,6 +2744,18 @@
    "origem": "agenda",
    "id": "noitequente-p02",
    "img": "img/cal-noitequente-p02.jpg"
+  },
+  {
+   "quando": "2026-12-20T12:00",
+   "conta": "duardo",
+   "serie": "JESUS",
+   "parte": "P10",
+   "titulo": "A Margarida",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "jesus-p10",
+   "img": "img/cal-jesus-p10.jpg"
   },
   {
    "quando": "2026-12-20T12:00",
