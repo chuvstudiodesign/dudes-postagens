@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 23:34 · Claude
+JESUS P13 → doublecheck: 1º DC zerado: 166 quadros, 8 bugs corrigidos; pronto para render final
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-17 23:32 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
