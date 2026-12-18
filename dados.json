@@ -2000,7 +2000,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",
@@ -2489,14 +2489,14 @@
   {
    "quando": "2026-12-18T12:00",
    "conta": "duardo",
-   "serie": "A ÚLTIMA NOITE QUENTE",
-   "parte": "P2",
-   "titulo": "O Cinema",
+   "serie": "COPO CERTO",
+   "parte": "P1",
+   "titulo": "A Troca",
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "noitequente-p02",
-   "img": "img/cal-noitequente-p02.jpg"
+   "id": "copocerto-p01",
+   "img": "img/cal-copocerto-p01.jpg"
   },
   {
    "quando": "2026-12-18T12:00",
@@ -2681,14 +2681,14 @@
   {
    "quando": "2026-12-19T21:00",
    "conta": "duardo",
-   "serie": "COPO CERTO",
-   "parte": "P1",
-   "titulo": "A Troca",
+   "serie": "A ÚLTIMA NOITE QUENTE",
+   "parte": "P2",
+   "titulo": "O Cinema",
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "copocerto-p01",
-   "img": "img/cal-copocerto-p01.jpg"
+   "id": "noitequente-p02",
+   "img": "img/cal-noitequente-p02.jpg"
   },
   {
    "quando": "2026-12-20T12:00",

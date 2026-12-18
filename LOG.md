@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 23:32 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-17 23:32 · Lucas (Claude)
 Troca @duardo: COPO CERTO 18/12 12h ↔ ÚLTIMA NOITE QUENTE P2 19/12 21h
 
