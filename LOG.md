@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 23:52 · Claude
+JESUS P16 → som: jardim, tesoura de poda e mangueira (CC0)
+
+- JESUS P16: estado 'codigo' → 'som'
+
 ## 2026-12-17 23:47 · Claude
 JESUS P15 → som: ambiente de rua de bairro, cachorro longe, bicicleta (CC0)
 
