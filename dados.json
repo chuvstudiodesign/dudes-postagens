@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-18T12:01",
+ "atualizado": "2026-12-18T12:06",
  "itens": [
   {
    "secao": "criado",
@@ -1782,17 +1782,26 @@
    "agenda": "2026-12-18T14:00"
   },
   {
-   "secao": "prontos",
+   "secao": "postadas",
    "serie": "COPO CERTO",
    "parte": "P1",
    "titulo": "A Troca",
    "cor": "#EE1844",
    "img": "img/copocerto-p01-capa.jpg",
-   "estado": "pronto",
-   "nota": "AGENDADO pela API no @duardo.odu 18/12 12h (Play 11h)",
+   "estado": "postado",
+   "nota": "No Instagram 18/12 12:06 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhGCRflOcaI/)",
    "video": "/Volumes/PortableSSD/Animation/copos/out/copo-certo-p1-final-v2.mp4",
    "conta": "duardo",
-   "agenda": "2026-12-18T12:00"
+   "postado": "2026-12-18",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "A Troca",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/copos/out/copo-certo-p1-final-v2.mp4"
+    }
+   ]
   },
   {
    "secao": "criado",

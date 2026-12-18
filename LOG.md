@@ -2,6 +2,15 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 12:06 · Agendador do Mac
+COPO CERTO P1 postado no @duardo.odu (agendador)
+
+- COPO CERTO P1 [duardo]: prontos → postadas
+- COPO CERTO P1 [duardo]: agenda '2026-12-18T12:00' → ''
+- COPO CERTO P1 [duardo]: postado '' → '2026-12-18'
+- COPO CERTO P1 [duardo]: nota 'AGENDADO pela API no @duardo.odu 18/12 12h (Play 11h)' → 'No Instagram 18/12 12:06 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhGCRflOcaI/)'
+- COPO CERTO P1 [duardo]: episódio P1 entrou na lista
+
 ## 2026-12-18 12:01 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
