@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 04:53 · Claude
+JESUS P23 → som: som pronto: mix −16 LUFS, folga mín 11,1 dB
+
+- JESUS P23: estado 'codigo' → 'som'
+
 ## 2026-12-18 04:44 · Claude
 JESUS P23 → som: som do ateliê: torno, barro, pássaros, música
 
