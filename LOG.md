@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 23:42 · Claude
+JESUS P9 → renderizando: Blender EEVEE, 943 quadros
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-17 23:36 · Claude
 JESUS P15 → codigo: personagem Duda, bicicleta e rua de bairro
 
