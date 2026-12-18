@@ -2000,7 +2000,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",
@@ -2585,14 +2585,14 @@
   {
    "quando": "2026-12-18T21:00",
    "conta": "duardo",
-   "serie": "JESUS",
-   "parte": "P8",
-   "titulo": "A Trilha",
+   "serie": "A GINCANA",
+   "parte": "P1",
+   "titulo": "A Gincana",
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "jesus-p08",
-   "img": "img/cal-jesus-p08.jpg"
+   "id": "gincana-p01",
+   "img": "img/cal-gincana-p01.jpg"
   },
   {
    "quando": "2026-12-19T12:00",
@@ -2621,14 +2621,14 @@
   {
    "quando": "2026-12-19T14:00",
    "conta": "duardo",
-   "serie": "A GINCANA",
-   "parte": "P1",
-   "titulo": "A Gincana",
+   "serie": "JESUS",
+   "parte": "P8",
+   "titulo": "A Trilha",
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "gincana-p01",
-   "img": "img/cal-gincana-p01.jpg"
+   "id": "jesus-p08",
+   "img": "img/cal-jesus-p08.jpg"
   },
   {
    "quando": "2026-12-19T17:00",
