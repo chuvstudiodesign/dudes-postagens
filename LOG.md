@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 21:37 · Claude
+JESUS P14 → som: mar, vento, flanela, mecanismo e barco (CC0), -16 LUFS
+
+- JESUS P14: estado 'codigo' → 'som'
+
 ## 2026-12-17 21:30 · Claude
 JESUS P13 → som: praça à tarde: passarinhos, pombos, crianças longe (CC0), mix -16 LUFS
 
