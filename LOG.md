@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 04:39 · Claude
+JESUS P29 → vozes: trocado de pipa para avião (não repetir P12); vozes ok, 36,9 s
+
+- JESUS P29: titulo 'A PIPA' → 'O AVIÃO'
+
 ## 2026-12-18 04:35 · Claude
 JESUS P32 → vozes: vozes prontas (36.0 s)
 
