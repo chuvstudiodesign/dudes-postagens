@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-18 08:31 · Claude
+JESUS P30 → som: grilos, vento, rodovia longe, motor esfriando (reais)
+
+- JESUS P30: estado 'codigo' → 'som'
+
+## 2026-12-18 08:31 · Claude
 JESUS P30 → codigo: Edinho + Estrada (caminhão, céu fixo, Via Láctea)
 
 - (sem mudança nos itens; só texto ou ordem)
