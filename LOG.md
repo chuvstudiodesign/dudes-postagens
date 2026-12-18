@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 21:00 · Lucas (Claude)
+NÃO DESÇA P1 aprovada e agendada no @duardo.odu 19/12 17h
+
+- novo: NÃO DESÇA P1 [duardo] em prontos
+- saiu: NÃO DESÇA P1 (estava em criado)
+- contas NÃO DESÇA: None → ['duardo']
+
 ## 2026-12-17 20:58 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 

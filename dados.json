@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T20:58",
+ "atualizado": "2026-12-17T21:00",
  "itens": [
   {
    "secao": "criado",
@@ -1712,15 +1712,17 @@
    "desde": "2026-12-17T20:53"
   },
   {
-   "secao": "criado",
+   "secao": "prontos",
    "serie": "NÃO DESÇA",
    "parte": "P1",
    "titulo": "O Alerta",
    "cor": "#EE1844",
    "img": "img/naodesca-p01-capa.jpg",
-   "estado": "criado",
+   "estado": "pronto",
    "video": "/Volumes/PortableSSD/Animation/roda/out/naodesca-ep01-v2.mp4",
-   "nota": "v2 pronta: vídeo, versão leve e capa (não postado)"
+   "nota": "v2 aprovada 17/12 · AGENDADO pela API no @duardo.odu: 19/12 às 17h (Play 16h)",
+   "conta": "duardo",
+   "agenda": "2026-12-19T17:00"
   },
   {
    "serie": "JESUS",
@@ -1971,9 +1973,12 @@
   ],
   "A GINCANA": [
    "duardo"
+  ],
+  "NÃO DESÇA": [
+   "duardo"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",
