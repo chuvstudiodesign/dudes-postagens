@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 04:03 · Claude
+JESUS P14 → criado: Pronto: mp4, leve e capa
+
+- JESUS P14: estado 'renderizando' → 'criado'
+- JESUS P14: nota '' → 'Pronto: mp4, leve e capa'
+
 ## 2026-12-18 03:52 · Claude
 JESUS P22 → doublecheck: prévia three.js e testes no Blender
 
