@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T23:04",
+ "atualizado": "2026-12-17T23:05",
  "itens": [
   {
    "secao": "criado",
@@ -1676,7 +1676,7 @@
   },
   {
    "secao": "prontos",
-   "serie": "GINCANA",
+   "serie": "A GINCANA",
    "parte": "P1",
    "titulo": "A GINCANA",
    "cor": "#FF5C14",
@@ -1795,9 +1795,9 @@
    "secao": "criado",
    "serie": "COPO CERTO",
    "parte": "P1",
-   "titulo": "Copo Certo",
+   "titulo": "A Troca",
    "cor": "#EE1844",
-   "img": "",
+   "img": "img/copocerto-p01-capa.jpg",
    "estado": "renderizando",
    "fazendo": "final 1080×1920 com música nova de suspense",
    "desde": "2026-12-17T20:58"
@@ -1866,11 +1866,11 @@
   "A CADEIRA": "Lucas",
   "AS REGRAS": "Lucas",
   "TINTA": "Lucas",
-  "GINCANA": "Lucas",
   "JESUS": "Lucas",
   "NÃO DESÇA": "Lucas",
   "COPO CERTO": "Lucas",
-  "TINTA VIVA": "Lucas"
+  "TINTA VIVA": "Lucas",
+  "A GINCANA": "Lucas"
  },
  "contas": {
   "MIGALHA": [

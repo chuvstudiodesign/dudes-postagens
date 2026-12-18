@@ -2,6 +2,16 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 23:05 · Lucas (Claude)
+A GINCANA sem cartão duplicado; capa no COPO CERTO P1
+
+- novo: A GINCANA P1 [duardo] em prontos
+- saiu: GINCANA P1 [duardo] (estava em prontos)
+- COPO CERTO P1: titulo 'Copo Certo' → 'A Troca'
+- COPO CERTO P1: img '' → 'img/copocerto-p01-capa.jpg'
+- responsaveis A GINCANA: None → Lucas
+- responsaveis GINCANA: Lucas → None
+
 ## 2026-12-17 23:04 · Lucas (Claude)
 Capa no COPO CERTO P1; regra: todo episódio termina com capa
 
