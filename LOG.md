@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-18 04:35 · Claude
+JESUS P29 → vozes: vozes prontas (35.0 s)
+
+- JESUS P29: estado 'roteiro' → 'vozes'
+
+## 2026-12-18 04:35 · Claude
 JESUS P28 → vozes: vozes prontas (37.4 s)
 
 - JESUS P28: estado 'roteiro' → 'vozes'
