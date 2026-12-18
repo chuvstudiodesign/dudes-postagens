@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 21:25 · Claude
+JESUS P14 → codigo: personagem Nina, farol e cena
+
+- novo: JESUS P14 em criado
+
 ## 2026-12-17 21:02 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
