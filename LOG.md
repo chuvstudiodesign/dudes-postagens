@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 07:11 · Claude
+JESUS P28 → som: som da obra pronto
+
+- JESUS P28: estado 'codigo' → 'som'
+
 ## 2026-12-18 07:02 · Claude
 JESUS P28 → codigo: Seu Geraldo, obra e cena em código
 
