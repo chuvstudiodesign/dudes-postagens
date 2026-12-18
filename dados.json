@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-18T01:42",
+ "atualizado": "2026-12-18T01:50",
  "itens": [
   {
    "secao": "criado",
@@ -1653,15 +1653,17 @@
    "agenda": "2026-12-19T14:00"
   },
   {
-   "secao": "criado",
+   "secao": "prontos",
    "serie": "JESUS",
    "parte": "P9",
    "titulo": "DOIS CAFÉS",
    "cor": "#EE1844",
    "img": "img/jesus-p09-dois-cafes-semparte.jpg",
-   "estado": "criado",
+   "estado": "pronto",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-10/out/jesus-p09-dois-cafes.mp4",
-   "nota": "Render final 18/12 01:28 (cenário fixo) · capa sem PARTE"
+   "nota": "AGENDADO pela API no @lucas.inmotions 18/12 21h (Play 1 h antes)",
+   "conta": "lucas",
+   "agenda": "2026-12-18T21:00"
   },
   {
    "secao": "prontos",
@@ -1677,15 +1679,17 @@
    "nota": "AGENDADO pela API no @duardo.odu 18/12 21h (Play 20h)"
   },
   {
-   "secao": "criado",
+   "secao": "prontos",
    "serie": "JESUS",
    "parte": "P10",
    "titulo": "A MARGARIDA",
    "cor": "#EE1844",
    "img": "img/jesus-p10-a-margarida.jpg",
-   "estado": "criado",
+   "estado": "pronto",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-11/out/jesus-p10-a-margarida.mp4",
-   "nota": "Pronto: mp4, leve e capa"
+   "nota": "AGENDADO pela API no @duardo.odu 20/12 12h (Play 1 h antes)",
+   "conta": "duardo",
+   "agenda": "2026-12-20T12:00"
   },
   {
    "secao": "prontos",
@@ -1701,15 +1705,17 @@
    "agenda": "2026-12-19T12:00"
   },
   {
-   "secao": "criado",
+   "secao": "prontos",
    "serie": "JESUS",
    "parte": "P12",
    "titulo": "A PIPA",
    "cor": "#EE1844",
    "img": "img/jesus-p12-a-pipa.jpg",
-   "estado": "criado",
+   "estado": "pronto",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-13/out/jesus-p12-a-pipa.mp4",
-   "nota": "Pronto: mp4, leve e capa"
+   "nota": "AGENDADO pela API no @lucas.inmotions 19/12 14h (Play 1 h antes)",
+   "conta": "lucas",
+   "agenda": "2026-12-19T14:00"
   },
   {
    "secao": "prontos",
@@ -2055,7 +2061,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",

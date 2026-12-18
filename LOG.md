@@ -2,6 +2,16 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 01:50 · Lucas (Claude)
+JESUS P9 (@lucas 18/12 21h), P10 (@duardo 20/12 12h), P12 (@lucas 19/12 14h) agendados
+
+- novo: JESUS P9 [lucas] em prontos
+- novo: JESUS P12 [lucas] em prontos
+- novo: JESUS P10 [duardo] em prontos
+- saiu: JESUS P10 (estava em criado)
+- saiu: JESUS P9 (estava em criado)
+- saiu: JESUS P12 (estava em criado)
+
 ## 2026-12-18 01:42 · Claude
 JESUS P18 → codigo: Kelly, cozinha industrial e a pilha de pratos
 
