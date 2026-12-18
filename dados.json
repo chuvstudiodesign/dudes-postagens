@@ -1978,7 +1978,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",
@@ -2607,6 +2607,18 @@
    "origem": "agenda",
    "id": "gincana-p01",
    "img": "img/cal-gincana-p01.jpg"
+  },
+  {
+   "quando": "2026-12-19T17:00",
+   "conta": "duardo",
+   "serie": "NÃO DESÇA",
+   "parte": "P1",
+   "titulo": "O Alerta",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "naodesca-p01",
+   "img": "img/cal-naodesca-p01.jpg"
   },
   {
    "quando": "2026-12-19T17:00",
