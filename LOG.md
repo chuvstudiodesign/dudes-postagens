@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 05:27 · Claude
+JESUS P25 → codigo: Cida, banca de chaveiro e a cena
+
+- JESUS P25: estado 'vozes' → 'codigo'
+
 ## 2026-12-18 05:22 · Claude
 JESUS P26 → codigo: Wesley + posto à noite + cena
 
