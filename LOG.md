@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 01:52 · Claude
+JESUS P19 → som: som pronto: lago, píer, peixes (CC0)
+
+- JESUS P19: estado 'codigo' → 'som'
+
 ## 2026-12-18 01:50 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
