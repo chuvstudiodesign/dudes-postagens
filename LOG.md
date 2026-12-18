@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 05:52 · Claude
+JESUS P26 → doublecheck: 1º double check: prévia three.js v2 + quadros Blender
+
+- JESUS P26: estado 'som' → 'doublecheck'
+
 ## 2026-12-18 05:49 · Claude
 JESUS P25 → som: Som: rua de manhã, máquina de chave, molho, ônibus
 
