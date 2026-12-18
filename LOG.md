@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 04:44 · Claude
+JESUS P23 → som: som do ateliê: torno, barro, pássaros, música
+
+- JESUS P23: estado 'vozes' → 'codigo'
+
 ## 2026-12-18 04:43 · Claude
 JESUS P24 → codigo: personagem Thiago, pista de atletismo à noite e cena
 
