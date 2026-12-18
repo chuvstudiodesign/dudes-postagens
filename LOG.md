@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 23:32 · Lucas (Claude)
+Troca @duardo: COPO CERTO 18/12 12h ↔ ÚLTIMA NOITE QUENTE P2 19/12 21h
+
+- A ÚLTIMA NOITE QUENTE P2 [duardo]: agenda '2026-12-18T12:00' → '2026-12-19T21:00'
+- COPO CERTO P1 [duardo]: agenda '2026-12-19T21:00' → '2026-12-18T12:00'
+- COPO CERTO P1 [duardo]: nota 'Aprovado 17/12 · AGENDADO pela API no @duardo.odu 19/12 21h (Play 20h)' → 'AGENDADO pela API no @duardo.odu 18/12 12h (Play 11h)'
+
 ## 2026-12-17 23:24 · Claude
 JESUS P14 → renderizando: Blender EEVEE, 816 quadros
 
