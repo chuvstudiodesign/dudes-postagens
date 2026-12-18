@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 05:22 · Claude
+JESUS P26 → codigo: Wesley + posto à noite + cena
+
+- JESUS P26: estado 'vozes' → 'codigo'
+
 ## 2026-12-18 05:20 · Claude
 JESUS P24 → doublecheck: 1º double check zerado, pronto para render final
 
