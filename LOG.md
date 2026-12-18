@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 08:01 · Claude
+JESUS P29 → doublecheck: 1º double check zerado (prévia v5 + Blender bl1-bl3); pronto p/ render final
+
+- JESUS P29: estado 'som' → 'doublecheck'
+
 ## 2026-12-18 07:35 · Claude
 JESUS P29 → som: mix com gravações reais: vento, biruta, motor e decolagem (-16 LUFS)
 
