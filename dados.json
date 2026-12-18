@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T21:37",
+ "atualizado": "2026-12-17T23:03",
  "itens": [
   {
    "secao": "criado",
@@ -1797,7 +1797,7 @@
    "parte": "P14",
    "titulo": "O FAROL",
    "cor": "#EE1844",
-   "img": "img/jesus-p07-a-mala-semparte.jpg",
+   "img": "",
    "estado": "som",
    "fazendo": "mar, vento, flanela, mecanismo e barco (CC0), -16 LUFS",
    "desde": "2026-12-17T21:37"
@@ -1808,7 +1808,7 @@
    "parte": "P13",
    "titulo": "O IPÊ",
    "cor": "#EE1844",
-   "img": "img/jesus-p07-a-mala-semparte.jpg",
+   "img": "",
    "estado": "som",
    "fazendo": "praça à tarde: passarinhos, pombos, crianças longe (CC0), mix -16 LUFS",
    "desde": "2026-12-17T21:30"
@@ -1857,7 +1857,8 @@
   "TINTA": "Lucas",
   "GINCANA": "Lucas",
   "JESUS": "Lucas",
-  "NÃO DESÇA": "Lucas"
+  "NÃO DESÇA": "Lucas",
+  "COPO CERTO": "Lucas"
  },
  "contas": {
   "MIGALHA": [
@@ -1994,7 +1995,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",

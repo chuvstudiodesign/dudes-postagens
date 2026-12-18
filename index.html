@@ -57,6 +57,12 @@ h2 small{font:400 .6em/1 Anton,Impact,sans-serif;color:var(--red)}
 .card{display:flex;flex-direction:column;background:var(--s1);border:1px solid var(--ln);border-radius:var(--r);box-shadow:4px 4px 0 var(--sh);overflow:hidden;min-width:0}
 .th{position:relative;aspect-ratio:9/16;background:#000;border-bottom:3px solid var(--cor)}
 .th img{width:100%;height:100%;object-fit:cover}
+.semcapa{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:14px;text-align:center;
+  background:radial-gradient(circle at 50% 38%,color-mix(in srgb,var(--cor) 38%,#15151b),#0d0d12 72%);color:#fff}
+.semcapa svg{width:42px;height:42px;padding:12px;border-radius:50%;background:var(--cor);color:#0b0809;box-sizing:content-box}
+.semcapa b{font:400 26px/1.02 Anton,Impact,sans-serif;letter-spacing:.01em}
+.semcapa small{font:700 13px/1.2 Inter;color:#e6e6ee}
+.semcapa em{font:700 10px/1 Inter;letter-spacing:.08em;text-transform:uppercase;color:#a9a9b6;font-style:normal}
 .th::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.7));pointer-events:none}
 .selo{position:absolute;z-index:1;left:8px;bottom:8px;font:400 26px/1 Anton,Impact,sans-serif;letter-spacing:.01em;color:#0b0809;background:var(--cor);
   border-radius:var(--r2);padding:6px 9px 5px;box-shadow:3px 3px 0 #000}
@@ -273,7 +279,7 @@ function cartao(it, todos, idx) {
   const finder = vid && LOCAL ? `<button class="finder" type="button" data-finder="${idx}" title="Mostrar o arquivo no Finder" aria-label="Mostrar no Finder">${svg("pasta", 13)}Finder</button>` : "";
   return `<article class="card${vid ? " tem-video" : ""}" style="--cor:${esc(it.cor || "#EE1844")}" data-serie="${esc(it.serie)}" data-parte="${esc(it.parte)}">
     <div class="th"${vid ? ` data-tocar="${esc(it.parte)}" tabindex="0" role="button" aria-label="Tocar ${esc(it.serie)} ${esc(it.parte)}"` : ""}>
-      ${it.img ? `<img src="${esc(it.img)}" alt="${esc(it.serie)} ${esc(it.parte)}" loading="lazy">` : ""}
+      ${it.img ? `<img src="${esc(it.img)}" alt="${esc(it.serie)} ${esc(it.parte)}" loading="lazy">` : `<div class="semcapa">${svg("play", 34)}<b>${esc(it.serie)}</b><small>${esc(it.titulo || "")}</small><em>sem capa ainda</em></div>`}
       ${prox ? `<div class="prox"><span class="${prox.cls}">${svg(prox.cls === "pr" ? "pronto" : "relogio", 12)}${esc(prox.txt)}</span></div>` : ""}
       ${vid ? `<span class="play" aria-hidden="true">${svg("play", 16)}</span>` : ""}
       <span class="selo">${esc(it.parte)}</span>
@@ -337,7 +343,8 @@ let CONTA = (new URLSearchParams(location.search).get("conta")) || localStorage.
 if (!NOMES_CONTA[CONTA]) CONTA = "duardo";
 let QUEM = (new URLSearchParams(location.search).get("quem")) || localStorage.getItem("quem") || "todos";
 const doQuem = (it, q) => q === "todos" || chave(RESP[chave(it.serie)] || "").toLowerCase() === q;
-const daConta = (it, c) => it.conta ? it.conta === c : (CONTAS[chave(it.serie)] || ["duardo"]).includes(c);
+// CEO 17/12: o que está em Criando ou Em análise aparece nas DUAS contas (ainda é trabalho de revisão).
+const daConta = (it, c) => (it.secao === "criado" || it.secao === "analise") ? true : it.conta ? it.conta === c : (CONTAS[chave(it.serie)] || ["duardo"]).includes(c);
 let ULTIMO = null;
 // Aba "Agendado" (só visual; os dados continuam em secao "prontos", como o agendador do Mac espera).
 // Regra do CEO 16/12 (2ª): NÃO existe aba Agendado. Pronto para postar = agendado; tudo agendado aparece só em "Pronto para postar".

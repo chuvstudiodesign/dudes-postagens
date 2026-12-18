@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 23:03 · Lucas (Claude)
+Criando e Em análise aparecem nas duas contas; cartão sem capa ganha ícone; COPO CERTO → Lucas
+
+- JESUS P13: img 'img/jesus-p07-a-mala-semparte.jpg' → ''
+- JESUS P14: img 'img/jesus-p07-a-mala-semparte.jpg' → ''
+- responsaveis COPO CERTO: None → Lucas
+
 ## 2026-12-17 21:37 · Claude
 JESUS P14 → som: mar, vento, flanela, mecanismo e barco (CC0), -16 LUFS
 
