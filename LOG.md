@@ -2,6 +2,20 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 20:59 · Agendador do Mac
+JESUS P9 postado no @lucas.inmotions (agendador)
+
+- saiu: JESUS P3 [lucas] (estava em postadas)
+- JESUS P9 [lucas]: prontos → postadas
+- JESUS P9 [lucas]: agenda '2026-12-18T21:00' → ''
+- JESUS P9 [lucas]: postado '' → '2026-12-18'
+- JESUS P9 [lucas]: nota 'AGENDADO pela API no @lucas.inmotions 18/12 21h (Play 1 h antes)' → 'No Instagram 18/12 20:59 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhG_PJCBygh/)'
+- JESUS P9 [lucas]: episódio P1 entrou na lista
+- JESUS P9 [lucas]: episódio P2 entrou na lista
+- JESUS P9 [lucas]: episódio P3 entrou na lista
+- JESUS P9 [lucas]: episódio P7 entrou na lista
+- JESUS P9 [lucas]: episódio P9 entrou na lista
+
 ## 2026-12-18 19:06 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
