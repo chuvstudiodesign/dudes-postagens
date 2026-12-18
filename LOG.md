@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 02:49 · Claude
+JESUS P20 → som: mix −16 LUFS: cidade longe, geladeira, relógio, bebê respirando
+
+- JESUS P20: estado 'codigo' → 'som'
+
 ## 2026-12-18 02:46 · Claude
 JESUS P21 → som: chiado de rádio real CC0, passarinhos e mix -16 LUFS
 
