@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-18 12:01 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- (sem mudança nos itens; só texto ou ordem)
+
+## 2026-12-18 12:01 · Agendador do Mac
 ALTO-FALANTE P2 postado no @lucas.inmotions (agendador)
 
 - saiu: ALTO-FALANTE P1 (estava em postadas)
