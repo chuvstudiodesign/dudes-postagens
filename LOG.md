@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 03:52 · Claude
+JESUS P22 → doublecheck: prévia three.js e testes no Blender
+
+- JESUS P22: estado 'som' → 'doublecheck'
+
 ## 2026-12-18 03:36 · Claude
 JESUS P22 → som: ambiente do parque, patos, celular vibrando e mix
 
