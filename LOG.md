@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 23:23 · Claude
+JESUS P14 → doublecheck: 1º double check zerado (prévia + Blender); pronto pro render final
+
+- JESUS P14: estado 'som' → 'doublecheck'
+
 ## 2026-12-17 23:11 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 

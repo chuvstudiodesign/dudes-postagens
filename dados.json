@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T23:11",
+ "atualizado": "2026-12-17T23:23",
  "itens": [
   {
    "secao": "criado",
@@ -1800,9 +1800,9 @@
    "titulo": "O FAROL",
    "cor": "#EE1844",
    "img": "",
-   "estado": "som",
-   "fazendo": "mar, vento, flanela, mecanismo e barco (CC0), -16 LUFS",
-   "desde": "2026-12-17T21:37"
+   "estado": "doublecheck",
+   "fazendo": "1º double check zerado (prévia + Blender); pronto pro render final",
+   "desde": "2026-12-17T23:23"
   },
   {
    "secao": "criado",
@@ -2000,7 +2000,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",
