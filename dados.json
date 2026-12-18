@@ -1938,9 +1938,9 @@
    "titulo": "A CHAVE",
    "cor": "#EE1844",
    "img": "img/jesus-p07-a-mala-semparte.jpg",
-   "estado": "som",
-   "fazendo": "Som: rua de manhã, máquina de chave, molho, ônibus",
-   "desde": "2026-12-18T05:49"
+   "estado": "doublecheck",
+   "fazendo": "1º double check: prévias e testes no Blender",
+   "desde": "2026-12-18T05:52"
   },
   {
    "secao": "criado",
