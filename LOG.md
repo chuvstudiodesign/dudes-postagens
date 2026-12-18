@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 23:53 · Claude
+JESUS P16 → doublecheck: 1º DOUBLE CHECK: prévia v1 e quadros no Blender
+
+- JESUS P16: estado 'som' → 'doublecheck'
+
 ## 2026-12-17 23:52 · Claude
 JESUS P16 → som: jardim, tesoura de poda e mangueira (CC0)
 
