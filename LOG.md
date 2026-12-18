@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 05:49 · Claude
+JESUS P25 → som: Som: rua de manhã, máquina de chave, molho, ônibus
+
+- JESUS P25: estado 'codigo' → 'som'
+
 ## 2026-12-18 05:44 · Claude
 JESUS P26 → som: som do posto à noite (CC0) + mix
 
