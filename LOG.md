@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 02:02 · Claude
+JESUS P18 → som: cozinha, água, exaustor, louça (CC0) · −16 LUFS
+
+- JESUS P18: estado 'doublecheck' → 'som'
+
 ## 2026-12-18 01:59 · Claude
 JESUS P18 → doublecheck: prévia v1 three.js
 
