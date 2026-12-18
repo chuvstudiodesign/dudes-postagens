@@ -2,6 +2,15 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 19:06 · Agendador do Mac
+NÃO PARA P1 postado no @duardo.odu (agendador)
+
+- NÃO PARA P1 [duardo]: prontos → postadas
+- NÃO PARA P1 [duardo]: agenda '2026-12-18T19:00' → ''
+- NÃO PARA P1 [duardo]: postado '' → '2026-12-18'
+- NÃO PARA P1 [duardo]: nota 'V2 aprovada (16/12): personagens no estilo RAIZ, 56 s, PULAR NA KOMBI × CORRER PELO POSTE · AGENDADO pela API no @duardo.odu: 18/12 às 17h · Play 16h' → 'No Instagram 18/12 19:06 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhGyRFbCIuU/)'
+- NÃO PARA P1 [duardo]: episódio P1 entrou na lista
+
 ## 2026-12-18 19:00 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 

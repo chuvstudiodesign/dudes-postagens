@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-18T19:00",
+ "atualizado": "2026-12-18T19:06",
  "itens": [
   {
    "secao": "criado",
@@ -1361,17 +1361,26 @@
    ]
   },
   {
-   "secao": "prontos",
+   "secao": "postadas",
    "serie": "NÃO PARA",
    "parte": "P1",
    "titulo": "Meio-Dia",
    "cor": "#FF7A1A",
    "img": "img/naopara-p1-capa-v2.jpg",
-   "estado": "pronto",
+   "estado": "postado",
    "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep01-v2.mp4",
-   "nota": "V2 aprovada (16/12): personagens no estilo RAIZ, 56 s, PULAR NA KOMBI × CORRER PELO POSTE · AGENDADO pela API no @duardo.odu: 18/12 às 17h · Play 16h",
-   "agenda": "2026-12-18T19:00",
-   "conta": "duardo"
+   "nota": "No Instagram 18/12 19:06 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhGyRFbCIuU/)",
+   "conta": "duardo",
+   "postado": "2026-12-18",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "Meio-Dia",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep01-v2.mp4"
+    }
+   ]
   },
   {
    "secao": "criado",
