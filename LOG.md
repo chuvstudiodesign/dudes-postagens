@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 23:47 · Claude
+JESUS P15 → som: ambiente de rua de bairro, cachorro longe, bicicleta (CC0)
+
+- JESUS P15: estado 'codigo' → 'som'
+
 ## 2026-12-17 23:42 · Claude
 JESUS P9 → renderizando: Blender EEVEE, 943 quadros
 
