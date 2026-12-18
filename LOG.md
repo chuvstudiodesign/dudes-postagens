@@ -2,6 +2,18 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 17:03 · Agendador do Mac
+ROCINHA P3 postado no @duardo.odu (agendador)
+
+- saiu: ROCINHA P2 (estava em postadas)
+- ROCINHA P3 [duardo]: prontos → postadas
+- ROCINHA P3 [duardo]: agenda '2026-12-18T17:00' → ''
+- ROCINHA P3 [duardo]: postado '' → '2026-12-18'
+- ROCINHA P3 [duardo]: nota 'V7 do Drive PARA POSTAR (16/12) · capa nova padrão v2 "A FUGA" · AGENDADO pela API no @duardo.odu 16/12 19h · Play 18h · escolha ESQUERDA: VIDIGAL × PARAR NA BLITZ' → 'No Instagram 18/12 17:03 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhGkKD4B7Th/)'
+- ROCINHA P3 [duardo]: episódio P1 entrou na lista
+- ROCINHA P3 [duardo]: episódio P2 entrou na lista
+- ROCINHA P3 [duardo]: episódio P3 entrou na lista
+
 ## 2026-12-18 16:58 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 

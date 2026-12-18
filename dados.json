@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-18T16:58",
+ "atualizado": "2026-12-18T17:03",
  "itens": [
   {
    "secao": "criado",
@@ -180,17 +180,40 @@
    "conta": "lucas"
   },
   {
-   "secao": "prontos",
+   "secao": "postadas",
    "serie": "ROCINHA",
    "parte": "P3",
    "titulo": "A Fuga",
-   "estado": "pronto",
+   "estado": "postado",
    "img": "img/rocinha-p3-capa-v3.jpg",
    "cor": "#FF6B2C",
-   "nota": "V7 do Drive PARA POSTAR (16/12) · capa nova padrão v2 \"A FUGA\" · AGENDADO pela API no @duardo.odu 16/12 19h · Play 18h · escolha ESQUERDA: VIDIGAL × PARAR NA BLITZ",
-   "agenda": "2026-12-18T17:00",
+   "nota": "No Instagram 18/12 17:03 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhGkKD4B7Th/)",
    "conta": "duardo",
-   "video": "/Volumes/PortableSSD/Animation/novas-drive/rocinha/drive-1612/ep03.mp4"
+   "video": "/Volumes/PortableSSD/Animation/novas-drive/rocinha/drive-1612/ep03.mp4",
+   "postado": "2026-12-18",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "O Apagão",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/rocinha/out-drive/rocinha-ep01.mp4"
+    },
+    {
+     "parte": "P2",
+     "titulo": "Pezinho",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/rocinha/out-drive/rocinha-ep02.mp4"
+    },
+    {
+     "parte": "P3",
+     "titulo": "A Fuga",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/novas-drive/rocinha/drive-1612/ep03.mp4"
+    }
+   ]
   },
   {
    "secao": "analise",
@@ -532,34 +555,6 @@
      "insta": true,
      "dudes": true,
      "video": "/Volumes/PortableSSD/Animation/reels/reel-06-enchente/out/reel-06-enchente-parte4-leve.mp4"
-    }
-   ]
-  },
-  {
-   "secao": "postadas",
-   "serie": "ROCINHA",
-   "parte": "P2",
-   "titulo": "Pezinho",
-   "estado": "postado",
-   "img": "img/rocinha-p2-capa-v2.jpg",
-   "cor": "#FF6B2C",
-   "nota": "No Instagram 10/12 e no DUDE’S Play 14/12 · capa padrão v2 · trocar a capa no Instagram",
-   "video": "/Volumes/PortableSSD/Animation/rocinha/out-drive/rocinha-ep02.mp4",
-   "postado": "2026-12-10",
-   "eps": [
-    {
-     "parte": "P1",
-     "titulo": "O Apagão",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/rocinha/out-drive/rocinha-ep01.mp4"
-    },
-    {
-     "parte": "P2",
-     "titulo": "Pezinho",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/rocinha/out-drive/rocinha-ep02.mp4"
     }
    ]
   },
