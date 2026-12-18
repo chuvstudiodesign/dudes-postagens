@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 08:03 · Claude
+JESUS P30 → codigo: Edinho, estrada à noite e cena
+
+- JESUS P30: estado 'vozes' → 'codigo'
+
 ## 2026-12-18 08:01 · Claude
 JESUS P29 → doublecheck: 1º double check zerado (prévia v5 + Blender bl1-bl3); pronto p/ render final
 
