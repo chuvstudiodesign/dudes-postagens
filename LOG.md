@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 02:23 · Claude
+JESUS P18 → doublecheck: 1º DOUBLE CHECK zerado; pronto para render final
+
+- JESUS P18: estado 'som' → 'doublecheck'
+
 ## 2026-12-18 02:21 · Claude
 JESUS P20 → codigo: personagem Carla com a bebê, sala às 3h e cena
 
