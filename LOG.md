@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 01:00 · Claude
+JESUS P12 → criado: Pronto: mp4, leve e capa
+
+- JESUS P12: estado 'renderizando' → 'criado'
+- JESUS P12: nota '' → 'Pronto: mp4, leve e capa'
+
 ## 2026-12-18 00:58 · Claude
 JESUS P17 → codigo: Dona Célia, ateliê e cena
 
