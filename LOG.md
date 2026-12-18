@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-18 08:40 · Claude
+JESUS P31 → doublecheck: 1º DOUBLE CHECK: prévia v1 e testes Blender
+
+- JESUS P31: estado 'som' → 'doublecheck'
+
+## 2026-12-18 08:40 · Claude
 JESUS P31 → som: Som real: metrô, trens, ding, batida no violão, dedilhado
 
 - JESUS P31: estado 'codigo' → 'som'
