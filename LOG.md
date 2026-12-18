@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 03:12 · Claude
+JESUS P21 → doublecheck: 1º double check zerado: 12 bugs corrigidos, pronto para o render
+
+- JESUS P21: estado 'som' → 'doublecheck'
+
 ## 2026-12-18 02:49 · Claude
 JESUS P20 → som: mix −16 LUFS: cidade longe, geladeira, relógio, bebê respirando
 
