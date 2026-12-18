@@ -2000,7 +2000,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",
@@ -2677,6 +2677,18 @@
    "origem": "agenda",
    "id": "furacao-p03",
    "img": "img/cal-furacao-p03.jpg"
+  },
+  {
+   "quando": "2026-12-19T21:00",
+   "conta": "duardo",
+   "serie": "COPO CERTO",
+   "parte": "P1",
+   "titulo": "A Troca",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "copocerto-p01",
+   "img": "img/cal-copocerto-p01.jpg"
   },
   {
    "quando": "2026-12-20T12:00",
