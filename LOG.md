@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-18 01:52 · Claude
+JESUS P19 → doublecheck: 1º double check: prévia v1
+
+- JESUS P19: estado 'som' → 'doublecheck'
+
+## 2026-12-18 01:52 · Claude
 JESUS P19 → som: som pronto: lago, píer, peixes (CC0)
 
 - JESUS P19: estado 'codigo' → 'som'
