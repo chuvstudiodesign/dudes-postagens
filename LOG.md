@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 23:04 · Lucas (Claude)
+Capa no COPO CERTO P1; regra: todo episódio termina com capa
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-17 23:04 · Claude
 JESUS P10 → renderizando: Blender EEVEE, 817 quadros
 
