@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-18 07:35 · Claude
+JESUS P29 → som: mix com gravações reais: vento, biruta, motor e decolagem (-16 LUFS)
+
+- JESUS P29: estado 'codigo' → 'som'
+
+## 2026-12-18 07:35 · Claude
 JESUS P16 → criado: Pronto: mp4, leve e capa
 
 - JESUS P16: estado 'renderizando' → 'criado'

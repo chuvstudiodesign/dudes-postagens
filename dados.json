@@ -1982,9 +1982,9 @@
    "titulo": "O AVIÃO",
    "cor": "#EE1844",
    "img": "img/jesus-p07-a-mala-semparte.jpg",
-   "estado": "codigo",
-   "fazendo": "Raquel, mirante do aeroporto e avião decolando; prévia v1",
-   "desde": "2026-12-18T07:29"
+   "estado": "som",
+   "fazendo": "mix com gravações reais: vento, biruta, motor e decolagem (-16 LUFS)",
+   "desde": "2026-12-18T07:35"
   },
   {
    "secao": "criado",
