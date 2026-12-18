@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 16:57 · Agendador do Mac
+PLANTÃO P7 postado no @lucas.inmotions (agendador)
+
+- novo: PLANTÃO P7 [lucas] em postadas
+- saiu: PLANTÃO P6 [lucas] (estava em postadas)
+
 ## 2026-12-18 14:04 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 

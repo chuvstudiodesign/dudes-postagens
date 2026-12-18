@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-18T14:04",
+ "atualizado": "2026-12-18T16:57",
  "itens": [
   {
    "secao": "criado",
@@ -898,14 +898,14 @@
   {
    "secao": "postadas",
    "serie": "PLANTÃO",
-   "parte": "P6",
-   "titulo": "A Escada",
+   "parte": "P7",
+   "titulo": "A Estrada",
    "estado": "postado",
-   "nota": "No Instagram 16/12 17:00 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhBaQx6TD7g/)",
-   "img": "img/planto-p6-lucas.jpg",
+   "nota": "No Instagram 18/12 16:57 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhGjlZYBXKo/)",
+   "img": "img/planto-p7-lucas.jpg",
    "origem": "capas/padrao-novo/finais/duardo.odu/11-plantao-p05-a-laje.jpg",
    "cor": "#39FF88",
-   "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep06 - A Escada.mp4",
+   "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep07 - A Estrada.mp4",
    "eps": [
     {
      "parte": "P1",
@@ -952,7 +952,7 @@
     {
      "parte": "P7",
      "titulo": "A Estrada",
-     "insta": false,
+     "insta": true,
      "dudes": true,
      "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep07 - A Estrada.mp4"
     },
@@ -1006,7 +1006,7 @@
      "video": "/Volumes/PortableSSD/Animation/plantao/out/PLANTÃO Ep14 V5.mp4"
     }
    ],
-   "postado": "2026-12-16",
+   "postado": "2026-12-18",
    "conta": "lucas"
   },
   {
