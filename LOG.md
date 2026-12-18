@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-18 04:12 · Claude
+JESUS P31 → roteiro: roteiro pronto
+
+- novo: JESUS P31 em criado
+
+## 2026-12-18 04:12 · Claude
 JESUS P30 → roteiro: roteiro pronto
 
 - novo: JESUS P30 em criado
