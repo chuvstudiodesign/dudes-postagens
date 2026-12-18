@@ -2,6 +2,15 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 01:41 · Lucas (Claude)
+JESUS P9 DOIS CAFÉS, P10 A MARGARIDA e P12 A PIPA prontos em Criando, com capa sem PARTE
+
+- JESUS P9: estado 'renderizando' → 'criado'
+- JESUS P9: nota '' → 'Render final 18/12 01:28 (cenário fixo) · capa sem PARTE'
+- JESUS P9: img '' → 'img/jesus-p09-dois-cafes-semparte.jpg'
+- JESUS P12: img '' → 'img/jesus-p12-a-pipa.jpg'
+- JESUS P10: img '' → 'img/jesus-p10-a-margarida.jpg'
+
 ## 2026-12-18 01:31 · Claude
 JESUS P19 → codigo: Júlia, píer no lago e cena
 

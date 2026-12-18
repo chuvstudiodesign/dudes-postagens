@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-18T01:31",
+ "atualizado": "2026-12-18T01:41",
  "itens": [
   {
    "secao": "criado",
@@ -1658,10 +1658,10 @@
    "parte": "P9",
    "titulo": "DOIS CAFÉS",
    "cor": "#EE1844",
-   "img": "",
-   "estado": "renderizando",
-   "fazendo": "Blender EEVEE, 943 quadros",
-   "desde": "2026-12-17T23:42"
+   "img": "img/jesus-p09-dois-cafes-semparte.jpg",
+   "estado": "criado",
+   "video": "/Volumes/PortableSSD/Animation/excecao/video-10/out/jesus-p09-dois-cafes.mp4",
+   "nota": "Render final 18/12 01:28 (cenário fixo) · capa sem PARTE"
   },
   {
    "secao": "prontos",
@@ -1682,7 +1682,7 @@
    "parte": "P10",
    "titulo": "A MARGARIDA",
    "cor": "#EE1844",
-   "img": "",
+   "img": "img/jesus-p10-a-margarida.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-11/out/jesus-p10-a-margarida.mp4",
    "nota": "Pronto: mp4, leve e capa"
@@ -1706,7 +1706,7 @@
    "parte": "P12",
    "titulo": "A PIPA",
    "cor": "#EE1844",
-   "img": "",
+   "img": "img/jesus-p12-a-pipa.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-13/out/jesus-p12-a-pipa.mp4",
    "nota": "Pronto: mp4, leve e capa"
@@ -2044,7 +2044,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",
