@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 08:11 · Claude
+JESUS P31 → codigo: Caio, estação de metrô e cena
+
+- JESUS P31: estado 'vozes' → 'codigo'
+
 ## 2026-12-18 08:03 · Claude
 JESUS P30 → codigo: Edinho, estrada à noite e cena
 
