@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 06:01 · Claude
+JESUS P27 → codigo: personagem Dona Hilda, relojoaria e cena
+
+- JESUS P27: estado 'vozes' → 'codigo'
+
 ## 2026-12-18 05:52 · Claude
 JESUS P25 → doublecheck: 1º double check: prévias e testes no Blender
 
