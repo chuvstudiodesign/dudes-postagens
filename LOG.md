@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 23:36 · Claude
+JESUS P15 → codigo: personagem Duda, bicicleta e rua de bairro
+
+- novo: JESUS P15 em criado
+
 ## 2026-12-17 23:35 · Claude
 JESUS P16 → codigo: personagem Seu Ivo e jardim
 
