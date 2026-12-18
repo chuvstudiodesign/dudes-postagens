@@ -1828,9 +1828,9 @@
    "titulo": "A PODA",
    "cor": "#EE1844",
    "img": "img/jesus-p07-a-mala-semparte.jpg",
-   "estado": "doublecheck",
-   "fazendo": "1º DOUBLE CHECK zerado; pronto para o render final",
-   "desde": "2026-12-18T00:53"
+   "estado": "renderizando",
+   "fazendo": "Blender EEVEE, 823 quadros",
+   "desde": "2026-12-18T04:05"
   },
   {
    "secao": "criado",
