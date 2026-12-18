@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 03:36 · Claude
+JESUS P22 → som: ambiente do parque, patos, celular vibrando e mix
+
+- JESUS P22: estado 'codigo' → 'som'
+
 ## 2026-12-18 03:16 · Claude
 JESUS P22 → codigo: personagem Clara, cenário do parque e cena
 
