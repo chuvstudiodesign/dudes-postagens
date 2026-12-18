@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-18T17:03",
+ "atualizado": "2026-12-18T19:00",
  "itens": [
   {
    "secao": "criado",
@@ -415,15 +415,15 @@
   {
    "secao": "postadas",
    "serie": "BATATINHA",
-   "parte": "P3",
-   "titulo": "O Apito",
+   "parte": "P4",
+   "titulo": "O Cano",
    "estado": "postado",
-   "img": "img/batatinha-p3.jpg",
+   "img": "img/batatinha-p4.jpg",
    "cor": "#6BFF4F",
-   "nota": "No Instagram 17/12 12:02 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhDc5x0tbuK/)",
-   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep03-v4.mp4",
+   "nota": "No Instagram 18/12 19:00 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhGxn00B2D9/)",
+   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep04-v4.mp4",
    "conta": "lucas",
-   "postado": "2026-12-17",
+   "postado": "2026-12-18",
    "eps": [
     {
      "parte": "P1",
@@ -445,21 +445,15 @@
      "insta": true,
      "dudes": true,
      "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep03-v4.mp4"
+    },
+    {
+     "parte": "P4",
+     "titulo": "O Cano",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep04-v4.mp4"
     }
    ]
-  },
-  {
-   "secao": "prontos",
-   "serie": "BATATINHA",
-   "parte": "P4",
-   "titulo": "O Cano",
-   "estado": "pronto",
-   "img": "img/batatinha-p4.jpg",
-   "cor": "#6BFF4F",
-   "nota": "V4 aprovada · AGENDADO pela API no @lucas.inmotions: 17/12 às 19h (legenda: Batatinha Epi: 04 #fyp #pov #viralreels)",
-   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep04-v4.mp4",
-   "agenda": "2026-12-18T19:00",
-   "conta": "lucas"
   },
   {
    "secao": "prontos",
