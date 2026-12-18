@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-18 17:03 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- (sem mudança nos itens; só texto ou ordem)
+
+## 2026-12-18 17:03 · Agendador do Mac
 ROCINHA P3 postado no @duardo.odu (agendador)
 
 - saiu: ROCINHA P2 (estava em postadas)
