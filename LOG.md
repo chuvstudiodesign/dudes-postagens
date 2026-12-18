@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 21:30 · Claude
+JESUS P13 → codigo: Seu Antônio, praça com ipê, cena e câmeras
+
+- novo: JESUS P13 em criado
+
 ## 2026-12-17 21:25 · Claude
 JESUS P14 → codigo: personagem Nina, farol e cena
 

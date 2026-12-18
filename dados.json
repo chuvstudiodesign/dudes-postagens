@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-17T21:25",
+ "atualizado": "2026-12-17T21:30",
  "itens": [
   {
    "secao": "criado",
@@ -1801,6 +1801,17 @@
    "estado": "codigo",
    "fazendo": "personagem Nina, farol e cena",
    "desde": "2026-12-17T21:25"
+  },
+  {
+   "secao": "criado",
+   "serie": "JESUS",
+   "parte": "P13",
+   "titulo": "O IPÊ",
+   "cor": "#EE1844",
+   "img": "img/jesus-p07-a-mala-semparte.jpg",
+   "estado": "codigo",
+   "fazendo": "Seu Antônio, praça com ipê, cena e câmeras",
+   "desde": "2026-12-17T21:30"
   }
  ],
  "responsaveis": {
