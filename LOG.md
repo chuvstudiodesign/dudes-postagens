@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 13:45 · Claude
+JESUS P20 → criado: Pronto: mp4, leve e capa
+
+- JESUS P20: estado 'renderizando' → 'criado'
+- JESUS P20: nota '' → 'Pronto: mp4, leve e capa'
+
 ## 2026-12-18 12:06 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
