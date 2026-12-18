@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 23:09 · Lucas
+COPO CERTO P1 → criado: final v2 pronto (render normal, música de suspense) + capa A TROCA
+
+- COPO CERTO P1: estado 'renderizando' → 'criado'
+- COPO CERTO P1: nota '' → 'final v2 pronto (render normal, música de suspense) + capa A TROCA'
+
 ## 2026-12-17 23:08 · Claude
 JESUS P13 → doublecheck: 1º DC: prévia v1 na fila
 
