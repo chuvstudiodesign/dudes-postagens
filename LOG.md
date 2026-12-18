@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 06:32 · Claude
+JESUS P27 → doublecheck: 1º DOUBLE CHECK: prévia v1 e testes no Blender
+
+- JESUS P27: estado 'som' → 'doublecheck'
+
 ## 2026-12-18 06:25 · Claude
 JESUS P27 → som: relojoaria: tique-taque real, corda do relógio, cuco CC0, mix −16 LUFS
 
