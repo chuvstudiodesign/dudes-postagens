@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 07:26 · Claude
+JESUS P28 → doublecheck: 1º double check: prévia three.js e quadros Blender
+
+- JESUS P28: estado 'som' → 'doublecheck'
+
 ## 2026-12-18 07:19 · Claude
 JESUS P18 → renderizando: Blender EEVEE, 816 quadros
 
