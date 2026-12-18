@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 00:53 · Claude
+JESUS P16 → doublecheck: 1º DOUBLE CHECK zerado; pronto para o render final
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-18 00:52 · Claude
 JESUS P15 → doublecheck: 1º double check zerado (prévia v2 + 11 quadros Blender)
 
