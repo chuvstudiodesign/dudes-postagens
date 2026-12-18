@@ -2728,8 +2728,8 @@
    "serie": "NÃO PARA",
    "parte": "P1",
    "titulo": "Meio-Dia",
-   "status": "agendado",
-   "link": null,
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DhGyRFbCIuU/",
    "origem": "agenda",
    "id": "naopara-p01",
    "img": "img/cal-naopara-p01.jpg"
