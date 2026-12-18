@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 01:59 · Claude
+JESUS P18 → doublecheck: prévia v1 three.js
+
+- JESUS P18: estado 'codigo' → 'doublecheck'
+
 ## 2026-12-18 01:52 · Claude
 JESUS P19 → doublecheck: 1º double check: prévia v1
 
