@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-18 14:04 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- (sem mudança nos itens; só texto ou ordem)
+
+## 2026-12-18 14:04 · Agendador do Mac
 JESUS P6 postado no @duardo.odu (agendador)
 
 - saiu: JESUS P4 [duardo] (estava em postadas)
