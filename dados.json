@@ -1811,8 +1811,8 @@
    "titulo": "O IPÊ",
    "cor": "#EE1844",
    "img": "",
-   "estado": "doublecheck",
-   "fazendo": "1º DC zerado: 166 quadros, 8 bugs corrigidos; pronto para render final",
+   "estado": "renderizando",
+   "fazendo": "Blender EEVEE, 863 quadros",
    "desde": "2026-12-17T23:34"
   }
  ],
@@ -2000,7 +2000,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",
