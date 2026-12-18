@@ -1919,6 +1919,17 @@
    "estado": "roteiro",
    "fazendo": "roteiro pronto",
    "desde": "2026-12-18T04:12"
+  },
+  {
+   "secao": "criado",
+   "serie": "JESUS",
+   "parte": "P24",
+   "titulo": "A RAIA",
+   "cor": "#EE1844",
+   "img": "img/jesus-p07-a-mala-semparte.jpg",
+   "estado": "roteiro",
+   "fazendo": "roteiro pronto",
+   "desde": "2026-12-18T04:12"
   }
  ],
  "responsaveis": {
