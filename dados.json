@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-18T09:26",
+ "atualizado": "2026-12-18T09:52",
  "itens": [
   {
    "secao": "criado",
@@ -1883,9 +1883,9 @@
    "titulo": "TRÊS DA MANHÃ",
    "cor": "#EE1844",
    "img": "img/jesus-p07-a-mala-semparte.jpg",
-   "estado": "doublecheck",
-   "fazendo": "1º double check: prévias three.js v1/v2 e Blender bl1/bl2",
-   "desde": "2026-12-18T03:12"
+   "estado": "renderizando",
+   "fazendo": "Blender EEVEE, 816 quadros",
+   "desde": "2026-12-18T09:52"
   },
   {
    "secao": "criado",
