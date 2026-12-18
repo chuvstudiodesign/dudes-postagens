@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-18 19:00 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- (sem mudança nos itens; só texto ou ordem)
+
+## 2026-12-18 19:00 · Agendador do Mac
 BATATINHA P4 postado no @lucas.inmotions (agendador)
 
 - saiu: BATATINHA P3 [lucas] (estava em postadas)
