@@ -2,6 +2,17 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 12:01 · Agendador do Mac
+ALTO-FALANTE P2 postado no @lucas.inmotions (agendador)
+
+- saiu: ALTO-FALANTE P1 (estava em postadas)
+- ALTO-FALANTE P2 [lucas]: prontos → postadas
+- ALTO-FALANTE P2 [lucas]: agenda '2026-12-18T12:00' → ''
+- ALTO-FALANTE P2 [lucas]: postado '' → '2026-12-18'
+- ALTO-FALANTE P2 [lucas]: nota 'V2 aprovada · AGENDADO pela API no @lucas.inmotions: 18/12 às 12h (legenda: Alto-Falante Epi: 02 #fyp #pov #viralreels)' → 'No Instagram 18/12 12:01 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhGBoChJb4k/)'
+- ALTO-FALANTE P2 [lucas]: episódio P1 entrou na lista
+- ALTO-FALANTE P2 [lucas]: episódio P2 entrou na lista
+
 ## 2026-12-18 09:55 · Claude
 JESUS P18 → criado: Pronto: mp4, leve e capa
 

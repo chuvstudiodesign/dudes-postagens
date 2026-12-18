@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-18T09:55",
+ "atualizado": "2026-12-18T12:01",
  "itens": [
   {
    "secao": "criado",
@@ -361,17 +361,33 @@
    ]
   },
   {
-   "secao": "prontos",
+   "secao": "postadas",
    "serie": "ALTO-FALANTE",
    "parte": "P2",
    "titulo": "A Rua",
-   "estado": "pronto",
+   "estado": "postado",
    "img": "img/altofalante-p2.jpg",
    "cor": "#6FD3FF",
-   "nota": "V2 aprovada · AGENDADO pela API no @lucas.inmotions: 18/12 às 12h (legenda: Alto-Falante Epi: 02 #fyp #pov #viralreels)",
+   "nota": "No Instagram 18/12 12:01 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhGBoChJb4k/)",
    "video": "/Volumes/PortableSSD/Animation/gelo/out/alto-falante-ep02-a-rua-vai-fechar-v2.mp4",
-   "agenda": "2026-12-18T12:00",
-   "conta": "lucas"
+   "conta": "lucas",
+   "postado": "2026-12-18",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "Corredor Dois",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/gelo/out/alto-falante-ep01-corredor-dois-v2.mp4"
+    },
+    {
+     "parte": "P2",
+     "titulo": "A Rua",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/gelo/out/alto-falante-ep02-a-rua-vai-fechar-v2.mp4"
+    }
+   ]
   },
   {
    "secao": "postadas",
@@ -714,27 +730,6 @@
     }
    ],
    "postado": "2026-12-08"
-  },
-  {
-   "secao": "postadas",
-   "serie": "ALTO-FALANTE",
-   "parte": "P1",
-   "titulo": "Corredor Dois",
-   "estado": "postado",
-   "img": "img/altofalante-p1.jpg",
-   "cor": "#6FD3FF",
-   "video": "/Volumes/PortableSSD/Animation/gelo/out/alto-falante-ep01-corredor-dois-v2.mp4",
-   "nota": "Instagram ✓ · no DUDE'S Play 07/12",
-   "eps": [
-    {
-     "parte": "P1",
-     "titulo": "Corredor Dois",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/gelo/out/alto-falante-ep01-corredor-dois-v2.mp4"
-    }
-   ],
-   "postado": "2026-12-07"
   },
   {
    "secao": "postadas",
@@ -2204,7 +2199,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-27T16:54",
