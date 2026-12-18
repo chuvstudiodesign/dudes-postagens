@@ -1650,7 +1650,7 @@
    "video": "/Volumes/PortableSSD/Animation/excecao/video-09/out/jesus-p08-a-trilha.mp4",
    "conta": "duardo",
    "nota": "Aprovado 17/12 · AGENDADO pela API no @duardo.odu: 18/12 às 21h (Play 20h) · capa sem PARTE e legenda sem número (17/12)",
-   "agenda": "2026-12-18T21:00"
+   "agenda": "2026-12-19T14:00"
   },
   {
    "secao": "criado",
@@ -1673,8 +1673,8 @@
    "estado": "pronto",
    "video": "/Volumes/PortableSSD/Animation/gincana/out/gincana-ep01-v2.mp4",
    "conta": "duardo",
-   "agenda": "2026-12-19T14:00",
-   "nota": "V2 aprovada (comenta, 1×0, PARTE 2, meta 500) · AGENDADO pela API no @duardo.odu: 19/12 às 14h (Play 13h)"
+   "agenda": "2026-12-18T21:00",
+   "nota": "AGENDADO pela API no @duardo.odu 18/12 21h (Play 20h)"
   },
   {
    "secao": "criado",
@@ -2000,7 +2000,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-26T14:33",

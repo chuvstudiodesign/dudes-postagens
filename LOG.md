@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-17 23:34 · Lucas (Claude)
+Troca @duardo: A GINCANA 18/12 21h ↔ JESUS P8 19/12 14h
+
+- A GINCANA P1 [duardo]: agenda '2026-12-19T14:00' → '2026-12-18T21:00'
+- A GINCANA P1 [duardo]: nota 'V2 aprovada (comenta, 1×0, PARTE 2, meta 500) · AGENDADO pela API no @duardo.odu: 19/12 às 14h (Play 13h)' → 'AGENDADO pela API no @duardo.odu 18/12 21h (Play 20h)'
+- JESUS P8 [duardo]: agenda '2026-12-18T21:00' → '2026-12-19T14:00'
+
 ## 2026-12-17 23:34 · Claude
 JESUS P13 → doublecheck: 1º DC zerado: 166 quadros, 8 bugs corrigidos; pronto para render final
 
