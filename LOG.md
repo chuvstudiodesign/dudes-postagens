@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 09:09 · Claude
+JESUS P32 → som: som real: ventilador, pátio, passarinhos, giz no quadro; −16 LUFS
+
+- JESUS P32: estado 'codigo' → 'som'
+
 ## 2026-12-18 09:01 · Claude
 JESUS P31 → doublecheck: 1º DOUBLE CHECK zerado (numérico 0, prévia v3 limpa, Blender sem avisos); pronto p/ render final
 
