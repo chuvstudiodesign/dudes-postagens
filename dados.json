@@ -16,6 +16,17 @@
  "itens": [
   {
    "secao": "criado",
+   "estado": "criado",
+   "serie": "TINTA VIVA",
+   "parte": "P1",
+   "titulo": "Quem Para Vira Parede",
+   "cor": "#B98BFF",
+   "img": "img/tintaviva-p01-capa.jpg",
+   "video": "/Volumes/PortableSSD/Animation/tintaviva/out/tintaviva-ep01-v3.mp4",
+   "nota": "Série nova (17/12), dentro do mundo do jogo GRUDE · v3 · faltava no painel"
+  },
+  {
+   "secao": "criado",
    "serie": "ESTAGIÁRIO",
    "parte": "P3",
    "titulo": "O Envelope",
@@ -1591,7 +1602,7 @@
    "parte": "P1",
    "titulo": "AS REGRAS",
    "cor": "#EE1844",
-   "img": "",
+   "img": "img/regras-p01-capa.jpg",
    "estado": "esperando",
    "fazendo": "Ep01 v1 pronto com capa; aguardando ok do CEO",
    "desde": "2026-12-17T13:25",
@@ -1858,7 +1869,8 @@
   "GINCANA": "Lucas",
   "JESUS": "Lucas",
   "NÃO DESÇA": "Lucas",
-  "COPO CERTO": "Lucas"
+  "COPO CERTO": "Lucas",
+  "TINTA VIVA": "Lucas"
  },
  "contas": {
   "MIGALHA": [

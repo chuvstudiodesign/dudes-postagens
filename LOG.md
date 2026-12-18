@@ -3,6 +3,13 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-17 23:03 · Lucas (Claude)
+TINTA VIVA P1 entra em Criando; capa no AS REGRAS P1
+
+- novo: TINTA VIVA P1 em criado
+- AS REGRAS P1: img '' → 'img/regras-p01-capa.jpg'
+- responsaveis TINTA VIVA: None → Lucas
+
+## 2026-12-17 23:03 · Lucas (Claude)
 Criando e Em análise aparecem nas duas contas; cartão sem capa ganha ícone; COPO CERTO → Lucas
 
 - JESUS P13: img 'img/jesus-p07-a-mala-semparte.jpg' → ''
