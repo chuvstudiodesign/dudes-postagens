@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 06:25 · Claude
+JESUS P27 → som: relojoaria: tique-taque real, corda do relógio, cuco CC0, mix −16 LUFS
+
+- JESUS P27: estado 'codigo' → 'som'
+
 ## 2026-12-18 06:01 · Claude
 JESUS P27 → codigo: personagem Dona Hilda, relojoaria e cena
 
