@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-19 06:58 · Claude
+JESUS P19 → renderizando: Blender EEVEE, 816 quadros
+
+- JESUS P19: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-19 06:38 · Matheus (Claude)
 PC do Matheus (19/12, PC reiniciou): OLHO DO FURACÃO P4 pronto para revisar; NATAL SOMBRIO P2 V3 renderizada; BLACKOUT P2 V5 e CERCADOS P2 V3 retomados em produção (1 render por vez)
 
