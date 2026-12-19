@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-19T14:51",
+ "atualizado": "2026-12-19T17:00",
  "itens": [
   {
    "secao": "criado",
@@ -431,15 +431,15 @@
   {
    "secao": "postadas",
    "serie": "BATATINHA",
-   "parte": "P4",
-   "titulo": "O Cano",
+   "parte": "P5",
+   "titulo": "Lá Fora",
    "estado": "postado",
-   "img": "img/batatinha-p4.jpg",
+   "img": "img/batatinha-p5-v3.jpg",
    "cor": "#6BFF4F",
-   "nota": "No Instagram 18/12 19:00 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhGxn00B2D9/)",
-   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep04-v4.mp4",
+   "nota": "No Instagram 19/12 17:00 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhJIsJxOA0d/)",
+   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep05-v5.mp4",
    "conta": "lucas",
-   "postado": "2026-12-18",
+   "postado": "2026-12-19",
    "eps": [
     {
      "parte": "P1",
@@ -468,21 +468,15 @@
      "insta": true,
      "dudes": true,
      "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep04-v4.mp4"
+    },
+    {
+     "parte": "P5",
+     "titulo": "Lá Fora",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep05-v5.mp4"
     }
    ]
-  },
-  {
-   "secao": "prontos",
-   "serie": "BATATINHA",
-   "parte": "P5",
-   "titulo": "Lá Fora",
-   "estado": "pronto",
-   "img": "img/batatinha-p5-v3.jpg",
-   "cor": "#6BFF4F",
-   "nota": "V5 aprovada · AGENDADO pela API no @lucas.inmotions: 18/12 às 19h (legenda: Batatinha Epi: 05 #fyp #pov #viralreels)",
-   "video": "/Volumes/PortableSSD/Animation/batatinha/out/batatinha-ep05-v5.mp4",
-   "agenda": "2026-12-19T17:00",
-   "conta": "lucas"
   },
   {
    "secao": "postadas",
@@ -2195,7 +2189,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-28T19:48",

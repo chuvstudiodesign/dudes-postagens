@@ -2,6 +2,20 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-19 17:00 · Agendador do Mac
+BATATINHA P5 postado no @lucas.inmotions (agendador)
+
+- saiu: BATATINHA P4 [lucas] (estava em postadas)
+- BATATINHA P5 [lucas]: prontos → postadas
+- BATATINHA P5 [lucas]: agenda '2026-12-19T17:00' → ''
+- BATATINHA P5 [lucas]: postado '' → '2026-12-19'
+- BATATINHA P5 [lucas]: nota 'V5 aprovada · AGENDADO pela API no @lucas.inmotions: 18/12 às 19h (legenda: Batatinha Epi: 05 #fyp #pov #viralreels)' → 'No Instagram 19/12 17:00 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhJIsJxOA0d/)'
+- BATATINHA P5 [lucas]: episódio P1 entrou na lista
+- BATATINHA P5 [lucas]: episódio P2 entrou na lista
+- BATATINHA P5 [lucas]: episódio P3 entrou na lista
+- BATATINHA P5 [lucas]: episódio P4 entrou na lista
+- BATATINHA P5 [lucas]: episódio P5 entrou na lista
+
 ## 2026-12-19 14:51 · Claude
 JESUS P26 → renderizando: Blender EEVEE, 861 quadros
 
