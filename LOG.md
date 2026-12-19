@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-19 06:27 · Lucas (Claude)
+FLORESTA P1 A Caverna agendada no @lucas.inmotions 19/12 21h
+
+- novo: FLORESTA P1 [lucas] em prontos
+- saiu: FLORESTA P1 (estava em analise)
+
 ## 2026-12-19 06:08 · Matheus (Claude)
 ESTAGIÁRIO vai para o @lucas.inmotions
 
