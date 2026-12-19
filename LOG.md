@@ -2,6 +2,19 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-19 06:38 · Matheus (Claude)
+PC do Matheus (19/12, PC reiniciou): OLHO DO FURACÃO P4 pronto para revisar; NATAL SOMBRIO P2 V3 renderizada; BLACKOUT P2 V5 e CERCADOS P2 V3 retomados em produção (1 render por vez)
+
+- NATAL SOMBRIO P2: estado 'analise' → 'producao'
+- NATAL SOMBRIO P2: nota 'V2 "modo jogo" pronta (17/12) para revisar · PC do Matheus: natalsombrio/out/natalsombrio-ep02-v2-jogo.mp4 + natalsombrio-ep02-v2-capa.png' → 'V3 "Fase 1 · O Túnel" renderizada (19/12, 06:30): Theo na grade, escolha SUBIR × ABRIR E PERDER O PODER · conferência dos quadros sendo retomada depois que o PC reiniciou · PC do Matheus: natalsombrio/out/natalsombrio-ep02-v3-jogo.mp4 + natalsombrio-ep02-v3-capa.png'
+- NATAL SOMBRIO P2: img 'img/natal-p2-capa-v2.jpg' → 'img/natal-p2-capa-v3.jpg'
+- OLHO DO FURACÃO P4 [duardo]: estado 'producao' → 'analise'
+- OLHO DO FURACÃO P4 [duardo]: nota 'PARADO NO MEIO (desde 17/12): roteiro (docs/07-roteiro-ep04.md) e código em src/ep04 feitos, mas o vídeo não foi renderizado · escolha PUXAR × SOLTAR A CORDA' → 'Pronto (19/12, ~2 min) para revisar · escolha A PUXAR O DÁRIO × B SOLTAR A CORDA · capa ainda não feita · PC do Matheus: furacao/out/furacao-ep04.mp4'
+- CERCADOS PELO FOGO P2: estado 'analise' → 'producao'
+- CERCADOS PELO FOGO P2: nota 'V2 "Só Cabem Seis" pronta (17/12) para revisar · PC do Matheus: cercados-ep02/out/cercados-ep02-v2.mp4 + capa-cercados-ep02-v2.png' → 'V3 em produção (19/12): ambiente, céu, árvores, lago, ônibus (rodas, interior, bancos, porta) e história revistos · V2: cercados-ep02/out/cercados-ep02-v2.mp4'
+- BLACKOUT P2: estado 'analise' → 'producao'
+- BLACKOUT P2: nota 'V4 pronta (17/12) para revisar · o Lucas vai junto, sem clarão · escolha IR DE CARRO × FICAR COM O LUCAS · PC do Matheus: QUANDO-AS-LUZES-SE-APAGARAM/series/luzes/out/ep02-luzes-v4.mp4 (leve: ep02-luzes-v4-leve.mp4)' → 'V5 em produção (19/12): sem chiado, apagão azul igual ao do Ep01, conversa final mais curta, decisão "quero ficar com a mamãe", cartão A/B · depois vem o Ep03 · V4: QUANDO-AS-LUZES-SE-APAGARAM/series/luzes/out/ep02-luzes-v4.mp4'
+
 ## 2026-12-19 06:27 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 

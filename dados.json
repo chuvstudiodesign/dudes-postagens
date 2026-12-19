@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-19T06:27",
+ "atualizado": "2026-12-19T06:38",
  "itens": [
   {
    "secao": "criado",
@@ -27,13 +27,13 @@
   },
   {
    "secao": "analise",
-   "estado": "analise",
+   "estado": "producao",
    "serie": "NATAL SOMBRIO",
    "parte": "P2",
    "titulo": "Fase 1 · O Túnel",
    "cor": "#E0303C",
-   "img": "img/natal-p2-capa-v2.jpg",
-   "nota": "V2 \"modo jogo\" pronta (17/12) para revisar · PC do Matheus: natalsombrio/out/natalsombrio-ep02-v2-jogo.mp4 + natalsombrio-ep02-v2-capa.png"
+   "img": "img/natal-p2-capa-v3.jpg",
+   "nota": "V3 \"Fase 1 · O Túnel\" renderizada (19/12, 06:30): Theo na grade, escolha SUBIR × ABRIR E PERDER O PODER · conferência dos quadros sendo retomada depois que o PC reiniciou · PC do Matheus: natalsombrio/out/natalsombrio-ep02-v3-jogo.mp4 + natalsombrio-ep02-v3-capa.png"
   },
   {
    "secao": "criado",
@@ -161,10 +161,10 @@
    "serie": "OLHO DO FURACÃO",
    "parte": "P4",
    "titulo": "A Segunda Parede",
-   "estado": "producao",
+   "estado": "analise",
    "cor": "#3FB8B0",
    "conta": "duardo",
-   "nota": "PARADO NO MEIO (desde 17/12): roteiro (docs/07-roteiro-ep04.md) e código em src/ep04 feitos, mas o vídeo não foi renderizado · escolha PUXAR × SOLTAR A CORDA"
+   "nota": "Pronto (19/12, ~2 min) para revisar · escolha A PUXAR O DÁRIO × B SOLTAR A CORDA · capa ainda não feita · PC do Matheus: furacao/out/furacao-ep04.mp4"
   },
   {
    "secao": "prontos",
@@ -244,20 +244,20 @@
    "serie": "CERCADOS PELO FOGO",
    "parte": "P2",
    "titulo": "Só Cabem Seis",
-   "estado": "analise",
+   "estado": "producao",
    "img": "img/cercados-p2-capa-v2.jpg",
    "cor": "#FF4B1F",
-   "nota": "V2 \"Só Cabem Seis\" pronta (17/12) para revisar · PC do Matheus: cercados-ep02/out/cercados-ep02-v2.mp4 + capa-cercados-ep02-v2.png"
+   "nota": "V3 em produção (19/12): ambiente, céu, árvores, lago, ônibus (rodas, interior, bancos, porta) e história revistos · V2: cercados-ep02/out/cercados-ep02-v2.mp4"
   },
   {
    "secao": "analise",
    "serie": "BLACKOUT",
    "parte": "P2",
    "titulo": "O Elevador",
-   "estado": "analise",
+   "estado": "producao",
    "img": "img/blackout-p2-capa-v2.jpg",
    "cor": "#6096FF",
-   "nota": "V4 pronta (17/12) para revisar · o Lucas vai junto, sem clarão · escolha IR DE CARRO × FICAR COM O LUCAS · PC do Matheus: QUANDO-AS-LUZES-SE-APAGARAM/series/luzes/out/ep02-luzes-v4.mp4 (leve: ep02-luzes-v4-leve.mp4)"
+   "nota": "V5 em produção (19/12): sem chiado, apagão azul igual ao do Ep01, conversa final mais curta, decisão \"quero ficar com a mamãe\", cartão A/B · depois vem o Ep03 · V4: QUANDO-AS-LUZES-SE-APAGARAM/series/luzes/out/ep02-luzes-v4.mp4"
   },
   {
    "secao": "analise",
@@ -2213,7 +2213,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Matheus (Claude)",
  "calendario": [
   {
    "quando": "2026-11-28T19:48",
