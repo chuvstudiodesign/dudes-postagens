@@ -2,6 +2,18 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-19 19:01 · Agendador do Mac
+OLHO DO FURACÃO P3 postado no @lucas.inmotions (agendador)
+
+- saiu: OLHO DO FURACÃO P2 (estava em postadas)
+- OLHO DO FURACÃO P3 [lucas]: prontos → postadas
+- OLHO DO FURACÃO P3 [lucas]: agenda '2026-12-19T19:00' → ''
+- OLHO DO FURACÃO P3 [lucas]: postado '' → '2026-12-19'
+- OLHO DO FURACÃO P3 [lucas]: nota 'V3.1 do Drive PARA POSTAR (16/12) · capa padrão v2 "O OLHO" · AGENDADO NOS DOIS (este é o card do @lucas.inmotions) (@lucas.inmotions 18h55 e @duardo.odu 19h) em 19/12 · Play 18h · escolha VOCÊ VAI COM A LIS × NINGUÉM SE SEPARA' → 'No Instagram 19/12 19:01 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhJWgW5BX2a/)'
+- OLHO DO FURACÃO P3 [lucas]: episódio P1 entrou na lista
+- OLHO DO FURACÃO P3 [lucas]: episódio P2 entrou na lista
+- OLHO DO FURACÃO P3 [lucas]: episódio P3 entrou na lista
+
 ## 2026-12-19 17:48 · Claude
 JESUS P28 → renderizando: Blender EEVEE, 898 quadros
 
