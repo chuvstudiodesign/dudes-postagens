@@ -2,6 +2,34 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-19 06:03 · Matheus (Claude)
+Varredura do PC do Matheus: prontas para revisar NATAL SOMBRIO P2 V2, ESTAGIÁRIO P3, CERCADOS P2 V2, BLACKOUT P2 V4, A ÚLTIMA NOITE QUENTE P3, ILHA P1 V3 e P2 V4, ROCINHA P4 V2; OLHO DO FURACÃO P4 parado no meio
+
+- novo: OLHO DO FURACÃO P4 [duardo] em criado
+- ESTAGIÁRIO P3: estado 'producao' → 'analise'
+- ESTAGIÁRIO P3: nota 'Série nova (ideia da 1ª rodada do Radar Global) · Ep03 em produção no PC do Matheus (17/12): escritório 3D e tempos · pasta series/serie-nova · conta ainda não definida' → 'Série nova (Radar Global) · Ep03 pronto (17/12, ~101 s) para revisar · PC do Matheus: series/serie-nova/out/estagiario-ep03-nivel3.mp4 + estagiario-ep03-capa.png · legenda: Estagiário epi:03 #fyp #pov #viralreels · conta ainda não definida · pasta ainda se chama serie-nova'
+- ESTAGIÁRIO P3: img '' → 'img/estagiario-p3-capa.jpg'
+- NATAL SOMBRIO P2: titulo 'O Túnel' → 'Fase 1 · O Túnel'
+- NATAL SOMBRIO P2: estado 'producao' → 'analise'
+- NATAL SOMBRIO P2: nota 'V2 em produção (17/12): roteiro v2 e arco de 5 episódios revistos · segue a escolha A (túnel) · V1: natalsombrio/out/natalsombrio-ep02-nivel3.mp4' → 'V2 "modo jogo" pronta (17/12) para revisar · PC do Matheus: natalsombrio/out/natalsombrio-ep02-v2-jogo.mp4 + natalsombrio-ep02-v2-capa.png'
+- NATAL SOMBRIO P2: img 'img/natal-p2-capa.jpg' → 'img/natal-p2-capa-v2.jpg'
+- A ÚLTIMA NOITE QUENTE P3 [duardo]: estado 'producao' → 'analise'
+- A ÚLTIMA NOITE QUENTE P3 [duardo]: nota 'Ep03 em produção no PC do Matheus (17/12): roteiro pronto, continua da escolha AJUDAR NO CINEMA do Ep02 · sem vídeo e sem capa ainda' → 'Ep03 "Sala 4" pronto (17/12) para revisar · escolha RAMPA × GRUPO · PC do Matheus: ultimanoite/out/ultimanoite-ep03-instagram.mp4 + ultimanoite-ep03-capa.png'
+- A ÚLTIMA NOITE QUENTE P3 [duardo]: img '' → 'img/ultimanoite-p3-capa.jpg'
+- ROCINHA P4 [duardo]: estado 'producao' → 'analise'
+- ROCINHA P4 [duardo]: nota 'V1 pronta (16/12, 102 s) · escolha PEGAR A PIPA × PUXAR A VÓ · V2 em produção (17/12): roteiro v2 e cenário (Niemeyer e morros) refeitos · PC do Matheus: rocinha/out/rocinha-ep04-vidigal-INSTAGRAM.mp4 + rocinha-ep04-vidigal-capa.jpg' → 'V2 pronta (17/12, 99 s) para revisar · sem pipa; Pedrinho vivo na casinha azul · escolha ENTRAR NA CASA × FUGIR COM O PEZINHO · PC do Matheus: rocinha/out/rocinha-ep04-vidigal-v2-INSTAGRAM.mp4 + rocinha-ep04-vidigal-v2-capa.jpg'
+- ROCINHA P4 [duardo]: img 'img/rocinha-p4-capa.jpg' → 'img/rocinha-p4-capa-v2.jpg'
+- CERCADOS PELO FOGO P2: titulo 'Ninguém Fica Pra Trás' → 'Só Cabem Seis'
+- CERCADOS PELO FOGO P2: estado 'producao' → 'analise'
+- CERCADOS PELO FOGO P2: nota 'V2 em produção (17/12): ajustes de elenco, som e colisão · V1: cercados-ep02/out/cercados-ep02.mp4 · capa padrão v2 (título na capa: NINGUÉM FICA)' → 'V2 "Só Cabem Seis" pronta (17/12) para revisar · PC do Matheus: cercados-ep02/out/cercados-ep02-v2.mp4 + capa-cercados-ep02-v2.png'
+- BLACKOUT P2: nota 'V3 pronta (17/12) · escolha METRÔ × PRÉDIO · PC do Matheus: QUANDO-AS-LUZES-SE-APAGARAM/series/luzes/out/ep02-luzes-v3.mp4 (leve: ep02-luzes-v3-leve.mp4) · capa padrão v2 (título na capa: O ELEVADOR)' → 'V4 pronta (17/12) para revisar · o Lucas vai junto, sem clarão · escolha IR DE CARRO × FICAR COM O LUCAS · PC do Matheus: QUANDO-AS-LUZES-SE-APAGARAM/series/luzes/out/ep02-luzes-v4.mp4 (leve: ep02-luzes-v4-leve.mp4)'
+- ILHA SEM SAÍDA P1: estado 'producao' → 'analise'
+- ILHA SEM SAÍDA P1: nota 'Novo copy em produção (17/12) · versão anterior: ilha/out/ep01-ilha-v2.mp4 · capa padrão v2 (título na capa: TUDO PAGO) · título do episódio ainda a confirmar' → 'V3 com copy novo pronta (17/12) para revisar · PC do Matheus: ilha/out/ilha-ep01-v3-nivel3.mp4 + ilha-ep01-capa.png · título do episódio ainda a confirmar'
+- ILHA SEM SAÍDA P1: img 'img/ilha-p1-capa-v2.jpg' → 'img/ilha-p1-capa-v3.jpg'
+- ILHA SEM SAÍDA P2: estado 'producao' → 'analise'
+- ILHA SEM SAÍDA P2: nota 'Novo copy em produção (17/12) · versão anterior: ilha/out/ilha-ep02-v3-nivel3.mp4 (V3) · capa padrão v2 (título na capa: DE NOVO)' → 'V4 com copy novo pronta (17/12) para revisar · PC do Matheus: ilha/out/ilha-ep02-v4-nivel3.mp4 + ilha-ep02-capa.png'
+- ILHA SEM SAÍDA P2: img 'img/ilha-p2-capa-v2.jpg' → 'img/ilha-p2-capa-v4.jpg'
+
 ## 2026-12-19 04:34 · Claude
 JESUS P15 → criado: Pronto: mp4, leve e capa
 

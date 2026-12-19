@@ -12,26 +12,27 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-19T04:34",
+ "atualizado": "2026-12-19T06:03",
  "itens": [
   {
    "secao": "criado",
    "serie": "ESTAGIÁRIO",
    "parte": "P3",
    "titulo": "O Envelope",
-   "estado": "producao",
+   "estado": "analise",
    "cor": "#5B8DEF",
-   "nota": "Série nova (ideia da 1ª rodada do Radar Global) · Ep03 em produção no PC do Matheus (17/12): escritório 3D e tempos · pasta series/serie-nova · conta ainda não definida"
+   "nota": "Série nova (Radar Global) · Ep03 pronto (17/12, ~101 s) para revisar · PC do Matheus: series/serie-nova/out/estagiario-ep03-nivel3.mp4 + estagiario-ep03-capa.png · legenda: Estagiário epi:03 #fyp #pov #viralreels · conta ainda não definida · pasta ainda se chama serie-nova",
+   "img": "img/estagiario-p3-capa.jpg"
   },
   {
    "secao": "analise",
-   "estado": "producao",
+   "estado": "analise",
    "serie": "NATAL SOMBRIO",
    "parte": "P2",
-   "titulo": "O Túnel",
+   "titulo": "Fase 1 · O Túnel",
    "cor": "#E0303C",
-   "img": "img/natal-p2-capa.jpg",
-   "nota": "V2 em produção (17/12): roteiro v2 e arco de 5 episódios revistos · segue a escolha A (túnel) · V1: natalsombrio/out/natalsombrio-ep02-nivel3.mp4"
+   "img": "img/natal-p2-capa-v2.jpg",
+   "nota": "V2 \"modo jogo\" pronta (17/12) para revisar · PC do Matheus: natalsombrio/out/natalsombrio-ep02-v2-jogo.mp4 + natalsombrio-ep02-v2-capa.png"
   },
   {
    "secao": "criado",
@@ -106,10 +107,11 @@
    "serie": "A ÚLTIMA NOITE QUENTE",
    "parte": "P3",
    "titulo": "Sala 4",
-   "estado": "producao",
+   "estado": "analise",
    "cor": "#6ED6F0",
-   "nota": "Ep03 em produção no PC do Matheus (17/12): roteiro pronto, continua da escolha AJUDAR NO CINEMA do Ep02 · sem vídeo e sem capa ainda",
-   "conta": "duardo"
+   "nota": "Ep03 \"Sala 4\" pronto (17/12) para revisar · escolha RAMPA × GRUPO · PC do Matheus: ultimanoite/out/ultimanoite-ep03-instagram.mp4 + ultimanoite-ep03-capa.png",
+   "conta": "duardo",
+   "img": "img/ultimanoite-p3-capa.jpg"
   },
   {
    "secao": "postadas",
@@ -152,6 +154,16 @@
     }
    ],
    "nota": "No Instagram 16/12 12:05 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhA4gd9Myvc/)"
+  },
+  {
+   "secao": "criado",
+   "serie": "OLHO DO FURACÃO",
+   "parte": "P4",
+   "titulo": "A Segunda Parede",
+   "estado": "producao",
+   "cor": "#3FB8B0",
+   "conta": "duardo",
+   "nota": "PARADO NO MEIO (desde 17/12): roteiro (docs/07-roteiro-ep04.md) e código em src/ep04 feitos, mas o vídeo não foi renderizado · escolha PUXAR × SOLTAR A CORDA"
   },
   {
    "secao": "prontos",
@@ -220,21 +232,21 @@
    "serie": "ROCINHA",
    "parte": "P4",
    "titulo": "Vidigal",
-   "estado": "producao",
-   "img": "img/rocinha-p4-capa.jpg",
+   "estado": "analise",
+   "img": "img/rocinha-p4-capa-v2.jpg",
    "cor": "#FF6B2C",
    "conta": "duardo",
-   "nota": "V1 pronta (16/12, 102 s) · escolha PEGAR A PIPA × PUXAR A VÓ · V2 em produção (17/12): roteiro v2 e cenário (Niemeyer e morros) refeitos · PC do Matheus: rocinha/out/rocinha-ep04-vidigal-INSTAGRAM.mp4 + rocinha-ep04-vidigal-capa.jpg"
+   "nota": "V2 pronta (17/12, 99 s) para revisar · sem pipa; Pedrinho vivo na casinha azul · escolha ENTRAR NA CASA × FUGIR COM O PEZINHO · PC do Matheus: rocinha/out/rocinha-ep04-vidigal-v2-INSTAGRAM.mp4 + rocinha-ep04-vidigal-v2-capa.jpg"
   },
   {
    "secao": "analise",
    "serie": "CERCADOS PELO FOGO",
    "parte": "P2",
-   "titulo": "Ninguém Fica Pra Trás",
-   "estado": "producao",
+   "titulo": "Só Cabem Seis",
+   "estado": "analise",
    "img": "img/cercados-p2-capa-v2.jpg",
    "cor": "#FF4B1F",
-   "nota": "V2 em produção (17/12): ajustes de elenco, som e colisão · V1: cercados-ep02/out/cercados-ep02.mp4 · capa padrão v2 (título na capa: NINGUÉM FICA)"
+   "nota": "V2 \"Só Cabem Seis\" pronta (17/12) para revisar · PC do Matheus: cercados-ep02/out/cercados-ep02-v2.mp4 + capa-cercados-ep02-v2.png"
   },
   {
    "secao": "analise",
@@ -244,27 +256,27 @@
    "estado": "analise",
    "img": "img/blackout-p2-capa-v2.jpg",
    "cor": "#6096FF",
-   "nota": "V3 pronta (17/12) · escolha METRÔ × PRÉDIO · PC do Matheus: QUANDO-AS-LUZES-SE-APAGARAM/series/luzes/out/ep02-luzes-v3.mp4 (leve: ep02-luzes-v3-leve.mp4) · capa padrão v2 (título na capa: O ELEVADOR)"
+   "nota": "V4 pronta (17/12) para revisar · o Lucas vai junto, sem clarão · escolha IR DE CARRO × FICAR COM O LUCAS · PC do Matheus: QUANDO-AS-LUZES-SE-APAGARAM/series/luzes/out/ep02-luzes-v4.mp4 (leve: ep02-luzes-v4-leve.mp4)"
   },
   {
    "secao": "analise",
    "serie": "ILHA SEM SAÍDA",
    "parte": "P1",
    "titulo": "Parte 1",
-   "estado": "producao",
-   "img": "img/ilha-p1-capa-v2.jpg",
+   "estado": "analise",
+   "img": "img/ilha-p1-capa-v3.jpg",
    "cor": "#2FD39A",
-   "nota": "Novo copy em produção (17/12) · versão anterior: ilha/out/ep01-ilha-v2.mp4 · capa padrão v2 (título na capa: TUDO PAGO) · título do episódio ainda a confirmar"
+   "nota": "V3 com copy novo pronta (17/12) para revisar · PC do Matheus: ilha/out/ilha-ep01-v3-nivel3.mp4 + ilha-ep01-capa.png · título do episódio ainda a confirmar"
   },
   {
    "secao": "analise",
    "serie": "ILHA SEM SAÍDA",
    "parte": "P2",
    "titulo": "Todos Juntos de Novo",
-   "estado": "producao",
-   "img": "img/ilha-p2-capa-v2.jpg",
+   "estado": "analise",
+   "img": "img/ilha-p2-capa-v4.jpg",
    "cor": "#2FD39A",
-   "nota": "Novo copy em produção (17/12) · versão anterior: ilha/out/ilha-ep02-v3-nivel3.mp4 (V3) · capa padrão v2 (título na capa: DE NOVO)"
+   "nota": "V4 com copy novo pronta (17/12) para revisar · PC do Matheus: ilha/out/ilha-ep02-v4-nivel3.mp4 + ilha-ep02-capa.png"
   },
   {
    "secao": "criado",
@@ -2197,7 +2209,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Matheus (Claude)",
  "calendario": [
   {
    "quando": "2026-11-27T16:54",
