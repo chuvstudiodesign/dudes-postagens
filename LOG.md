@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-19 03:43 · Claude
+JESUS P22 → renderizando: Blender EEVEE, 817 quadros
+
+- (sem mudança nos itens; só texto ou ordem)
+
+## 2026-12-19 03:43 · Claude
 JESUS P15 → renderizando: Blender EEVEE, 820 quadros
 
 - (sem mudança nos itens; só texto ou ordem)
