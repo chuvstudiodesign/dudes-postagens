@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-19T20:58",
+ "atualizado": "2026-12-19T20:59",
  "itens": [
   {
    "secao": "criado",
@@ -2864,6 +2864,16 @@
    "img": "img/cal-furacao-p03.jpg"
   },
   {
+   "quando": "2026-12-19T20:43",
+   "conta": "duardo",
+   "serie": "(sem série)",
+   "parte": "",
+   "titulo": "Plantão? Quem aí está esperando, comenta EU",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DhJiNAKpFXL/",
+   "origem": "instagram"
+  },
+  {
    "quando": "2026-12-19T21:00",
    "conta": "duardo",
    "serie": "A ÚLTIMA NOITE QUENTE",
@@ -2881,8 +2891,8 @@
    "serie": "FLORESTA",
    "parte": "P1",
    "titulo": "A Caverna",
-   "status": "agendado",
-   "link": null,
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DhJj4CIuge4/",
    "origem": "agenda",
    "id": "floresta-p01",
    "img": "img/cal-floresta-p01.jpg"
