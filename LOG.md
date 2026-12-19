@@ -2,6 +2,15 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-18 21:05 · Agendador do Mac
+A GINCANA P1 postado no @duardo.odu (agendador)
+
+- A GINCANA P1 [duardo]: prontos → postadas
+- A GINCANA P1 [duardo]: agenda '2026-12-18T21:00' → ''
+- A GINCANA P1 [duardo]: postado '' → '2026-12-18'
+- A GINCANA P1 [duardo]: nota 'AGENDADO pela API no @duardo.odu 18/12 21h (Play 20h)' → 'No Instagram 18/12 21:05 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhG_0bwsF2c/)'
+- A GINCANA P1 [duardo]: episódio P1 entrou na lista
+
 ## 2026-12-18 20:59 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 

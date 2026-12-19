@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-18T20:59",
+ "atualizado": "2026-12-18T21:05",
  "itens": [
   {
    "secao": "criado",
@@ -1660,17 +1660,26 @@
    ]
   },
   {
-   "secao": "prontos",
+   "secao": "postadas",
    "serie": "A GINCANA",
    "parte": "P1",
    "titulo": "A GINCANA",
    "cor": "#FF5C14",
    "img": "img/gincana-p01-capa.jpg",
-   "estado": "pronto",
+   "estado": "postado",
    "video": "/Volumes/PortableSSD/Animation/gincana/out/gincana-ep01-v2.mp4",
    "conta": "duardo",
-   "agenda": "2026-12-18T21:00",
-   "nota": "AGENDADO pela API no @duardo.odu 18/12 21h (Play 20h)"
+   "nota": "No Instagram 18/12 21:05 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhG_0bwsF2c/)",
+   "postado": "2026-12-18",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "A Gincana",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/gincana/out/gincana-ep01-v2.mp4"
+    }
+   ]
   },
   {
    "secao": "prontos",
