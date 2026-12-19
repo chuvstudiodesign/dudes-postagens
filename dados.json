@@ -1903,9 +1903,9 @@
    "titulo": "O LAGO",
    "cor": "#EE1844",
    "img": "img/jesus-p07-a-mala-semparte.jpg",
-   "estado": "renderizando",
-   "fazendo": "Blender EEVEE, 817 quadros",
-   "desde": "2026-12-19T03:43"
+   "estado": "criado",
+   "video": "/Volumes/PortableSSD/Animation/excecao/video-23/out/jesus-p22-o-lago.mp4",
+   "nota": "Pronto: mp4, leve e capa"
   },
   {
    "secao": "criado",
