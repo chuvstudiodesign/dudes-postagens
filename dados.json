@@ -1864,9 +1864,9 @@
    "titulo": "O COLETE",
    "cor": "#EE1844",
    "img": "img/jesus-p07-a-mala-semparte.jpg",
-   "estado": "renderizando",
-   "fazendo": "Blender EEVEE, 816 quadros",
-   "desde": "2026-12-19T06:58"
+   "estado": "criado",
+   "video": "/Volumes/PortableSSD/Animation/excecao/video-20/out/jesus-p19-o-colete.mp4",
+   "nota": "Pronto: mp4, leve e capa"
   },
   {
    "secao": "criado",
