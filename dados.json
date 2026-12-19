@@ -2213,28 +2213,8 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
-  {
-   "quando": "2026-11-27T16:54",
-   "conta": "duardo",
-   "serie": "BOIA",
-   "parte": "P1",
-   "titulo": "",
-   "status": "publicado",
-   "link": "https://www.instagram.com/reel/DgQeakJJZou/",
-   "origem": "instagram"
-  },
-  {
-   "quando": "2026-11-27T19:27",
-   "conta": "lucas",
-   "serie": "CABANA 7",
-   "parte": "P2",
-   "titulo": "",
-   "status": "publicado",
-   "link": "https://www.instagram.com/reel/DgQwCe7JDXW/",
-   "origem": "instagram"
-  },
   {
    "quando": "2026-11-28T19:48",
    "conta": "duardo",
@@ -2896,6 +2876,18 @@
    "origem": "agenda",
    "id": "noitequente-p02",
    "img": "img/cal-noitequente-p02.jpg"
+  },
+  {
+   "quando": "2026-12-19T21:00",
+   "conta": "lucas",
+   "serie": "FLORESTA",
+   "parte": "P1",
+   "titulo": "A Caverna",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "floresta-p01",
+   "img": "img/cal-floresta-p01.jpg"
   },
   {
    "quando": "2026-12-20T12:00",
