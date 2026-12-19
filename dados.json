@@ -2755,8 +2755,8 @@
    "serie": "A GINCANA",
    "parte": "P1",
    "titulo": "A Gincana",
-   "status": "agendado",
-   "link": null,
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DhG_0bwsF2c/",
    "origem": "agenda",
    "id": "gincana-p01",
    "img": "img/cal-gincana-p01.jpg"
