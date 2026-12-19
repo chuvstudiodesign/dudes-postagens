@@ -3,6 +3,12 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-19 19:45 · Claude
+JESUS P26 → criado: Pronto: mp4, leve e capa
+
+- JESUS P26: estado 'renderizando' → 'criado'
+- JESUS P26: nota '' → 'Pronto: mp4, leve e capa'
+
+## 2026-12-19 19:45 · Claude
 JESUS P24 → criado: Pronto: mp4, leve e capa
 
 - JESUS P24: estado 'renderizando' → 'criado'
