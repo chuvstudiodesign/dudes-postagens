@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-19 17:05 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- (sem mudança nos itens; só texto ou ordem)
+
+## 2026-12-19 17:05 · Agendador do Mac
 NÃO DESÇA P1 postado no @duardo.odu (agendador)
 
 - NÃO DESÇA P1 [duardo]: prontos → postadas

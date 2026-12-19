@@ -2808,8 +2808,8 @@
    "serie": "NÃO DESÇA",
    "parte": "P1",
    "titulo": "O Alerta",
-   "status": "agendado",
-   "link": null,
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DhJJMgwvtsE/",
    "origem": "agenda",
    "id": "naodesca-p01",
    "img": "img/cal-naodesca-p01.jpg"
