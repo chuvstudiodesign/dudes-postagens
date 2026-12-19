@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-19 17:40 · Claude
+JESUS P25 → renderizando: Blender EEVEE, 904 quadros
+
+- JESUS P25: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-19 17:05 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
