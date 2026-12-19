@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-19T17:00",
+ "atualizado": "2026-12-19T17:05",
  "itens": [
   {
    "secao": "criado",
@@ -1750,17 +1750,26 @@
    ]
   },
   {
-   "secao": "prontos",
+   "secao": "postadas",
    "serie": "NÃO DESÇA",
    "parte": "P1",
    "titulo": "O Alerta",
    "cor": "#EE1844",
    "img": "img/naodesca-p01-capa.jpg",
-   "estado": "pronto",
+   "estado": "postado",
    "video": "/Volumes/PortableSSD/Animation/roda/out/naodesca-ep01-v2.mp4",
-   "nota": "v2 aprovada 17/12 · AGENDADO pela API no @duardo.odu: 19/12 às 17h (Play 16h)",
+   "nota": "No Instagram 19/12 17:05 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhJJMgwvtsE/)",
    "conta": "duardo",
-   "agenda": "2026-12-19T17:00"
+   "postado": "2026-12-19",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "O Alerta",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/roda/out/naodesca-ep01-v2.mp4"
+    }
+   ]
   },
   {
    "secao": "postadas",
