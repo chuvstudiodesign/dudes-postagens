@@ -2,6 +2,20 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-19 12:05 · Agendador do Mac
+JESUS P11 postado no @duardo.odu (agendador)
+
+- saiu: JESUS P6 [duardo] (estava em postadas)
+- JESUS P11 [duardo]: prontos → postadas
+- JESUS P11 [duardo]: agenda '2026-12-19T12:00' → ''
+- JESUS P11 [duardo]: postado '' → '2026-12-19'
+- JESUS P11 [duardo]: nota 'Aprovado 17/12 · AGENDADO pela API no @duardo.odu: 19/12 às 12h (Play 11h) · capa sem PARTE e legenda sem número (17/12)' → 'No Instagram 19/12 12:05 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhIm5dchDSc/)'
+- JESUS P11 [duardo]: episódio P1 entrou na lista
+- JESUS P11 [duardo]: episódio P4 entrou na lista
+- JESUS P11 [duardo]: episódio P5 entrou na lista
+- JESUS P11 [duardo]: episódio P6 entrou na lista
+- JESUS P11 [duardo]: episódio P11 entrou na lista
+
 ## 2026-12-19 12:00 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
