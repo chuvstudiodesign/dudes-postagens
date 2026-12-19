@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-19T13:58",
+ "atualizado": "2026-12-19T14:02",
  "itens": [
   {
    "secao": "criado",
@@ -1619,17 +1619,55 @@
    "video": "/Volumes/PortableSSD/Animation/posto/out/desaparecido-ep05-6h12-leve.mp4"
   },
   {
-   "secao": "prontos",
+   "secao": "postadas",
    "serie": "JESUS",
    "parte": "P8",
    "titulo": "A TRILHA",
    "cor": "#EE1844",
    "img": "img/jesus-p08-a-trilha-semparte.jpg",
-   "estado": "pronto",
+   "estado": "postado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-09/out/jesus-p08-a-trilha.mp4",
    "conta": "duardo",
-   "nota": "Aprovado 17/12 · AGENDADO pela API no @duardo.odu: 18/12 às 21h (Play 20h) · capa sem PARTE e legenda sem número (17/12)",
-   "agenda": "2026-12-19T14:00"
+   "nota": "No Instagram 19/12 14:02 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhI0Uh5tWWF/)",
+   "postado": "2026-12-19",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "O ELEVADOR"
+    },
+    {
+     "parte": "P4",
+     "titulo": "Carro Velho",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/excecao/video-04/out/video-excecao-04.mp4"
+    },
+    {
+     "parte": "P5",
+     "titulo": "A MANCHA"
+    },
+    {
+     "parte": "P6",
+     "titulo": "A Sala",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/excecao/video-07/out/video-excecao-07.mp4"
+    },
+    {
+     "parte": "P8",
+     "titulo": "A Trilha",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/excecao/video-09/out/jesus-p08-a-trilha.mp4"
+    },
+    {
+     "parte": "P11",
+     "titulo": "Fornada Nova",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/excecao/video-12/out/jesus-p11-fornada-nova.mp4"
+    }
+   ]
   },
   {
    "secao": "postadas",
@@ -1665,50 +1703,6 @@
    "nota": "AGENDADO pela API no @duardo.odu 20/12 12h (Play 1 h antes)",
    "conta": "duardo",
    "agenda": "2026-12-20T12:00"
-  },
-  {
-   "secao": "postadas",
-   "serie": "JESUS",
-   "parte": "P11",
-   "titulo": "FORNADA NOVA",
-   "cor": "#EE1844",
-   "img": "img/jesus-p11-fornada-nova-semparte.jpg",
-   "estado": "postado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-12/out/jesus-p11-fornada-nova.mp4",
-   "nota": "No Instagram 19/12 12:05 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhIm5dchDSc/)",
-   "conta": "duardo",
-   "postado": "2026-12-19",
-   "eps": [
-    {
-     "parte": "P1",
-     "titulo": "O ELEVADOR"
-    },
-    {
-     "parte": "P4",
-     "titulo": "Carro Velho",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/excecao/video-04/out/video-excecao-04.mp4"
-    },
-    {
-     "parte": "P5",
-     "titulo": "A MANCHA"
-    },
-    {
-     "parte": "P6",
-     "titulo": "A Sala",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/excecao/video-07/out/video-excecao-07.mp4"
-    },
-    {
-     "parte": "P11",
-     "titulo": "Fornada Nova",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/excecao/video-12/out/jesus-p11-fornada-nova.mp4"
-    }
-   ]
   },
   {
    "secao": "postadas",
