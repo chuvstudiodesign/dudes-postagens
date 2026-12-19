@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-19T14:02",
+ "atualizado": "2026-12-19T14:32",
  "itens": [
   {
    "secao": "criado",
@@ -1907,9 +1907,9 @@
    "titulo": "O BARRO",
    "cor": "#EE1844",
    "img": "img/jesus-p07-a-mala-semparte.jpg",
-   "estado": "doublecheck",
-   "fazendo": "1º double check zerado; pronto p/ render final",
-   "desde": "2026-12-18T05:17"
+   "estado": "renderizando",
+   "fazendo": "Blender EEVEE, 939 quadros",
+   "desde": "2026-12-19T14:32"
   },
   {
    "secao": "criado",
@@ -2195,7 +2195,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-11-28T19:48",
