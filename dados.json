@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-19T12:34",
+ "atualizado": "2026-12-19T13:58",
  "itens": [
   {
    "secao": "criado",
@@ -1633,50 +1633,6 @@
   },
   {
    "secao": "postadas",
-   "serie": "JESUS",
-   "parte": "P9",
-   "titulo": "DOIS CAFÉS",
-   "cor": "#EE1844",
-   "img": "img/jesus-p09-dois-cafes-semparte.jpg",
-   "estado": "postado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-10/out/jesus-p09-dois-cafes.mp4",
-   "nota": "No Instagram 18/12 20:59 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhG_PJCBygh/)",
-   "conta": "lucas",
-   "postado": "2026-12-18",
-   "eps": [
-    {
-     "parte": "P1",
-     "titulo": "O ELEVADOR"
-    },
-    {
-     "parte": "P2",
-     "titulo": "O ÔNIBUS"
-    },
-    {
-     "parte": "P3",
-     "titulo": "A Conta",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/excecao/video-03/out/video-excecao-03.mp4"
-    },
-    {
-     "parte": "P7",
-     "titulo": "A Mala",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/excecao/video-08/out/jesus-p07-a-mala.mp4"
-    },
-    {
-     "parte": "P9",
-     "titulo": "Dois Cafés",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/excecao/video-10/out/jesus-p09-dois-cafes.mp4"
-    }
-   ]
-  },
-  {
-   "secao": "postadas",
    "serie": "A GINCANA",
    "parte": "P1",
    "titulo": "A GINCANA",
@@ -1755,17 +1711,55 @@
    ]
   },
   {
-   "secao": "prontos",
+   "secao": "postadas",
    "serie": "JESUS",
    "parte": "P12",
    "titulo": "A PIPA",
    "cor": "#EE1844",
    "img": "img/jesus-p12-a-pipa.jpg",
-   "estado": "pronto",
+   "estado": "postado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-13/out/jesus-p12-a-pipa.mp4",
-   "nota": "AGENDADO pela API no @lucas.inmotions 19/12 14h (Play 1 h antes)",
+   "nota": "No Instagram 19/12 13:58 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhIzz7xBJ8X/)",
    "conta": "lucas",
-   "agenda": "2026-12-19T14:00"
+   "postado": "2026-12-19",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "O ELEVADOR"
+    },
+    {
+     "parte": "P2",
+     "titulo": "O ÔNIBUS"
+    },
+    {
+     "parte": "P3",
+     "titulo": "A Conta",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/excecao/video-03/out/video-excecao-03.mp4"
+    },
+    {
+     "parte": "P7",
+     "titulo": "A Mala",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/excecao/video-08/out/jesus-p07-a-mala.mp4"
+    },
+    {
+     "parte": "P9",
+     "titulo": "Dois Cafés",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/excecao/video-10/out/jesus-p09-dois-cafes.mp4"
+    },
+    {
+     "parte": "P12",
+     "titulo": "A Pipa",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/excecao/video-13/out/jesus-p12-a-pipa.mp4"
+    }
+   ]
   },
   {
    "secao": "prontos",
@@ -2207,7 +2201,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-28T19:48",

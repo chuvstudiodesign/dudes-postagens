@@ -2,6 +2,21 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-19 13:58 · Agendador do Mac
+JESUS P12 postado no @lucas.inmotions (agendador)
+
+- saiu: JESUS P9 [lucas] (estava em postadas)
+- JESUS P12 [lucas]: prontos → postadas
+- JESUS P12 [lucas]: agenda '2026-12-19T14:00' → ''
+- JESUS P12 [lucas]: postado '' → '2026-12-19'
+- JESUS P12 [lucas]: nota 'AGENDADO pela API no @lucas.inmotions 19/12 14h (Play 1 h antes)' → 'No Instagram 19/12 13:58 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhIzz7xBJ8X/)'
+- JESUS P12 [lucas]: episódio P1 entrou na lista
+- JESUS P12 [lucas]: episódio P2 entrou na lista
+- JESUS P12 [lucas]: episódio P3 entrou na lista
+- JESUS P12 [lucas]: episódio P7 entrou na lista
+- JESUS P12 [lucas]: episódio P9 entrou na lista
+- JESUS P12 [lucas]: episódio P12 entrou na lista
+
 ## 2026-12-19 12:34 · Claude
 JESUS P24 → renderizando: Blender EEVEE, 960 quadros
 
