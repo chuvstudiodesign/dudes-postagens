@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-19T19:45",
+ "atualizado": "2026-12-19T20:58",
  "itens": [
   {
    "secao": "criado",
@@ -342,17 +342,26 @@
    "nota": "Série nova · inundação · escolha SUBIR PARA O TERRAÇO × ALCANÇAR O PRÉDIO VIZINHO · PC do Matheus: ultimoandar/out/ultimoandar-ep01-nivel3-v2.mp4 · capa padrão v2 (título na capa: A ÁGUA SOBE)"
   },
   {
-   "secao": "prontos",
+   "secao": "postadas",
    "serie": "FLORESTA",
    "parte": "P1",
    "titulo": "A Caverna",
-   "estado": "pronto",
+   "estado": "postado",
    "img": "img/floresta-p1-a-caverna.jpg",
    "cor": "#FFA31A",
-   "nota": "AGENDADO pela API no @lucas.inmotions 19/12 21h (Play 20h) · vídeo do Drive PARA POSTAR · capa padrão v2",
+   "nota": "No Instagram 19/12 20:58 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhJj4CIuge4/)",
    "conta": "lucas",
-   "agenda": "2026-12-19T21:00",
-   "video": "/Volumes/PortableSSD/Animation/novas-drive/floresta/drive-1912/a-caverna.mp4"
+   "video": "/Volumes/PortableSSD/Animation/novas-drive/floresta/drive-1912/a-caverna.mp4",
+   "postado": "2026-12-19",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "A Caverna",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/novas-drive/floresta/drive-1912/a-caverna.mp4"
+    }
+   ]
   },
   {
    "secao": "criado",
@@ -2202,7 +2211,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-28T19:48",

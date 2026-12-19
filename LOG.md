@@ -2,6 +2,15 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-19 20:58 · Agendador do Mac
+FLORESTA P1 postado no @lucas.inmotions (agendador)
+
+- FLORESTA P1 [lucas]: prontos → postadas
+- FLORESTA P1 [lucas]: agenda '2026-12-19T21:00' → ''
+- FLORESTA P1 [lucas]: postado '' → '2026-12-19'
+- FLORESTA P1 [lucas]: nota 'AGENDADO pela API no @lucas.inmotions 19/12 21h (Play 20h) · vídeo do Drive PARA POSTAR · capa padrão v2' → 'No Instagram 19/12 20:58 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhJj4CIuge4/)'
+- FLORESTA P1 [lucas]: episódio P1 entrou na lista
+
 ## 2026-12-19 19:45 · Claude
 JESUS P26 → criado: Pronto: mp4, leve e capa
 
