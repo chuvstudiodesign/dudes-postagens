@@ -1914,9 +1914,9 @@
    "titulo": "O BARRO",
    "cor": "#EE1844",
    "img": "img/jesus-p07-a-mala-semparte.jpg",
-   "estado": "renderizando",
-   "fazendo": "Blender EEVEE, 939 quadros",
-   "desde": "2026-12-19T14:32"
+   "estado": "criado",
+   "video": "/Volumes/PortableSSD/Animation/excecao/video-24/out/jesus-p23-o-barro.mp4",
+   "nota": "Pronto: mp4, leve e capa"
   },
   {
    "secao": "criado",
