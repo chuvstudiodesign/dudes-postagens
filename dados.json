@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-19T06:03",
+ "atualizado": "2026-12-19T06:08",
  "itens": [
   {
    "secao": "criado",
@@ -21,8 +21,9 @@
    "titulo": "O Envelope",
    "estado": "analise",
    "cor": "#5B8DEF",
-   "nota": "Série nova (Radar Global) · Ep03 pronto (17/12, ~101 s) para revisar · PC do Matheus: series/serie-nova/out/estagiario-ep03-nivel3.mp4 + estagiario-ep03-capa.png · legenda: Estagiário epi:03 #fyp #pov #viralreels · conta ainda não definida · pasta ainda se chama serie-nova",
-   "img": "img/estagiario-p3-capa.jpg"
+   "nota": "Série nova (Radar Global) · Ep03 pronto (17/12, ~101 s) para revisar · PC do Matheus: series/serie-nova/out/estagiario-ep03-nivel3.mp4 + estagiario-ep03-capa.png · legenda: Estagiário epi:03 #fyp #pov #viralreels · pasta ainda se chama serie-nova",
+   "img": "img/estagiario-p3-capa.jpg",
+   "conta": "lucas"
   },
   {
    "secao": "analise",

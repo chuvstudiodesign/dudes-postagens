@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-19 06:08 · Matheus (Claude)
+ESTAGIÁRIO vai para o @lucas.inmotions
+
+- novo: ESTAGIÁRIO P3 [lucas] em criado
+- saiu: ESTAGIÁRIO P3 (estava em criado)
+
 ## 2026-12-19 06:03 · Matheus (Claude)
 Varredura do PC do Matheus: prontas para revisar NATAL SOMBRIO P2 V2, ESTAGIÁRIO P3, CERCADOS P2 V2, BLACKOUT P2 V4, A ÚLTIMA NOITE QUENTE P3, ILHA P1 V3 e P2 V4, ROCINHA P4 V2; OLHO DO FURACÃO P4 parado no meio
 
