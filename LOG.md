@@ -2,6 +2,15 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-19 19:05 · Agendador do Mac
+OLHO DO FURACÃO P3 postado no @duardo.odu (agendador)
+
+- OLHO DO FURACÃO P3 [duardo]: prontos → postadas
+- OLHO DO FURACÃO P3 [duardo]: agenda '2026-12-19T19:00' → ''
+- OLHO DO FURACÃO P3 [duardo]: postado '' → '2026-12-19'
+- OLHO DO FURACÃO P3 [duardo]: nota 'V3.1 do Drive PARA POSTAR (16/12) · capa padrão v2 "O OLHO" · AGENDADO NOS DOIS (@lucas.inmotions 18h55 e @duardo.odu 19h) em 19/12 · Play 18h · escolha VOCÊ VAI COM A LIS × NINGUÉM SE SEPARA' → 'No Instagram 19/12 19:05 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhJW-OQN3K9/)'
+- OLHO DO FURACÃO P3 [duardo]: episódio P3 entrou na lista
+
 ## 2026-12-19 19:01 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
