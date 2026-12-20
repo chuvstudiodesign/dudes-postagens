@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T19:03",
+ "atualizado": "2026-12-20T19:04",
  "itens": [
   {
    "secao": "criado",
@@ -1440,28 +1440,6 @@
    ]
   },
   {
-   "secao": "postadas",
-   "serie": "NÃO PARA",
-   "parte": "P1",
-   "titulo": "Meio-Dia",
-   "cor": "#FF7A1A",
-   "img": "img/naopara-p1-capa-v2.jpg",
-   "estado": "postado",
-   "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep01-v2.mp4",
-   "nota": "No Instagram 18/12 19:06 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhGyRFbCIuU/)",
-   "conta": "duardo",
-   "postado": "2026-12-18",
-   "eps": [
-    {
-     "parte": "P1",
-     "titulo": "Meio-Dia",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep01-v2.mp4"
-    }
-   ]
-  },
-  {
    "secao": "criado",
    "serie": "GRAVIDADE ZERO",
    "parte": "P4",
@@ -2088,24 +2066,33 @@
    ]
   },
   {
-   "secao": "prontos",
+   "secao": "postadas",
    "serie": "NÃO PARA",
    "parte": "P2",
    "titulo": "A Boca",
    "cor": "#FF7A1A",
    "img": "img/naopara-p2-capa.jpg",
-   "estado": "pronto",
+   "estado": "postado",
    "conta": "duardo",
    "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep02-v3.mp4",
-   "nota": "Agendado 20/12 às 19:00 no @duardo.odu (Play às 18:00) · V3 (20/12): braços sem tremer — trocado o cálculo de alcance dos braços (rig de todas as séries) e as trocas de gesto/olhar agora são suaves; a pose da Neide no 37 s fica como a do 38 s. Mantém os ajustes da V2 (Neide pula, Seu Juvenal cai na batida, Mel e o rapaz de verde de frente para ele, braços certos).",
+   "nota": "No Instagram 20/12 19:04 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhL7pMGhLs7/)",
    "eps": [
+    {
+     "parte": "P1",
+     "titulo": "Meio-Dia",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep01-v2.mp4"
+    },
     {
      "parte": "P2",
      "titulo": "A Boca",
+     "insta": true,
+     "dudes": true,
      "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep02-v3.mp4"
     }
    ],
-   "agenda": "2026-12-20T19:00"
+   "postado": "2026-12-20"
   },
   {
    "secao": "postadas",
@@ -2365,7 +2352,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",

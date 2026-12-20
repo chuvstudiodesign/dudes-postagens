@@ -2,6 +2,17 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 19:04 · Agendador do Mac
+NÃO PARA P2 postado no @duardo.odu (agendador)
+
+- saiu: NÃO PARA P1 [duardo] (estava em postadas)
+- NÃO PARA P2 [duardo]: prontos → postadas
+- NÃO PARA P2 [duardo]: agenda '2026-12-20T19:00' → ''
+- NÃO PARA P2 [duardo]: postado '' → '2026-12-20'
+- NÃO PARA P2 [duardo]: nota 'Agendado 20/12 às 19:00 no @duardo.odu (Play às 18:00) · V3 (20/12): braços sem tremer — trocado o cálculo de alcance dos braços (rig de todas as séries) e as trocas de gesto/olhar agora são suaves; a pose da Neide no 37 s fica como a do 38 s. Mantém os ajustes da V2 (Neide pula, Seu Juvenal cai na batida, Mel e o rapaz de verde de frente para ele, braços certos).' → 'No Instagram 20/12 19:04 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhL7pMGhLs7/)'
+- NÃO PARA P2 [duardo]: episódio P1 entrou na lista
+- NÃO PARA P2 [duardo]: P2 agora Insta sim · DUDE'S sim
+
 ## 2026-12-20 19:03 · Claude
 A RAJADA P1 → som: mix completo do Ep01: efeitos reais 360° nos tempos da cena
 
