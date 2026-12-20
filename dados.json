@@ -2245,7 +2245,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
@@ -2958,18 +2958,6 @@
    "img": "img/cal-naodesca-p02.jpg"
   },
   {
-   "quando": "2026-12-20T17:00",
-   "conta": "lucas",
-   "serie": "PLANTÃO",
-   "parte": "P9",
-   "titulo": "A Serra",
-   "status": "agendado",
-   "link": null,
-   "origem": "agenda",
-   "id": "plantao-p09",
-   "img": "img/cal-plantao-p09.jpg"
-  },
-  {
    "quando": "2026-12-20T19:00",
    "conta": "duardo",
    "serie": "NÃO PARA",
@@ -2992,66 +2980,6 @@
    "origem": "agenda",
    "id": "ultima-p02",
    "img": "img/cal-ultima-p02.jpg"
-  },
-  {
-   "quando": "2026-12-21T17:00",
-   "conta": "lucas",
-   "serie": "PLANTÃO",
-   "parte": "P10",
-   "titulo": "A Torre",
-   "status": "agendado",
-   "link": null,
-   "origem": "agenda",
-   "id": "plantao-p10",
-   "img": "img/cal-plantao-p10.jpg"
-  },
-  {
-   "quando": "2026-12-22T17:00",
-   "conta": "lucas",
-   "serie": "PLANTÃO",
-   "parte": "P11",
-   "titulo": "O Rádio",
-   "status": "agendado",
-   "link": null,
-   "origem": "agenda",
-   "id": "plantao-p11",
-   "img": "img/cal-plantao-p11.jpg"
-  },
-  {
-   "quando": "2026-12-23T17:00",
-   "conta": "lucas",
-   "serie": "PLANTÃO",
-   "parte": "P12",
-   "titulo": "A Salva",
-   "status": "agendado",
-   "link": null,
-   "origem": "agenda",
-   "id": "plantao-p12",
-   "img": "img/cal-plantao-p12.jpg"
-  },
-  {
-   "quando": "2026-12-24T17:00",
-   "conta": "lucas",
-   "serie": "PLANTÃO",
-   "parte": "P13",
-   "titulo": "No Escuro",
-   "status": "agendado",
-   "link": null,
-   "origem": "agenda",
-   "id": "plantao-p13",
-   "img": "img/cal-plantao-p13.jpg"
-  },
-  {
-   "quando": "2026-12-25T17:00",
-   "conta": "lucas",
-   "serie": "PLANTÃO",
-   "parte": "P14",
-   "titulo": "O Voo",
-   "status": "agendado",
-   "link": null,
-   "origem": "agenda",
-   "id": "plantao-p14",
-   "img": "img/cal-plantao-p14.jpg"
   }
  ]
 }
