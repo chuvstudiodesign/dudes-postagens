@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 01:07 · Claude
+REVOADA P1 → vozes: vozes do Ep01 no Gemini (Caju, Zica, Gume, Lina, chamado)
+
+- novo: REVOADA P1 em criado
+
 ## 2026-12-20 00:59 · Lucas (Claude)
 NÃO DESÇA P2 O Salto criado (v1 + capa)
 
