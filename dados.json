@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-19T20:59",
+ "atualizado": "2026-12-19T21:04",
  "itens": [
   {
    "secao": "criado",
@@ -91,17 +91,33 @@
    "video": "/Volumes/PortableSSD/Animation/linha/out/fim-da-linha-ep07.mp4"
   },
   {
-   "secao": "prontos",
+   "secao": "postadas",
    "serie": "A ÚLTIMA NOITE QUENTE",
    "parte": "P2",
    "titulo": "O Cinema",
-   "estado": "pronto",
+   "estado": "postado",
    "img": "img/ultimanoite-p2-capa-v4.jpg",
    "cor": "#6ED6F0",
-   "nota": "V3.1 aprovada · baixada do Drive PARA POSTAR (16/12) · AGENDADO pela API no @duardo.odu: 17/12 às 12h (Play 11h) · capa refeita no padrão v2 (O CINEMA, azul #69D8F0)",
-   "agenda": "2026-12-19T21:00",
+   "nota": "No Instagram 19/12 21:04 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhJkheCJnzO/)",
    "conta": "duardo",
-   "video": "/Volumes/PortableSSD/Animation/novas-drive/ultima-noite-quente/drive-1612/ep02.mp4"
+   "video": "/Volumes/PortableSSD/Animation/novas-drive/ultima-noite-quente/drive-1612/ep02.mp4",
+   "postado": "2026-12-19",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "21:55",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/novas-drive/ultima-noite-quente/ep01.mp4"
+    },
+    {
+     "parte": "P2",
+     "titulo": "O Cinema",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/novas-drive/ultima-noite-quente/drive-1612/ep02.mp4"
+    }
+   ]
   },
   {
    "secao": "criado",
@@ -663,27 +679,6 @@
      "insta": true,
      "dudes": true,
      "video": "/Volumes/PortableSSD/Animation/zumbido/out/zumbido-ep07-v4-leve.mp4"
-    }
-   ]
-  },
-  {
-   "secao": "postadas",
-   "serie": "A ÚLTIMA NOITE QUENTE",
-   "parte": "P1",
-   "titulo": "21:55",
-   "estado": "postado",
-   "cor": "#6ED6F0",
-   "nota": "Série nova · No Instagram 10/12 e no DUDE’S Play 14/12 · capa padrão v2 · trocar a capa no Instagram",
-   "img": "img/ultimanoite-p1-capa-v2.jpg",
-   "video": "/Volumes/PortableSSD/Animation/novas-drive/ultima-noite-quente/ep01.mp4",
-   "postado": "2026-12-10",
-   "eps": [
-    {
-     "parte": "P1",
-     "titulo": "21:55",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/novas-drive/ultima-noite-quente/ep01.mp4"
     }
    ]
   },

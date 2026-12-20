@@ -2,6 +2,17 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-19 21:04 · Agendador do Mac
+A ÚLTIMA NOITE QUENTE P2 postado no @duardo.odu (agendador)
+
+- saiu: A ÚLTIMA NOITE QUENTE P1 (estava em postadas)
+- A ÚLTIMA NOITE QUENTE P2 [duardo]: prontos → postadas
+- A ÚLTIMA NOITE QUENTE P2 [duardo]: agenda '2026-12-19T21:00' → ''
+- A ÚLTIMA NOITE QUENTE P2 [duardo]: postado '' → '2026-12-19'
+- A ÚLTIMA NOITE QUENTE P2 [duardo]: nota 'V3.1 aprovada · baixada do Drive PARA POSTAR (16/12) · AGENDADO pela API no @duardo.odu: 17/12 às 12h (Play 11h) · capa refeita no padrão v2 (O CINEMA, azul #69D8F0)' → 'No Instagram 19/12 21:04 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhJkheCJnzO/)'
+- A ÚLTIMA NOITE QUENTE P2 [duardo]: episódio P1 entrou na lista
+- A ÚLTIMA NOITE QUENTE P2 [duardo]: episódio P2 entrou na lista
+
 ## 2026-12-19 20:59 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
