@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 03:13 · Lucas (Claude)
+NÃO DESÇA P2 V2 com ajustes do Lucas (criado)
+
+- NÃO DESÇA P2: nota 'V1 · continua da escolha A (pular com o pai) · 97 s · escolha PULAR PRA VÓ × FICAR COM O PAI · DOUBLE CHECK final: 120 quadros, 0 pendentes' → 'V2 · ajustes do Lucas: salto sem entrar no corpo azul, lanterna do boné presa na mão e para frente, Vó sem atravessar o carrinho, mão do Tito sem tremer, olhar para trás volta pelo mesmo lado · 97 s · escolha PULAR PRA VÓ × FICAR COM O PAI · DOUBLE CHECK final: quadro a quadro nos trechos pedidos, 0 pendentes (V1 guardada)'
+
 ## 2026-12-20 02:58 · Claude
 REVOADA P1 → renderizando: Render final v1 (1080×1920, 63,6 s)
 
