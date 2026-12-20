@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 15:03 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-20 15:03 · Lucas (Claude)
 ÚLTIMA SESSÃO P2 v4 agendada hoje 17h no @lucas.inmotions
 

@@ -2286,7 +2286,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
@@ -2997,6 +2997,18 @@
    "origem": "agenda",
    "id": "naodesca-p02",
    "img": "img/cal-naodesca-p02.jpg"
+  },
+  {
+   "quando": "2026-12-20T17:00",
+   "conta": "lucas",
+   "serie": "ÚLTIMA SESSÃO",
+   "parte": "P2",
+   "titulo": "O Desabamento",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "ultima-p02",
+   "img": "img/cal-ultima-p02.jpg"
   },
   {
    "quando": "2026-12-20T19:00",
