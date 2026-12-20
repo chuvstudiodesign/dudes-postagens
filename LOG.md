@@ -2,6 +2,35 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 14:02 · Lucas (Claude)
+JESUS numa caixinha só (P1 até P32) que abre janela com todos; NÃO DESÇA P2 e NÃO PARA P2 só no @duardo.odu
+
+- JESUS P25: img 'img/jesus-p07-a-mala-semparte.jpg' → 'img/jesus-p25-a-chave.jpg'
+- JESUS P17: img 'img/jesus-p07-a-mala-semparte.jpg' → 'img/jesus-p17-a-costura.jpg'
+- JESUS P19: img 'img/jesus-p07-a-mala-semparte.jpg' → 'img/jesus-p19-o-colete.jpg'
+- JESUS P23: img 'img/jesus-p07-a-mala-semparte.jpg' → 'img/jesus-p23-o-barro.jpg'
+- JESUS P22: img 'img/jesus-p07-a-mala-semparte.jpg' → 'img/jesus-p22-o-lago.jpg'
+- JESUS P18: img 'img/jesus-p07-a-mala-semparte.jpg' → 'img/jesus-p18-a-pilha.jpg'
+- JESUS P30: img 'img/jesus-p07-a-mala-semparte.jpg' → 'img/jesus-p30-as-estrelas.jpg'
+- JESUS P32: img 'img/jesus-p07-a-mala-semparte.jpg' → 'img/jesus-p32-o-giz.jpg'
+- JESUS P29: img 'img/jesus-p07-a-mala-semparte.jpg' → 'img/jesus-p29-o-aviao.jpg'
+- JESUS P13: img '' → 'img/jesus-p13-o-ipe.jpg'
+- JESUS P14: img '' → 'img/jesus-p14-o-farol.jpg'
+- JESUS P31: img 'img/jesus-p07-a-mala-semparte.jpg' → 'img/jesus-p31-o-violao.jpg'
+- JESUS P27: img 'img/jesus-p07-a-mala-semparte.jpg' → 'img/jesus-p27-o-relogio.jpg'
+- JESUS P15: img 'img/jesus-p07-a-mala-semparte.jpg' → 'img/jesus-p15-a-bicicleta.jpg'
+- JESUS P28: img 'img/jesus-p07-a-mala-semparte.jpg' → 'img/jesus-p28-o-alicerce.jpg'
+- NÃO PARA P2 [duardo]: criado → prontos
+- NÃO PARA P2 [duardo]: agenda '' → '2026-12-20T19:00'
+- JESUS P20: img 'img/jesus-p07-a-mala-semparte.jpg' → 'img/jesus-p20-tres-da-manha.jpg'
+- JESUS P24: img 'img/jesus-p07-a-mala-semparte.jpg' → 'img/jesus-p24-a-raia.jpg'
+- NÃO DESÇA P2 [duardo]: criado → prontos
+- NÃO DESÇA P2 [duardo]: agenda '' → '2026-12-20T17:00'
+- JESUS P21: img 'img/jesus-p07-a-mala-semparte.jpg' → 'img/jesus-p21-o-radio.jpg'
+- JESUS P26: img 'img/jesus-p07-a-mala-semparte.jpg' → 'img/jesus-p26-a-tomada.jpg'
+- JESUS P16: img 'img/jesus-p07-a-mala-semparte.jpg' → 'img/jesus-p16-a-poda.jpg'
+- contas NÃO PARA: ['duardo', 'lucas'] → ['duardo']
+
 ## 2026-12-20 13:56 · Lucas (Claude)
 REVOADA P1 'A Linha' V2 final renderizada, capa nova
 

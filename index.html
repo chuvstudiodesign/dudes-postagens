@@ -26,7 +26,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .dir-topo{display:flex;align-items:center;gap:12px}
 .calbtn{font:700 12px Inter;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--tx);border:1px solid var(--red);background:var(--s1);border-radius:var(--r2);padding:7px 10px;box-shadow:3px 3px 0 var(--sh)}
 .calbtn:hover{background:var(--red)}
-@media(max-width:560px){.data{display:none}}
+@media(max-width:560px){.data{display:none!important}}
 .data{font:600 12px Inter;color:var(--tx2);letter-spacing:.04em;display:flex;align-items:center;gap:6px}
 .abas{display:flex;gap:8px;padding:0 0 12px;overflow-x:auto;scrollbar-width:none}
 .abas::-webkit-scrollbar{display:none}
@@ -177,6 +177,26 @@ footer{padding:32px 0 48px;color:var(--tx2);font-size:12px}
 .th video:fullscreen{object-fit:contain!important;width:100%;height:100%;background:#000}
 .th video:-webkit-full-screen{object-fit:contain!important;width:100%;height:100%;background:#000}
 .corpo .eps{margin-top:10px}
+/* série com muitos episódios: uma caixinha só, que abre a janela grande (Lucas 20/12) */
+.grupo{cursor:pointer;text-align:left;box-shadow:5px 5px 0 var(--s2),6px 6px 0 var(--ln),11px 11px 0 var(--s1),12px 12px 0 var(--ln)}
+.grupo:hover{border-color:var(--red)}
+.grupo:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.mosaico{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:3px}
+.mosaico img{min-width:0;min-height:0}
+.grupo .selo{font-size:24px}
+.vertodos{display:inline-flex;align-items:center;gap:6px;font:800 12px/1 Inter;padding:8px 11px;border-radius:var(--r2);background:var(--red);color:#fff}
+.janela{position:fixed;inset:0;z-index:40;display:none;background:rgba(5,3,4,.9);padding:24px}
+.janela.aberta{display:flex;justify-content:center}
+.jcaixa{width:100%;max-width:1440px;display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--ln);border-radius:var(--r);box-shadow:6px 6px 0 var(--sh);overflow:hidden}
+.jcab{flex:none;display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid var(--ln)}
+.jcab h4{flex:1;min-width:0;font:400 30px/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.jcab h4 span{color:var(--red);margin-left:10px}
+.jcab .fechar{width:44px;height:44px}
+.jcorpo{overflow-y:auto;overscroll-behavior:contain;padding:8px 20px 32px}
+.jcorpo h5{font:800 13px/1 Inter;letter-spacing:.06em;text-transform:uppercase;color:var(--tx2);margin:20px 0 0}
+.jcorpo .grade{margin-top:14px}
+.jcorpo .eps{display:none}
+@media(max-width:560px){.janela{padding:0}.jcaixa{border:0;border-radius:0}.jcab h4{font-size:22px}.jcorpo{padding:4px 14px 28px}}
 /* contas */
 .contas{display:flex;gap:8px;padding:0 0 10px}
 .contas button{flex:1;max-width:300px;display:flex;align-items:center;justify-content:center;gap:8px;padding:10px 12px;border-radius:10px;border:1px solid var(--ln);
@@ -211,6 +231,12 @@ footer{padding:32px 0 48px;color:var(--tx2);font-size:12px}
     <div class="cab"><h4 id="vtit"></h4><button class="fechar" id="vfechar" type="button" aria-label="Fechar (Esc)"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button></div>
     <video id="vid" controls autoplay playsinline preload="metadata"></video>
     <p class="aviso" id="vaviso"></p>
+  </div>
+</div>
+<div class="janela" id="janela" role="dialog" aria-modal="true" aria-labelledby="jtit">
+  <div class="jcaixa">
+    <div class="jcab"><h4 id="jtit"></h4><button class="fechar" id="jfechar" type="button" aria-label="Fechar (Esc)"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button></div>
+    <div class="jcorpo" id="jcorpo"></div>
   </div>
 </div>
 <footer class="wrap">Dados: dados.json · <a href="LOG.md" target="_blank" rel="noopener" style="color:inherit">histórico de alterações (LOG.md)</a></footer>
@@ -276,7 +302,7 @@ function cartao(it, todos, idx) {
   const resp = quem ? `<span class="quem q-${chave(quem).toLowerCase()}" title="Quem posta">${svg("pessoa", 12)}${esc(quem)}</span>` : "";
   const estChip = `<span class="chip e-${est}">${svg(est)}${ESTADO[est]}</span>`;
   const eps = listaEps(epsDo(it, todos), it.parte, it.serie);
-  const finder = vid && LOCAL ? `<button class="finder" type="button" data-finder="${idx}" title="Mostrar o arquivo no Finder" aria-label="Mostrar no Finder">${svg("pasta", 13)}Finder</button>` : "";
+  const finder = vid && LOCAL && idx >= 0 ? `<button class="finder" type="button" data-finder="${idx}" title="Mostrar o arquivo no Finder" aria-label="Mostrar no Finder">${svg("pasta", 13)}Finder</button>` : "";
   return `<article class="card${vid ? " tem-video" : ""}" style="--cor:${esc(it.cor || "#EE1844")}" data-serie="${esc(it.serie)}" data-parte="${esc(it.parte)}">
     <div class="th"${vid ? ` data-tocar="${esc(it.parte)}" tabindex="0" role="button" aria-label="Tocar ${esc(it.serie)} ${esc(it.parte)}"` : ""}>
       ${it.img ? `<img src="${esc(it.img)}" alt="${esc(it.serie)} ${esc(it.parte)}" loading="lazy">` : `<div class="semcapa">${svg("play", 34)}<b>${esc(it.serie)}</b><small>${esc(it.titulo || "")}</small><em>sem capa ainda</em></div>`}
@@ -296,6 +322,53 @@ function cartao(it, todos, idx) {
   </article>`;
 }
 
+
+// séries que viram UMA caixinha em "Criando" (clicar abre a janela com todos os episódios, do primeiro ao último)
+const JUNTAR = ["JESUS"];
+const num = p => parseInt(String(p).replace(/\D/g, ""), 10) || 0;
+const doGrupo = (serie, todos) => {
+  const novos = todos.filter(o => o.serie === serie && o.secao !== "postadas").sort((a, b) => num(a.parte) - num(b.parte));
+  const cards = todos.filter(o => o.serie === serie && o.secao === "postadas"), vistos = new Map();
+  for (const c of cards) for (const e of [...(c.eps || []), c]) {
+    if (novos.some(n => n.parte === e.parte)) continue;
+    const antes = vistos.get(e.parte) || {};
+    vistos.set(e.parte, {...antes, serie, parte: e.parte, titulo: e.titulo || antes.titulo, video: e.video || antes.video, web: e.web || antes.web, cor: c.cor,
+      img: (e === c ? c.img : CAPAS_GRUPO[serie] && CAPAS_GRUPO[serie][e.parte]) || antes.img, secao: "postadas", estado: "postado", postado: e === c ? c.postado : antes.postado});
+  }
+  return {novos, postados: [...vistos.values()].sort((a, b) => num(a.parte) - num(b.parte))};
+};
+const CAPAS_GRUPO = {JESUS: {P1: "img/jesus-p01-o-elevador.jpg", P2: "img/jesus-p02-o-onibus.jpg", P3: "img/jesus-p03-a-conta-semparte.jpg", P4: "img/jesus-p04-carro-velho-semparte.jpg",
+  P5: "img/jesus-p05-a-mancha.jpg", P6: "img/jesus-p06-a-sala-semparte.jpg", P7: "img/jesus-p07-a-mala-semparte.jpg", P8: "img/jesus-p08-a-trilha-semparte.jpg",
+  P9: "img/jesus-p09-dois-cafes-semparte.jpg", P10: "img/jesus-p10-a-margarida.jpg", P11: "img/jesus-p11-fornada-nova-semparte.jpg", P12: "img/jesus-p12-a-pipa.jpg"}};
+const faixa = g => { const t = [...g.postados, ...g.novos]; const ns = t.map(o => num(o.parte)); return `P${Math.min(...ns)} até P${Math.max(...ns)}`; };
+function caixinha(serie, todos) {
+  const g = doGrupo(serie, todos), n = g.novos.length + g.postados.length, cor = (g.novos[0] || {}).cor || "#EE1844";
+  const capas = g.novos.filter(o => o.img).slice(0, 4), quem = RESP[chave(serie)] || "";
+  return `<article class="card grupo" style="--cor:${esc(cor)}" data-grupo="${esc(serie)}" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Abrir todos de ${esc(serie)}, ${faixa(g)}">
+    <div class="th"><div class="mosaico">${capas.map(o => `<img src="${esc(o.img)}" alt="" loading="lazy">`).join("")}</div><span class="selo">${faixa(g)}</span></div>
+    <div class="corpo"><div class="nome"><h3>${esc(serie)}</h3></div>
+      <p class="tit">${n} episódios · ${g.postados.length} no ar</p>
+      <div class="rodape"><span class="vertodos">Ver todos</span><span class="dir">${quem ? `<span class="quem q-${chave(quem).toLowerCase()}" title="Quem posta">${svg("pessoa", 12)}${esc(quem)}</span>` : ""}</span></div>
+    </div></article>`;
+}
+function abrirGrupo(serie) {
+  if (TOCANDO) restaurar(TOCANDO);
+  const todos = comAgendados(ULTIMO), g = doGrupo(serie, todos), j = document.getElementById("janela");
+  document.getElementById("jtit").innerHTML = `${esc(serie)}<span>${faixa(g)}</span>`;
+  const parte = (nome, l) => l.length ? `<h5>${nome} (${l.length})</h5><div class="grade">${l.map(x => cartao(x, [], todos.indexOf(x))).join("")}</div>` : "";
+  document.getElementById("jcorpo").innerHTML = parte("Ainda não postados", g.novos) + parte("Já postados", g.postados);
+  document.getElementById("jcorpo").scrollTop = 0;
+  focoGrupo = serie; j.classList.add("aberta"); document.body.style.overflow = "hidden";
+  document.getElementById("jfechar").focus({preventScroll: true});
+}
+let focoGrupo = null;
+function fecharGrupo() {
+  const j = document.getElementById("janela"); if (!j.classList.contains("aberta")) return;
+  if (TOCANDO) restaurar(TOCANDO);
+  j.classList.remove("aberta"); document.body.style.overflow = ""; document.getElementById("jcorpo").innerHTML = "";
+  aplicarPendente();
+  const c = [...document.querySelectorAll("[data-grupo]")].find(x => x.dataset.grupo === focoGrupo); if (c) c.focus({preventScroll: true});
+}
 
 function epsDo(it, todos) {
   // a lista vem do próprio cartão ou do cartão postado da mesma série nesta conta; a parte do cartão entra se faltar
@@ -394,7 +467,7 @@ function montar(d) {
     if (s.id === "prontos") lista.sort((a, b) => (a.agenda || "9999").localeCompare(b.agenda || "9999"));
     if (s.id === "postadas") lista.sort((a, b) => (b.postado || "").localeCompare(a.postado || ""));
     return `<section id="${s.id}" class="${s.id}"><h2><i class="nst">${s.n}</i>${s.nome}<small>${lista.length}</small></h2>
-      ${lista.length ? `<div class="grade">${lista.map(x => cartao(x, itens, todosItens.indexOf(x))).join("")}</div>` : `<p class="vazio">Nada aqui agora.</p>`}</section>`;
+      ${lista.length ? `<div class="grade">${lista.map((x, i) => s.id === "criado" && JUNTAR.includes(x.serie) ? (lista.findIndex(o => o.serie === x.serie) === i ? caixinha(x.serie, todosItens) : "") : cartao(x, itens, todosItens.indexOf(x))).join("")}</div>` : `<p class="vazio">Nada aqui agora.</p>`}</section>`;
   }).join("");
 
   if (window.__ouvintes) { onScrollAtual(); return; }
@@ -428,6 +501,15 @@ function montar(d) {
     if (b) b.setAttribute("aria-expanded", b.getAttribute("aria-expanded") === "true" ? "false" : "true");
   });
 
+  // caixinha da série: abre e fecha a janela grande
+  document.addEventListener("click", e => { const g = e.target.closest("[data-grupo]"); if (g) abrirGrupo(g.dataset.grupo); });
+  document.addEventListener("keydown", e => {
+    const g = e.target.closest && e.target.closest("[data-grupo]");
+    if (g && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); abrirGrupo(g.dataset.grupo); }
+    if (e.key === "Escape") { if (document.fullscreenElement) return; if (TOCANDO && TOCANDO.closest("#janela")) restaurar(TOCANDO); else fecharGrupo(); }
+  });
+  document.getElementById("jfechar").addEventListener("click", fecharGrupo);
+  document.getElementById("janela").addEventListener("click", e => { if (e.target.id === "janela") fecharGrupo(); });
   // vídeo: cartão abre o modal; botão Finder chama o servidor
   document.addEventListener("click", e => {
     const f = e.target.closest("[data-finder]");
@@ -508,7 +590,7 @@ function telaCheia(v) {
 // a atualização fica guardada e entra quando o vídeo fecha
 let PENDENTE = null;
 function videoAberto() {
-  return !!(TOCANDO || document.querySelector(".modal.aberto") || document.fullscreenElement || document.webkitFullscreenElement ||
+  return !!(TOCANDO || document.querySelector(".modal.aberto, .janela.aberta") || document.fullscreenElement || document.webkitFullscreenElement ||
     [...document.querySelectorAll("video")].some(v => v.webkitDisplayingFullscreen || (v.webkitPresentationMode && v.webkitPresentationMode !== "inline")));
 }
 function aplicarPendente() {

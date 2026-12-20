@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T13:56",
+ "atualizado": "2026-12-20T14:02",
  "itens": [
   {
    "secao": "criado",
@@ -1801,7 +1801,7 @@
    "parte": "P14",
    "titulo": "O FAROL",
    "cor": "#EE1844",
-   "img": "",
+   "img": "img/jesus-p14-o-farol.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-15/out/jesus-p14-o-farol.mp4",
    "nota": "Pronto: mp4, leve e capa"
@@ -1812,7 +1812,7 @@
    "parte": "P13",
    "titulo": "O IPÊ",
    "cor": "#EE1844",
-   "img": "",
+   "img": "img/jesus-p13-o-ipe.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-14/out/jesus-p13-o-ipe.mp4",
    "nota": "Pronto: mp4, leve e capa"
@@ -1823,7 +1823,7 @@
    "parte": "P16",
    "titulo": "A PODA",
    "cor": "#EE1844",
-   "img": "img/jesus-p07-a-mala-semparte.jpg",
+   "img": "img/jesus-p16-a-poda.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-17/out/jesus-p16-a-poda.mp4",
    "nota": "Pronto: mp4, leve e capa"
@@ -1834,7 +1834,7 @@
    "parte": "P15",
    "titulo": "A BICICLETA",
    "cor": "#EE1844",
-   "img": "img/jesus-p07-a-mala-semparte.jpg",
+   "img": "img/jesus-p15-a-bicicleta.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-16/out/jesus-p15-a-bicicleta.mp4",
    "nota": "Pronto: mp4, leve e capa"
@@ -1845,7 +1845,7 @@
    "parte": "P17",
    "titulo": "A COSTURA",
    "cor": "#EE1844",
-   "img": "img/jesus-p07-a-mala-semparte.jpg",
+   "img": "img/jesus-p17-a-costura.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-18/out/jesus-p17-a-costura.mp4",
    "nota": "Pronto: mp4, leve e capa"
@@ -1856,7 +1856,7 @@
    "parte": "P19",
    "titulo": "O COLETE",
    "cor": "#EE1844",
-   "img": "img/jesus-p07-a-mala-semparte.jpg",
+   "img": "img/jesus-p19-o-colete.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-20/out/jesus-p19-o-colete.mp4",
    "nota": "Pronto: mp4, leve e capa"
@@ -1867,7 +1867,7 @@
    "parte": "P18",
    "titulo": "A PILHA",
    "cor": "#EE1844",
-   "img": "img/jesus-p07-a-mala-semparte.jpg",
+   "img": "img/jesus-p18-a-pilha.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-19/out/jesus-p18-a-pilha.mp4",
    "nota": "Pronto: mp4, leve e capa"
@@ -1878,7 +1878,7 @@
    "parte": "P20",
    "titulo": "TRÊS DA MANHÃ",
    "cor": "#EE1844",
-   "img": "img/jesus-p07-a-mala-semparte.jpg",
+   "img": "img/jesus-p20-tres-da-manha.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-21/out/jesus-p20-tres-da-manha.mp4",
    "nota": "Pronto: mp4, leve e capa"
@@ -1889,7 +1889,7 @@
    "parte": "P21",
    "titulo": "O RÁDIO",
    "cor": "#EE1844",
-   "img": "img/jesus-p07-a-mala-semparte.jpg",
+   "img": "img/jesus-p21-o-radio.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-22/out/jesus-p21-o-radio.mp4",
    "nota": "Pronto: mp4, leve e capa"
@@ -1900,7 +1900,7 @@
    "parte": "P22",
    "titulo": "O LAGO",
    "cor": "#EE1844",
-   "img": "img/jesus-p07-a-mala-semparte.jpg",
+   "img": "img/jesus-p22-o-lago.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-23/out/jesus-p22-o-lago.mp4",
    "nota": "Pronto: mp4, leve e capa"
@@ -1911,7 +1911,7 @@
    "parte": "P23",
    "titulo": "O BARRO",
    "cor": "#EE1844",
-   "img": "img/jesus-p07-a-mala-semparte.jpg",
+   "img": "img/jesus-p23-o-barro.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-24/out/jesus-p23-o-barro.mp4",
    "nota": "Pronto: mp4, leve e capa"
@@ -1922,7 +1922,7 @@
    "parte": "P24",
    "titulo": "A RAIA",
    "cor": "#EE1844",
-   "img": "img/jesus-p07-a-mala-semparte.jpg",
+   "img": "img/jesus-p24-a-raia.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-25/out/jesus-p24-a-raia.mp4",
    "nota": "Pronto: mp4, leve e capa"
@@ -1933,7 +1933,7 @@
    "parte": "P25",
    "titulo": "A CHAVE",
    "cor": "#EE1844",
-   "img": "img/jesus-p07-a-mala-semparte.jpg",
+   "img": "img/jesus-p25-a-chave.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-26/out/jesus-p25-a-chave.mp4",
    "nota": "Pronto: mp4, leve e capa"
@@ -1944,7 +1944,7 @@
    "parte": "P26",
    "titulo": "A TOMADA",
    "cor": "#EE1844",
-   "img": "img/jesus-p07-a-mala-semparte.jpg",
+   "img": "img/jesus-p26-a-tomada.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-27/out/jesus-p26-a-tomada.mp4",
    "nota": "Pronto: mp4, leve e capa"
@@ -1955,7 +1955,7 @@
    "parte": "P27",
    "titulo": "O RELÓGIO",
    "cor": "#EE1844",
-   "img": "img/jesus-p07-a-mala-semparte.jpg",
+   "img": "img/jesus-p27-o-relogio.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-28/out/jesus-p27-o-relogio.mp4",
    "nota": "Pronto: mp4, leve e capa"
@@ -1966,7 +1966,7 @@
    "parte": "P28",
    "titulo": "O ALICERCE",
    "cor": "#EE1844",
-   "img": "img/jesus-p07-a-mala-semparte.jpg",
+   "img": "img/jesus-p28-o-alicerce.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-29/out/jesus-p28-o-alicerce.mp4",
    "nota": "Pronto: mp4, leve e capa"
@@ -1977,7 +1977,7 @@
    "parte": "P29",
    "titulo": "O AVIÃO",
    "cor": "#EE1844",
-   "img": "img/jesus-p07-a-mala-semparte.jpg",
+   "img": "img/jesus-p29-o-aviao.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-30/out/jesus-p29-o-aviao.mp4",
    "nota": "Pronto (1 dúvida: avião do plano 10 pode estar de cabeça pra baixo)"
@@ -1988,7 +1988,7 @@
    "parte": "P30",
    "titulo": "AS ESTRELAS",
    "cor": "#EE1844",
-   "img": "img/jesus-p07-a-mala-semparte.jpg",
+   "img": "img/jesus-p30-as-estrelas.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-31/out/jesus-p30-as-estrelas.mp4",
    "nota": "Pronto: mp4, leve e capa"
@@ -1999,7 +1999,7 @@
    "parte": "P31",
    "titulo": "O VIOLÃO",
    "cor": "#EE1844",
-   "img": "img/jesus-p07-a-mala-semparte.jpg",
+   "img": "img/jesus-p31-o-violao.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-32/out/jesus-p31-o-violao.mp4",
    "nota": "Pronto: mp4, leve e capa"
@@ -2010,31 +2010,32 @@
    "parte": "P32",
    "titulo": "O GIZ",
    "cor": "#EE1844",
-   "img": "img/jesus-p07-a-mala-semparte.jpg",
+   "img": "img/jesus-p32-o-giz.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-33/out/jesus-p32-o-giz.mp4",
    "nota": "Pronto: mp4, leve e capa"
   },
   {
-   "secao": "criado",
+   "secao": "prontos",
    "serie": "NÃO DESÇA",
    "parte": "P2",
    "titulo": "O Salto",
    "cor": "#EE1844",
    "img": "img/naodesca-p02-capa.jpg",
-   "estado": "criado",
+   "estado": "pronto",
    "video": "/Volumes/PortableSSD/Animation/roda/out/naodesca-ep02-v2.mp4",
    "nota": "Agendado 20/12 às 17:00 no @duardo.odu (Play às 16:00) · V2 · ajustes do Lucas: salto sem entrar no corpo azul, lanterna do boné presa na mão e para frente, Vó sem atravessar o carrinho, mão do Tito sem tremer, olhar para trás volta pelo mesmo lado · 97 s · escolha PULAR PRA VÓ × FICAR COM O PAI · DOUBLE CHECK final: quadro a quadro nos trechos pedidos, 0 pendentes (V1 guardada)",
-   "conta": "duardo"
+   "conta": "duardo",
+   "agenda": "2026-12-20T17:00"
   },
   {
-   "secao": "criado",
+   "secao": "prontos",
    "serie": "NÃO PARA",
    "parte": "P2",
    "titulo": "A Boca",
    "cor": "#FF7A1A",
    "img": "img/naopara-p2-capa.jpg",
-   "estado": "criado",
+   "estado": "pronto",
    "conta": "duardo",
    "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep02-v3.mp4",
    "nota": "Agendado 20/12 às 19:00 no @duardo.odu (Play às 18:00) · V3 (20/12): braços sem tremer — trocado o cálculo de alcance dos braços (rig de todas as séries) e as trocas de gesto/olhar agora são suaves; a pose da Neide no 37 s fica como a do 38 s. Mantém os ajustes da V2 (Neide pula, Seu Juvenal cai na batida, Mel e o rapaz de verde de frente para ele, braços certos).",
@@ -2044,7 +2045,8 @@
      "titulo": "A Boca",
      "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep02-v3.mp4"
     }
-   ]
+   ],
+   "agenda": "2026-12-20T19:00"
   },
   {
    "secao": "criado",
@@ -2235,8 +2237,7 @@
    "duardo"
   ],
   "NÃO PARA": [
-   "duardo",
-   "lucas"
+   "duardo"
   ],
   "A CADEIRA": [
    "lucas"
