@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T15:12",
+ "atualizado": "2026-12-20T15:22",
  "itens": [
   {
    "secao": "criado",
@@ -311,24 +311,30 @@
    "nota": "V5 em produção (19/12): sem chiado, apagão azul igual ao do Ep01, conversa final mais curta, decisão \"quero ficar com a mamãe\", cartão A/B · depois vem o Ep03 · V4: QUANDO-AS-LUZES-SE-APAGARAM/series/luzes/out/ep02-luzes-v4.mp4"
   },
   {
-   "secao": "analise",
+   "secao": "prontos",
    "serie": "ILHA SEM SAÍDA",
    "parte": "P1",
-   "titulo": "Parte 1",
-   "estado": "analise",
-   "img": "img/ilha-p1-capa-v3.jpg",
+   "titulo": "Sempre Foram Cinco",
+   "estado": "pronto",
+   "img": "img/ilha-p1-capa-v5.jpg",
    "cor": "#2FD39A",
-   "nota": "V3 com copy novo pronta (17/12) para revisar · PC do Matheus: ilha/out/ilha-ep01-v3-nivel3.mp4 + ilha-ep01-capa.png · título do episódio ainda a confirmar"
+   "nota": "V4 do Matheus (Drive 20/12) · capa padrão v2 · AGENDADO pela API no @lucas.inmotions: 21/12 às 14h · CONTAR PRO GRUPO × ESCONDER A FOTO",
+   "agenda": "2026-12-21T14:00",
+   "conta": "lucas",
+   "video": "/Volumes/PortableSSD/Animation/novas-drive/ilha/ep01.mp4"
   },
   {
-   "secao": "analise",
+   "secao": "prontos",
    "serie": "ILHA SEM SAÍDA",
    "parte": "P2",
    "titulo": "Todos Juntos de Novo",
-   "estado": "analise",
-   "img": "img/ilha-p2-capa-v4.jpg",
+   "estado": "pronto",
+   "img": "img/ilha-p2-capa-v5.jpg",
    "cor": "#2FD39A",
-   "nota": "V4 com copy novo pronta (17/12) para revisar · PC do Matheus: ilha/out/ilha-ep02-v4-nivel3.mp4 + ilha-ep02-capa.png"
+   "nota": "V5 do Matheus (Drive 20/12) · capa padrão v2 · AGENDADO pela API no @lucas.inmotions: 21/12 às 19h · CONFRONTAR O NONATO × SEGUIR O BARCO",
+   "agenda": "2026-12-21T19:00",
+   "conta": "lucas",
+   "video": "/Volumes/PortableSSD/Animation/novas-drive/ilha/ep02.mp4"
   },
   {
    "secao": "criado",
@@ -2289,7 +2295,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
