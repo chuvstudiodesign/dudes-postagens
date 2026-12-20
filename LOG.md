@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 03:22 · Claude
+REVOADA P1 → capa: Render v1 pronto; fazendo a capa
+
+- REVOADA P1: estado 'renderizando' → 'capa'
+
 ## 2026-12-20 03:13 · Lucas (Claude)
 NÃO DESÇA P2 V2 com ajustes do Lucas (criado)
 
