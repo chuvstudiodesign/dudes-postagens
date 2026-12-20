@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T13:14",
+ "atualizado": "2026-12-20T13:15",
  "itens": [
   {
    "secao": "criado",
@@ -2024,7 +2024,8 @@
    "img": "img/naodesca-p02-capa.jpg",
    "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/roda/out/naodesca-ep02-v2.mp4",
-   "nota": "V2 · ajustes do Lucas: salto sem entrar no corpo azul, lanterna do boné presa na mão e para frente, Vó sem atravessar o carrinho, mão do Tito sem tremer, olhar para trás volta pelo mesmo lado · 97 s · escolha PULAR PRA VÓ × FICAR COM O PAI · DOUBLE CHECK final: quadro a quadro nos trechos pedidos, 0 pendentes (V1 guardada)"
+   "nota": "Agendado 20/12 às 17:00 no @duardo.odu (Play às 16:00) · V2 · ajustes do Lucas: salto sem entrar no corpo azul, lanterna do boné presa na mão e para frente, Vó sem atravessar o carrinho, mão do Tito sem tremer, olhar para trás volta pelo mesmo lado · 97 s · escolha PULAR PRA VÓ × FICAR COM O PAI · DOUBLE CHECK final: quadro a quadro nos trechos pedidos, 0 pendentes (V1 guardada)",
+   "conta": "duardo"
   },
   {
    "secao": "analise",
@@ -2244,7 +2245,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",

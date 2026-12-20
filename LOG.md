@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 13:15 · Lucas (Claude)
+NÃO DESÇA P2 'O Salto' agendado: 20/12 17h no @duardo.odu, Play 16h
+
+- novo: NÃO DESÇA P2 [duardo] em criado
+- saiu: NÃO DESÇA P2 (estava em criado)
+
 ## 2026-12-20 13:14 · Claude
 REVOADA P1 → esperando: v2 com atuação e vozes novas no visualizador; espera o ok do Lucas para o render
 
