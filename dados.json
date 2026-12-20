@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T11:57",
+ "atualizado": "2026-12-20T11:58",
  "itens": [
   {
    "secao": "criado",
@@ -2251,16 +2251,6 @@
  "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
-   "quando": "2026-11-28T19:48",
-   "conta": "duardo",
-   "serie": "PLANTÃO",
-   "parte": "P14",
-   "titulo": "",
-   "status": "publicado",
-   "link": "https://www.instagram.com/reel/DgTXHI_pqoi/",
-   "origem": "instagram"
-  },
-  {
    "quando": "2026-12-01T19:12",
    "conta": "duardo",
    "serie": "OLHO DO FURACÃO",
@@ -2952,8 +2942,8 @@
    "serie": "PLANTÃO",
    "parte": "P8",
    "titulo": "A Barreira",
-   "status": "agendado",
-   "link": null,
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DhLK0yKCpIE/",
    "origem": "agenda",
    "id": "plantao-p08",
    "img": "img/cal-plantao-p08.jpg"
