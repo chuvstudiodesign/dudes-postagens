@@ -2099,15 +2099,17 @@
    "agenda": "2026-12-20T19:00"
   },
   {
-   "secao": "criado",
+   "secao": "prontos",
    "serie": "REVOADA",
    "parte": "P2",
-   "titulo": "",
+   "titulo": "O Ninho",
    "cor": "#2BC845",
-   "img": "img/revoada-p01-capa.jpg",
-   "estado": "esperando",
-   "fazendo": "Final v3 conferido e capa pronta; falta agendar para 21/12",
-   "desde": "2026-12-20T16:51"
+   "img": "img/revoada-p02-capa.jpg",
+   "estado": "pronto",
+   "agenda": "2026-12-21T14:00",
+   "conta": "lucas",
+   "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep02-v3.mp4",
+   "nota": "v3 de 20/12, com os ajustes do Lucas · AGENDADO pela API no @lucas.inmotions: 21/12 às 14h · ENTRAR NA VAN × IR VOANDO"
   },
   {
    "secao": "criado",
@@ -2310,7 +2312,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
