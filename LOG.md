@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 12:46 · Claude
+REVOADA P1 → som: v2: cena nova montada, som e chamado da mãe prontos; conferindo quadros
+
+- REVOADA P1: estado 'vozes' → 'som'
+
 ## 2026-12-20 12:29 · Claude
 REVOADA P1 → vozes: v2 aprovada: gravando vozes e montando a cena nova
 
