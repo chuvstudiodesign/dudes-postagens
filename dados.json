@@ -2245,7 +2245,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
@@ -2968,6 +2968,18 @@
    "origem": "agenda",
    "id": "plantao-p09",
    "img": "img/cal-plantao-p09.jpg"
+  },
+  {
+   "quando": "2026-12-20T19:00",
+   "conta": "duardo",
+   "serie": "NÃO PARA",
+   "parte": "P2",
+   "titulo": "A Boca",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "naopara-p02",
+   "img": "img/cal-naopara-p02.jpg"
   },
   {
    "quando": "2026-12-20T19:00",
