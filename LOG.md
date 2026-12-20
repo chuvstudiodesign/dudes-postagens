@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 14:05 · Lucas (Claude)
+REVOADA P1: vídeo v3 (botões mais altos, seta para a direita)
+
+- REVOADA P1: nota 'V2 FINAL 20/12 (63 s): aprovado pelo Lucas no visualizador; torre nova, som de asa 2, gavião em curva, capa nova. Falta marcar dia e conta.' → 'v3 de 20/12: botões da escolha mais altos e seta para a direita. Sem data marcada.'
+
 ## 2026-12-20 14:03 · Claude
 REVOADA P2 → codigo: Ep02: vozes prontas; montando guindaste, ninho e orla em 3D
 
