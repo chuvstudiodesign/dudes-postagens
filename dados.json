@@ -3107,8 +3107,8 @@
    "serie": "REVOADA",
    "parte": "P1",
    "titulo": "A Linha",
-   "status": "agendado",
-   "link": null,
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DhL69JMJd70/",
    "origem": "agenda",
    "id": "revoada-p01",
    "img": "img/cal-revoada-p01.jpg"
