@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 00:54 · Claude
+NÃO DESÇA P2 → capa: still da capa (pai virando pedra)
+
+- NÃO DESÇA P2: estado 'doublecheck' → 'capa'
+
 ## 2026-12-20 00:51 · Claude
 NÃO DESÇA P2 → doublecheck: DC final no mp4 v1
 
