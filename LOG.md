@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 14:24 · Claude
+ÚLTIMA SESSÃO P2 → codigo: v4: personagens novos, rua nova, final curto
+
+- ÚLTIMA SESSÃO P2: estado 'pronto' → 'codigo'
+
 ## 2026-12-20 14:21 · Lucas (Claude)
 Calendário: clicar no episódio abre a janela com capa, vídeo, dia e conta
 
