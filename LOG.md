@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 15:12 · Lucas (Claude)
+NATAL SOMBRIO P2 'O Túnel' com capa nova, agendado 21/12 14h no @duardo.odu
+
+- novo: NATAL SOMBRIO P2 [duardo] em prontos
+- saiu: NATAL SOMBRIO P2 (estava em analise)
+
 ## 2026-12-20 15:03 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 

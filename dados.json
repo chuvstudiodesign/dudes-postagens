@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T15:03",
+ "atualizado": "2026-12-20T15:12",
  "itens": [
   {
    "secao": "criado",
@@ -26,14 +26,17 @@
    "conta": "lucas"
   },
   {
-   "secao": "analise",
-   "estado": "producao",
+   "secao": "prontos",
+   "estado": "pronto",
    "serie": "NATAL SOMBRIO",
    "parte": "P2",
-   "titulo": "Fase 1 · O Túnel",
+   "titulo": "O Túnel",
    "cor": "#E0303C",
-   "img": "img/natal-p2-capa-v3.jpg",
-   "nota": "V3 \"Fase 1 · O Túnel\" renderizada (19/12, 06:30): Theo na grade, escolha SUBIR × ABRIR E PERDER O PODER · conferência dos quadros sendo retomada depois que o PC reiniciou · PC do Matheus: natalsombrio/out/natalsombrio-ep02-v3-jogo.mp4 + natalsombrio-ep02-v3-capa.png"
+   "img": "img/natalsombrio-p2-capa-v4.jpg",
+   "nota": "V3 do Matheus (Drive 20/12) · capa padrão v2 · AGENDADO pela API no @duardo.odu: 21/12 às 14h · SUBIR COM O THEO × ABRIR A GRADE",
+   "agenda": "2026-12-21T14:00",
+   "conta": "duardo",
+   "video": "/Volumes/PortableSSD/Animation/novas-drive/natal-sombrio/ep02.mp4"
   },
   {
    "secao": "criado",
@@ -2286,7 +2289,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
