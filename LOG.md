@@ -2,6 +2,15 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 14:17 · Lucas (Claude)
+REVOADA P1 hoje 19h e ÚLTIMA SESSÃO P2 hoje 17h, no @lucas.inmotions
+
+- novo: REVOADA P1 [lucas] em prontos
+- saiu: REVOADA P1 (estava em criado)
+- ÚLTIMA SESSÃO P2: agenda '2026-12-20T19:00' → '2026-12-20T17:00'
+- contas REVOADA: ['duardo'] → ['lucas']
+- responsaveis REVOADA: None → Lucas
+
 ## 2026-12-20 14:16 · Lucas (Claude)
 Cada série só na conta dela em todas as etapas; PLANTÃO, RAIZ, AS REGRAS e CABANA no @duardo.odu
 
