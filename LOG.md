@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-19 22:29 · Lucas (Claude)
+NÃO PARA P2 → renderizando: Render final do Ep02 na fila (espera o Mac folgar)
+
+- NÃO PARA P2: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-19 22:19 · Lucas (Claude)
 NÃO PARA P2 → doublecheck: Double check pré-render: varrendo quadros
 
