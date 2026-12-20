@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 13:56 · Lucas (Claude)
+REVOADA P1 'A Linha' V2 final renderizada, capa nova
+
+- REVOADA P1: estado 'esperando' → 'criado'
+- REVOADA P1: nota 'Ep01 v1 pronto (63,6 s): render 1080×1920 + leve 720p, som −14 LUFS, capa. Série nova (teste do método série completa). Não postar sem o ok do Lucas.' → 'V2 FINAL 20/12 (63 s): aprovado pelo Lucas no visualizador; torre nova, som de asa 2, gavião em curva, capa nova. Falta marcar dia e conta.'
+- REVOADA P1: img 'img/revoada-p01-capa.jpg' → 'img/revoada-p01-capa-v2.jpg'
+
 ## 2026-12-20 13:55 · Claude
 REVOADA P2 → vozes: Ep02 'O Ninho': gravando as vozes e fechando os tempos
 

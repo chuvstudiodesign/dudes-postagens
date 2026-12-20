@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T13:55",
+ "atualizado": "2026-12-20T13:56",
  "itens": [
   {
    "secao": "criado",
@@ -2052,12 +2052,10 @@
    "parte": "P1",
    "titulo": "A Linha",
    "cor": "#2BC845",
-   "img": "img/revoada-p01-capa.jpg",
-   "estado": "esperando",
-   "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep01-v1.mp4",
-   "nota": "Ep01 v1 pronto (63,6 s): render 1080×1920 + leve 720p, som −14 LUFS, capa. Série nova (teste do método série completa). Não postar sem o ok do Lucas.",
-   "fazendo": "v2: asas e queda com som novo, gavião escondido e subida refeita no visualizador; espera o Lucas",
-   "desde": "2026-12-20T13:26"
+   "img": "img/revoada-p01-capa-v2.jpg",
+   "estado": "criado",
+   "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep01-v2.mp4",
+   "nota": "V2 FINAL 20/12 (63 s): aprovado pelo Lucas no visualizador; torre nova, som de asa 2, gavião em curva, capa nova. Falta marcar dia e conta."
   },
   {
    "secao": "criado",
@@ -2256,7 +2254,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
