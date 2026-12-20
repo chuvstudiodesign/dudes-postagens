@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 15:02 · Claude
+ÚLTIMA SESSÃO P2 → esperando: v4 pronta: elenco e rua novos, 72,6 s, escolha em 68,1 s
+
+- ÚLTIMA SESSÃO P2: estado 'renderizando' → 'esperando'
+
 ## 2026-12-20 14:55 · Claude
 ÚLTIMA SESSÃO P2 → renderizando: v4 final renderizando (escolha em 68,1 s, total 72,6 s)
 
