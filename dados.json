@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T14:13",
+ "atualizado": "2026-12-20T14:14",
  "itens": [
   {
    "secao": "criado",
@@ -1484,24 +1484,24 @@
    "nota": "v2 entregue 16/12 · 1:56 · final da série (TEMPORADA 2?) · falta você ver"
   },
   {
-   "secao": "analise",
+   "secao": "criado",
    "serie": "ZUMBIDO",
    "parte": "EP08",
    "titulo": "O Rádio",
    "cor": "#E8323C",
-   "img": "img/zumbido-ep08-capa.jpg",
-   "estado": "analise",
+   "img": "img/zumbido-ep08-capa-v2.jpg",
+   "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/zumbido/out/zumbido-ep08-v2.mp4",
    "nota": "v2 refeito 16/12: cópias imitando vocês; esperando ok do CEO"
   },
   {
-   "secao": "analise",
+   "secao": "criado",
    "serie": "ZUMBIDO",
    "parte": "EP09",
    "titulo": "O Sol",
    "cor": "#E8323C",
-   "img": "img/zumbido-ep09-capa.jpg",
-   "estado": "analise",
+   "img": "img/zumbido-ep09-capa-v2.jpg",
+   "estado": "criado",
    "video": "/Volumes/PortableSSD/Animation/zumbido/out/zumbido-ep09-v3.mp4",
    "nota": "v3 FINAL refeito 16/12; esperando ok do CEO"
   },

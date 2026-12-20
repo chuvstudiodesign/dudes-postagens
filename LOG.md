@@ -2,6 +2,14 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 14:14 · Lucas (Claude)
+ZUMBIDO EP08 e EP09: de Em análise para Criando; capas nítidas
+
+- ZUMBIDO EP08: analise → criado
+- ZUMBIDO EP08: img 'img/zumbido-ep08-capa.jpg' → 'img/zumbido-ep08-capa-v2.jpg'
+- ZUMBIDO EP09: analise → criado
+- ZUMBIDO EP09: img 'img/zumbido-ep09-capa.jpg' → 'img/zumbido-ep09-capa-v2.jpg'
+
 ## 2026-12-20 14:13 · Lucas (Claude)
 Séries com 2+ episódios para postar viram uma caixinha (capa do primeiro, faixa, quem posta); capas do DESAPARECIDO P4 e P5
 
