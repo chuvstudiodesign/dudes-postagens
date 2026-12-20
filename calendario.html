@@ -103,7 +103,7 @@ footer{padding:32px 0 48px;color:var(--tx2);font:500 12px Inter}
 </div></header>
 <main class="wrap">
   <h1>Calendário de postagens</h1>
-  <p class="sub">Cinco horários por dia em cada conta: 12h, 14h, 17h, 19h e 21h. Verde = já saiu · amarelo = agendado pela API · lilás = planejado no painel.</p>
+  <p class="sub">Dois posts por dia em cada conta: 14h e 19h. Verde = já saiu · amarelo = agendado pela API · lilás = planejado no painel.</p>
   <button class="mais" id="mais" type="button">Mostrar semanas anteriores</button>
   <div class="cab" aria-hidden="true"><span>Dia</span><span>12h</span><span>14h</span><span>17h</span><span>19h</span><span>21h</span></div>
   <div id="dias"></div>
@@ -117,6 +117,7 @@ footer{padding:32px 0 48px;color:var(--tx2);font:500 12px Inter}
 const CONTAS = {lucas: "@lucas.inmotions", duardo: "@duardo.odu"};
 const LETRA = {lucas: "L", duardo: "D"};
 const SLOTS = [12, 14, 17, 19, 21];
+const VAGAS = [14, 19]; // Lucas 20/12: 2 posts por dia em cada conta
 const DIAS = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
 const chave = s => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toUpperCase().trim();
@@ -168,7 +169,7 @@ function montar() {
       html += `<div class="cel" data-h="${s}h">`;
       for (const c of contas) {
         const meus = lista.filter(e => e.conta === c);
-        if (!meus.length) { if (d >= hoje) html += `<div class="livre"><span class="tag ${c}">${LETRA[c]}</span>livre</div>`; continue; }
+        if (!meus.length) { if (d >= hoje && VAGAS.includes(s)) html += `<div class="livre"><span class="tag ${c}">${LETRA[c]}</span>livre</div>`; continue; }
         for (const e of meus) {
           const h = e.quando.slice(11, 16), fora = h && Number(h.slice(0, 2)) !== s;
           const st = {publicado: "saiu", agendado: "agendado", planejado: "planejado", erro: "erro"}[e.status] || e.status;

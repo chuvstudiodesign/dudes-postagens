@@ -2,6 +2,14 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 14:44 · Lucas (Claude)
+JESUS P13 e P14 saem das 21h e voltam para Criando; 2 posts por dia (14h e 19h)
+
+- novo: JESUS P13 em criado
+- novo: JESUS P14 em criado
+- saiu: JESUS P14 [duardo] (estava em prontos)
+- saiu: JESUS P13 [lucas] (estava em prontos)
+
 ## 2026-12-20 14:41 · Claude
 REVOADA P2 → esperando: Ep02 no visualizador com voz; render só quando o Lucas liberar
 
