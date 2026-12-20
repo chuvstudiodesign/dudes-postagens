@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-19T22:29",
+ "atualizado": "2026-12-19T22:34",
  "itens": [
   {
    "secao": "criado",
@@ -2038,10 +2038,18 @@
    "parte": "P2",
    "titulo": "A Boca",
    "cor": "#FF7A1A",
-   "img": "img/naopara-p1-capa-v2.jpg",
-   "estado": "renderizando",
-   "fazendo": "Render final do Ep02 na fila (espera o Mac folgar)",
-   "desde": "2026-12-19T22:29"
+   "img": "img/naopara-p2-capa.jpg",
+   "estado": "criado",
+   "conta": "lucas",
+   "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep02-v1.mp4",
+   "nota": "Ep02 pronto, aguardando o ok do dono (não agendado). Continua de PULAR NA KOMBI; escolha PULAR NA PONTE × PUXAR O SEU JUVENAL. Leve: out/naopara-ep02-v1-leve.mp4",
+   "eps": [
+    {
+     "parte": "P2",
+     "titulo": "A Boca",
+     "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep02-v1.mp4"
+    }
+   ]
   }
  ],
  "responsaveis": {
@@ -2210,7 +2218,8 @@
    "duardo"
   ],
   "NÃO PARA": [
-   "duardo"
+   "duardo",
+   "lucas"
   ],
   "A CADEIRA": [
    "lucas"

@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-19 22:34 · Lucas (Claude)
+NÃO PARA P2 "A Boca" pronto (56 s, capa e vídeo), conta lucas, aguardando ok — não agendado
+
+- novo: NÃO PARA P2 [lucas] em criado
+- saiu: NÃO PARA P2 (estava em criado)
+- contas NÃO PARA: ['duardo'] → ['duardo', 'lucas']
+
 ## 2026-12-19 22:29 · Lucas (Claude)
 NÃO PARA P2 → renderizando: Render final do Ep02 na fila (espera o Mac folgar)
 
