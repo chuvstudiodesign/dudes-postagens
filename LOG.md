@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 14:55 · Claude
+ÚLTIMA SESSÃO P2 → renderizando: v4 final renderizando (escolha em 68,1 s, total 72,6 s)
+
+- ÚLTIMA SESSÃO P2: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-20 14:47 · Claude
 ÚLTIMA SESSÃO P2 → doublecheck: v4: rua e personagens novos já na cena; ajustando poses e conferindo quadros
 
