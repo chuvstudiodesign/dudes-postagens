@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 01:16 · Lucas (Claude)
+NÃO PARA P2 v2: ajustes do Lucas (pulo da Neide, queda do Seu Juvenal na batida, Mel e Neide de frente para ele) → em análise
+
+- NÃO PARA P2 [lucas]: criado → analise
+- NÃO PARA P2 [lucas]: nota 'Ep02 pronto, aguardando o ok do dono (não agendado). Continua de PULAR NA KOMBI; escolha PULAR NA PONTE × PUXAR O SEU JUVENAL. Leve: out/naopara-ep02-v1-leve.mp4' → 'V2 (20/12) com os ajustes do Lucas: na batida a Neide pula de verdade (corpo e olhar para a ponte) e o Seu Juvenal, já na beira, cai no tranco; 45–50 s a Mel de frente para ele dá a mão ESQUERDA e ele a DIREITA; a Neide vira para ele. Aguardando o ok do dono (não agendado). Leve: out/naopara-ep02-v2-leve.mp4 · v1 guardado: out/naopara-ep02-v1.mp4'
+
 ## 2026-12-20 01:07 · Claude
 REVOADA P1 → vozes: vozes do Ep01 no Gemini (Caju, Zica, Gume, Lina, chamado)
 

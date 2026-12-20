@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T01:07",
+ "atualizado": "2026-12-20T01:16",
  "itens": [
   {
    "secao": "criado",
@@ -2033,21 +2033,21 @@
    "nota": "V1 · continua da escolha A (pular com o pai) · 97 s · escolha PULAR PRA VÓ × FICAR COM O PAI · DOUBLE CHECK final: 120 quadros, 0 pendentes"
   },
   {
-   "secao": "criado",
+   "secao": "analise",
    "serie": "NÃO PARA",
    "parte": "P2",
    "titulo": "A Boca",
    "cor": "#FF7A1A",
    "img": "img/naopara-p2-capa.jpg",
-   "estado": "criado",
+   "estado": "analise",
    "conta": "lucas",
-   "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep02-v1.mp4",
-   "nota": "Ep02 pronto, aguardando o ok do dono (não agendado). Continua de PULAR NA KOMBI; escolha PULAR NA PONTE × PUXAR O SEU JUVENAL. Leve: out/naopara-ep02-v1-leve.mp4",
+   "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep02-v2.mp4",
+   "nota": "V2 (20/12) com os ajustes do Lucas: na batida a Neide pula de verdade (corpo e olhar para a ponte) e o Seu Juvenal, já na beira, cai no tranco; 45–50 s a Mel de frente para ele dá a mão ESQUERDA e ele a DIREITA; a Neide vira para ele. Aguardando o ok do dono (não agendado). Leve: out/naopara-ep02-v2-leve.mp4 · v1 guardado: out/naopara-ep02-v1.mp4",
    "eps": [
     {
      "parte": "P2",
      "titulo": "A Boca",
-     "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep02-v1.mp4"
+     "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep02-v2.mp4"
     }
    ]
   },
@@ -2248,7 +2248,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-28T19:48",
