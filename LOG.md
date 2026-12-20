@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 18:12 · Claude
+PÉ D'ÁGUA P1 → codigo: cenário: casarão pronto (salão, hall, galeria, jardim) · CasaPA com 38 ângulos
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-20 18:06 · Claude
 A RAJADA P1 → codigo: montando o set e a cena do Ep01
 
