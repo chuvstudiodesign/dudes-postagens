@@ -12,8 +12,41 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T18:26",
+ "atualizado": "2026-12-20T18:27",
  "itens": [
+  {
+   "secao": "criado",
+   "serie": "FLORESTA",
+   "parte": "P2",
+   "titulo": "1999",
+   "estado": "analise",
+   "cor": "#FFA31A",
+   "nota": "Pronto (19/12) para revisar · túnel, parede TOMÁS · 1999, a clareira de 1999 · escolha SE ENTREGAR × FUGIR E ACHAR O TOMÁS · PC do Matheus: passos-ep02/out/floresta-ep02-1999-instagram.mp4 · capa pronta",
+   "img": "img/floresta-p2-capa.jpg",
+   "conta": "lucas"
+  },
+  {
+   "secao": "criado",
+   "serie": "BLACKOUT",
+   "parte": "P3",
+   "titulo": "Debaixo da Terra",
+   "estado": "analise",
+   "cor": "#6096FF",
+   "nota": "V2 pronta (20/12, plano único, sem cortes) para revisar · metrô, a Laura, a casa da senhora · PC do Matheus: luzes/out/ep03-luzes-v2.mp4 · FALTA CAPA",
+   "img": "",
+   "conta": "duardo"
+  },
+  {
+   "secao": "criado",
+   "serie": "NATAL SOMBRIO",
+   "parte": "P3",
+   "titulo": "O Jogo Dele",
+   "estado": "analise",
+   "cor": "#E0303C",
+   "nota": "Fase 2 · pronto (20/12, Nível 3) para revisar · loja de brinquedos, globo de neve · escolha QUEBRAR × PROCURAR A CHAVE · PC do Matheus: natalsombrio/out/natalsombrio-ep03-nivel3.mp4 · capa pronta",
+   "img": "img/natalsombrio-p3-capa.jpg",
+   "conta": "duardo"
+  },
   {
    "secao": "criado",
    "serie": "ESTAGIÁRIO",
@@ -129,9 +162,9 @@
    "titulo": "Sala 4",
    "estado": "analise",
    "cor": "#6ED6F0",
-   "nota": "Ep03 \"Sala 4\" pronto (17/12) para revisar · escolha RAMPA × GRUPO · PC do Matheus: ultimanoite/out/ultimanoite-ep03-instagram.mp4 + ultimanoite-ep03-capa.png",
+   "nota": "V2 pronta (20/12) para revisar · escolha RAMPA × GRUPO · PC do Matheus: ultimanoite/out/ultimanoite-ep03-instagram.mp4 · capa v2",
    "conta": "duardo",
-   "img": "img/ultimanoite-p3-capa.jpg"
+   "img": "img/ultimanoite-p3-capa-v2.jpg"
   },
   {
    "secao": "postadas",
@@ -183,7 +216,7 @@
    "estado": "analise",
    "cor": "#3FB8B0",
    "conta": "duardo",
-   "nota": "Pronto (19/12, ~2 min) para revisar · escolha A PUXAR O DÁRIO × B SOLTAR A CORDA · capa ainda não feita · PC do Matheus: furacao/out/furacao-ep04.mp4"
+   "nota": "Pronto (19/12, ~2 min) para revisar · escolha A PUXAR O DÁRIO × B SOLTAR A CORDA · PC do Matheus: furacao/out/furacao-ep04.mp4 · FALTA CAPA"
   },
   {
    "secao": "postadas",
@@ -299,20 +332,21 @@
    "parte": "P4",
    "titulo": "Vidigal",
    "estado": "analise",
-   "img": "img/rocinha-p4-capa-v2.jpg",
+   "img": "img/rocinha-p4-capa-v31.jpg",
    "cor": "#FF6B2C",
    "conta": "duardo",
-   "nota": "V2 pronta (17/12, 99 s) para revisar · sem pipa; Pedrinho vivo na casinha azul · escolha ENTRAR NA CASA × FUGIR COM O PEZINHO · PC do Matheus: rocinha/out/rocinha-ep04-vidigal-v2-INSTAGRAM.mp4 + rocinha-ep04-vidigal-v2-capa.jpg"
+   "nota": "V3.1 pronta (20/12, 17:08) para revisar · orla/praia do Ep03 · escolha DESCER ATRÁS DO PEZINHO × FICAR COM A VÓ · PC do Matheus: rocinha/out/rocinha-ep04-vidigal-v3.1-INSTAGRAM.mp4 · capa v3.1"
   },
   {
    "secao": "analise",
    "serie": "CERCADOS PELO FOGO",
    "parte": "P2",
    "titulo": "Só Cabem Seis",
-   "estado": "producao",
-   "img": "img/cercados-p2-capa-v2.jpg",
+   "estado": "analise",
+   "img": "img/cercados-p2-capa-v3.jpg",
    "cor": "#FF4B1F",
-   "nota": "V3 em produção (19/12): ambiente, céu, árvores, lago, ônibus (rodas, interior, bancos, porta) e história revistos · V2: cercados-ep02/out/cercados-ep02-v2.mp4"
+   "nota": "V3 pronta (19/12) para revisar · ambiente novo (céu, árvores, lago, ônibus) · escolha SÓ SEIS NO BARCO × TODOS NA ÁGUA · PC do Matheus: cercados-ep02/out/cercados-ep02-v3.mp4 · capa v3",
+   "conta": "duardo"
   },
   {
    "secao": "prontos",
@@ -2323,7 +2357,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Matheus (Claude)",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",

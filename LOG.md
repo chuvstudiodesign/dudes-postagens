@@ -2,6 +2,20 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 18:27 · Matheus (Claude)
+Varredura 20/12: Rocinha P4 V3.1, Cercados P2 V3, Última Noite P3 V2 e Furacão P4 para revisar; novos: Natal P3, Blackout P3, Floresta P2
+
+- novo: FLORESTA P2 [lucas] em criado
+- novo: BLACKOUT P3 [duardo] em criado
+- novo: NATAL SOMBRIO P3 [duardo] em criado
+- novo: CERCADOS PELO FOGO P2 [duardo] em analise
+- saiu: CERCADOS PELO FOGO P2 (estava em analise)
+- A ÚLTIMA NOITE QUENTE P3 [duardo]: nota 'Ep03 "Sala 4" pronto (17/12) para revisar · escolha RAMPA × GRUPO · PC do Matheus: ultimanoite/out/ultimanoite-ep03-instagram.mp4 + ultimanoite-ep03-capa.png' → 'V2 pronta (20/12) para revisar · escolha RAMPA × GRUPO · PC do Matheus: ultimanoite/out/ultimanoite-ep03-instagram.mp4 · capa v2'
+- A ÚLTIMA NOITE QUENTE P3 [duardo]: img 'img/ultimanoite-p3-capa.jpg' → 'img/ultimanoite-p3-capa-v2.jpg'
+- OLHO DO FURACÃO P4 [duardo]: nota 'Pronto (19/12, ~2 min) para revisar · escolha A PUXAR O DÁRIO × B SOLTAR A CORDA · capa ainda não feita · PC do Matheus: furacao/out/furacao-ep04.mp4' → 'Pronto (19/12, ~2 min) para revisar · escolha A PUXAR O DÁRIO × B SOLTAR A CORDA · PC do Matheus: furacao/out/furacao-ep04.mp4 · FALTA CAPA'
+- ROCINHA P4 [duardo]: nota 'V2 pronta (17/12, 99 s) para revisar · sem pipa; Pedrinho vivo na casinha azul · escolha ENTRAR NA CASA × FUGIR COM O PEZINHO · PC do Matheus: rocinha/out/rocinha-ep04-vidigal-v2-INSTAGRAM.mp4 + rocinha-ep04-vidigal-v2-capa.jpg' → 'V3.1 pronta (20/12, 17:08) para revisar · orla/praia do Ep03 · escolha DESCER ATRÁS DO PEZINHO × FICAR COM A VÓ · PC do Matheus: rocinha/out/rocinha-ep04-vidigal-v3.1-INSTAGRAM.mp4 · capa v3.1'
+- ROCINHA P4 [duardo]: img 'img/rocinha-p4-capa-v2.jpg' → 'img/rocinha-p4-capa-v31.jpg'
+
 ## 2026-12-20 18:26 · Claude
 PÉ D'ÁGUA P1 → codigo: visualizador com voz no ar: http://127.0.0.1:5471/ep01.html (refinando movimento)
 
