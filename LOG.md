@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 14:27 · Claude
+REVOADA P2 → doublecheck: Ep02: inspecionando o rascunho inteiro, com som
+
+- REVOADA P2: estado 'som' → 'doublecheck'
+
 ## 2026-12-20 14:24 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
