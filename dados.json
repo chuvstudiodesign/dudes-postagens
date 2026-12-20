@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T11:58",
+ "atualizado": "2026-12-20T12:03",
  "itens": [
   {
    "secao": "criado",
@@ -1622,16 +1622,38 @@
   },
   {
    "secao": "postadas",
-   "serie": "JESUS",
-   "parte": "P8",
-   "titulo": "A TRILHA",
-   "cor": "#EE1844",
-   "img": "img/jesus-p08-a-trilha-semparte.jpg",
+   "serie": "A GINCANA",
+   "parte": "P1",
+   "titulo": "A GINCANA",
+   "cor": "#FF5C14",
+   "img": "img/gincana-p01-capa.jpg",
    "estado": "postado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-09/out/jesus-p08-a-trilha.mp4",
+   "video": "/Volumes/PortableSSD/Animation/gincana/out/gincana-ep01-v2.mp4",
    "conta": "duardo",
-   "nota": "No Instagram 19/12 14:02 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhI0Uh5tWWF/)",
-   "postado": "2026-12-19",
+   "nota": "No Instagram 18/12 21:05 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhG_0bwsF2c/)",
+   "postado": "2026-12-18",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "A Gincana",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/gincana/out/gincana-ep01-v2.mp4"
+    }
+   ]
+  },
+  {
+   "secao": "postadas",
+   "serie": "JESUS",
+   "parte": "P10",
+   "titulo": "A MARGARIDA",
+   "cor": "#EE1844",
+   "img": "img/jesus-p10-a-margarida.jpg",
+   "estado": "postado",
+   "video": "/Volumes/PortableSSD/Animation/excecao/video-11/out/jesus-p10-a-margarida.mp4",
+   "nota": "No Instagram 20/12 12:03 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhLLgkPAWKk/)",
+   "conta": "duardo",
+   "postado": "2026-12-20",
    "eps": [
     {
      "parte": "P1",
@@ -1663,6 +1685,13 @@
      "video": "/Volumes/PortableSSD/Animation/excecao/video-09/out/jesus-p08-a-trilha.mp4"
     },
     {
+     "parte": "P10",
+     "titulo": "A Margarida",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/excecao/video-11/out/jesus-p10-a-margarida.mp4"
+    },
+    {
      "parte": "P11",
      "titulo": "Fornada Nova",
      "insta": true,
@@ -1670,41 +1699,6 @@
      "video": "/Volumes/PortableSSD/Animation/excecao/video-12/out/jesus-p11-fornada-nova.mp4"
     }
    ]
-  },
-  {
-   "secao": "postadas",
-   "serie": "A GINCANA",
-   "parte": "P1",
-   "titulo": "A GINCANA",
-   "cor": "#FF5C14",
-   "img": "img/gincana-p01-capa.jpg",
-   "estado": "postado",
-   "video": "/Volumes/PortableSSD/Animation/gincana/out/gincana-ep01-v2.mp4",
-   "conta": "duardo",
-   "nota": "No Instagram 18/12 21:05 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhG_0bwsF2c/)",
-   "postado": "2026-12-18",
-   "eps": [
-    {
-     "parte": "P1",
-     "titulo": "A Gincana",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/gincana/out/gincana-ep01-v2.mp4"
-    }
-   ]
-  },
-  {
-   "secao": "prontos",
-   "serie": "JESUS",
-   "parte": "P10",
-   "titulo": "A MARGARIDA",
-   "cor": "#EE1844",
-   "img": "img/jesus-p10-a-margarida.jpg",
-   "estado": "pronto",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-11/out/jesus-p10-a-margarida.mp4",
-   "nota": "AGENDADO pela API no @duardo.odu 20/12 12h (Play 1 h antes)",
-   "conta": "duardo",
-   "agenda": "2026-12-20T12:00"
   },
   {
    "secao": "postadas",
