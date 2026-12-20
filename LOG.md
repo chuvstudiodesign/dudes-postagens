@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 18:56 · Claude
+PÉ D'ÁGUA P1 → renderizando: pa01-v1 (1080×1920 + 720p leve)
+
+- PÉ D'ÁGUA P1: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-20 18:46 · Claude
 PÉ D'ÁGUA P1 → doublecheck: View 3D no ar (5471/view3d-ep01.html); visuais nos tempos do som; folha 0,5 s conferida
 
