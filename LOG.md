@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 13:15 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-20 13:15 · Lucas (Claude)
 NÃO DESÇA P2 'O Salto' agendado: 20/12 17h no @duardo.odu, Play 16h
 

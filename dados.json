@@ -2245,7 +2245,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
@@ -2944,6 +2944,18 @@
    "origem": "agenda",
    "id": "plantao-p08",
    "img": "img/cal-plantao-p08.jpg"
+  },
+  {
+   "quando": "2026-12-20T17:00",
+   "conta": "duardo",
+   "serie": "NÃO DESÇA",
+   "parte": "P2",
+   "titulo": "O Salto",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "naodesca-p02",
+   "img": "img/cal-naodesca-p02.jpg"
   },
   {
    "quando": "2026-12-20T17:00",
