@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T00:25",
+ "atualizado": "2026-12-20T00:51",
  "itens": [
   {
    "secao": "criado",
@@ -2028,9 +2028,9 @@
    "titulo": "O Salto",
    "cor": "#EE1844",
    "img": "img/naodesca-p01-capa.jpg",
-   "estado": "renderizando",
-   "fazendo": "retomando render do P2 (v1 parou com disco cheio)",
-   "desde": "2026-12-20T00:25"
+   "estado": "doublecheck",
+   "fazendo": "DC final no mp4 v1",
+   "desde": "2026-12-20T00:51"
   },
   {
    "secao": "criado",

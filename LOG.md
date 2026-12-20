@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 00:51 · Claude
+NÃO DESÇA P2 → doublecheck: DC final no mp4 v1
+
+- NÃO DESÇA P2: estado 'renderizando' → 'doublecheck'
+
 ## 2026-12-20 00:25 · Claude
 NÃO DESÇA P2 → renderizando: retomando render do P2 (v1 parou com disco cheio)
 
