@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 17:22 · Claude
+REVOADA P3 → renderizando: Ep03: rascunho leve com som (não é o render final)
+
+- REVOADA P3: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-20 17:20 · Claude
 REVOADA P3 → doublecheck: Ep03: som pronto (−14 LUFS), montando visualizador com voz
 
