@@ -3,6 +3,12 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-20 19:06 · Claude
+PÉ D'ÁGUA P1 → criado: Ep01 'O Janelão' pronto com capa (casarao/final/capa-ep01.png)
+
+- PÉ D'ÁGUA P1: estado 'capa' → 'criado'
+- PÉ D'ÁGUA P1: nota '' → 'Ep01 'O Janelão' pronto com capa (casarao/final/capa-ep01.png)'
+
+## 2026-12-20 19:06 · Claude
 PÉ D'ÁGUA P1 → capa: capa pronta
 
 - PÉ D'ÁGUA P1: estado 'esperando' → 'capa'

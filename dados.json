@@ -2147,10 +2147,9 @@
    "titulo": "O JANELÃO",
    "cor": "#C6B4FF",
    "img": "img/pedagua-ep01-capa.jpg",
-   "estado": "capa",
-   "fazendo": "capa pronta",
-   "desde": "2026-12-20T19:06",
-   "video": "/Volumes/PortableSSD/Animation/casarao/out/pa01-v1.mp4"
+   "estado": "criado",
+   "video": "/Volumes/PortableSSD/Animation/casarao/out/pa01-v1.mp4",
+   "nota": "Ep01 'O Janelão' pronto com capa (casarao/final/capa-ep01.png)"
   },
   {
    "secao": "criado",
