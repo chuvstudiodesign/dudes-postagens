@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 14:41 · Claude
+REVOADA P2 → esperando: Ep02 no visualizador com voz; render só quando o Lucas liberar
+
+- REVOADA P2: estado 'capa' → 'esperando'
+
 ## 2026-12-20 14:39 · Claude
 REVOADA P2 → capa: Ep02: capa pronta, conferindo o visualizador
 
