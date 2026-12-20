@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 19:00 · Claude
+PÉ D'ÁGUA P1 → esperando: pa01-v1 pronto (out/pa01-v1.mp4 + 720p); DOUBLE CHECK do vídeo feito
+
+- PÉ D'ÁGUA P1: estado 'renderizando' → 'esperando'
+
 ## 2026-12-20 18:58 · Claude
 A RAJADA P1 → doublecheck: Ep01: correções do gancho, canal, comporta e telhados; stills v2
 
