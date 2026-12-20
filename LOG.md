@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 18:58 · Claude
+A RAJADA P1 → doublecheck: Ep01: correções do gancho, canal, comporta e telhados; stills v2
+
+- A RAJADA P1: estado 'som' → 'doublecheck'
+
 ## 2026-12-20 18:58 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 

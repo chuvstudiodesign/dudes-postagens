@@ -2171,9 +2171,9 @@
    "titulo": "A Rajada",
    "cor": "#EE1844",
    "img": "",
-   "estado": "som",
-   "fazendo": "vozes dos 3 eps prontas e conferidas; banco de efeitos reais do Ep01 pronto (41 sons); mix espera a cena",
-   "desde": "2026-12-20T18:39"
+   "estado": "doublecheck",
+   "fazendo": "Ep01: correções do gancho, canal, comporta e telhados; stills v2",
+   "desde": "2026-12-20T18:58"
   }
  ],
  "responsaveis": {
@@ -2365,7 +2365,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
