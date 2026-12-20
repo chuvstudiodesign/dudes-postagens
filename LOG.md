@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 14:21 · Lucas (Claude)
+Calendário: clicar no episódio abre a janela com capa, vídeo, dia e conta
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-20 14:18 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
