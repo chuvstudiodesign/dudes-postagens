@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T15:02",
+ "atualizado": "2026-12-20T15:03",
  "itens": [
   {
    "secao": "criado",
@@ -1535,12 +1535,11 @@
    "titulo": "O Desabamento",
    "cor": "#D9483B",
    "img": "img/ultima-p2-capa.jpg",
-   "estado": "esperando",
-   "video": "/Volumes/PortableSSD/Animation/cinema/out/ultima-sessao-ep02-o-desabamento-v3.mp4",
-   "nota": "v3 \"O Desabamento\" pronta 16/12 · ENTRAR NA PORTA × SUBIR A ESCADA · falta você ver",
+   "estado": "pronto",
+   "video": "/Volumes/PortableSSD/Animation/cinema/out/ultima-sessao-ep02-o-desabamento-v4.mp4",
+   "nota": "v4 · personagens e rua novos, final mais curto · AGENDADO pela API no @lucas.inmotions: 20/12 às 17h",
    "agenda": "2026-12-20T17:00",
-   "fazendo": "v4 pronta: elenco e rua novos, 72,6 s, escolha em 68,1 s",
-   "desde": "2026-12-20T15:02"
+   "conta": "lucas"
   },
   {
    "secao": "postadas",
@@ -2287,7 +2286,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
