@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T12:03",
+ "atualizado": "2026-12-20T12:29",
  "itens": [
   {
    "secao": "criado",
@@ -2052,9 +2052,11 @@
    "titulo": "A Linha",
    "cor": "#2BC845",
    "img": "img/revoada-p01-capa.jpg",
-   "estado": "criado",
+   "estado": "vozes",
    "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep01-v1.mp4",
-   "nota": "Ep01 v1 pronto (63,6 s): render 1080×1920 + leve 720p, som −14 LUFS, capa. Série nova (teste do método série completa). Não postar sem o ok do Lucas."
+   "nota": "Ep01 v1 pronto (63,6 s): render 1080×1920 + leve 720p, som −14 LUFS, capa. Série nova (teste do método série completa). Não postar sem o ok do Lucas.",
+   "fazendo": "v2 aprovada: gravando vozes e montando a cena nova",
+   "desde": "2026-12-20T12:29"
   }
  ],
  "responsaveis": {
@@ -2242,7 +2244,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",

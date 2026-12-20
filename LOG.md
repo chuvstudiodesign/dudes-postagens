@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 12:29 · Claude
+REVOADA P1 → vozes: v2 aprovada: gravando vozes e montando a cena nova
+
+- REVOADA P1: estado 'criado' → 'vozes'
+
 ## 2026-12-20 12:03 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
