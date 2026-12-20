@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 03:23 · Claude (REVOADA)
+REVOADA P1 criado com capa
+
+- REVOADA P1: nota 'Ep01 v1 pronto: render, som −14 LUFS, capa' → 'Ep01 v1 pronto (63,6 s): render 1080×1920 + leve 720p, som −14 LUFS, capa. Série nova (teste do método série completa). Não postar sem o ok do Lucas.'
+- REVOADA P1: img '' → 'img/revoada-p01-capa.jpg'
+
 ## 2026-12-20 03:23 · Claude
 REVOADA P1 → criado: Ep01 v1 pronto: render, som −14 LUFS, capa
 
