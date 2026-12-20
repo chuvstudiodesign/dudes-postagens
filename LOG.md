@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 13:26 · Claude
+REVOADA P1 → esperando: v2: asas e queda com som novo, gavião escondido e subida refeita no visualizador; espera o Lucas
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-20 13:17 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
