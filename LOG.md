@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 01:51 · Claude
+REVOADA P1 → esperando: DOUBLE CHECK feito (15 bugs corrigidos); som pronto (−14 LUFS); esperando MUNDO e ELENCO para o render final
+
+- REVOADA P1: estado 'doublecheck' → 'esperando'
+
 ## 2026-12-20 01:36 · Claude
 REVOADA P1 → doublecheck: DOUBLE CHECK do rascunho inteiro (127 quadros)
 
