@@ -2289,7 +2289,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
@@ -3036,6 +3036,30 @@
    "origem": "agenda",
    "id": "revoada-p01",
    "img": "img/cal-revoada-p01.jpg"
+  },
+  {
+   "quando": "2026-12-20T21:00",
+   "conta": "duardo",
+   "serie": "JESUS",
+   "parte": "P14",
+   "titulo": "O Farol",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "jesus-p14",
+   "img": "img/cal-jesus-p14.jpg"
+  },
+  {
+   "quando": "2026-12-20T21:00",
+   "conta": "lucas",
+   "serie": "JESUS",
+   "parte": "P13",
+   "titulo": "O Ipê",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "jesus-p13",
+   "img": "img/cal-jesus-p13.jpg"
   }
  ]
 }
