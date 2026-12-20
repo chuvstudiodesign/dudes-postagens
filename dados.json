@@ -2105,8 +2105,8 @@
    "titulo": "",
    "cor": "#2BC845",
    "img": "img/revoada-p01-capa.jpg",
-   "estado": "doublecheck",
-   "fazendo": "Conferindo o arquivo final do Ep02 v3",
+   "estado": "esperando",
+   "fazendo": "Final v3 conferido e capa pronta; falta agendar para 21/12",
    "desde": "2026-12-20T16:51"
   }
  ],

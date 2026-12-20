@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-20 16:51 · Claude
+REVOADA P2 → esperando: Final v3 conferido e capa pronta; falta agendar para 21/12
+
+- REVOADA P2: estado 'doublecheck' → 'esperando'
+
+## 2026-12-20 16:51 · Claude
 REVOADA P2 → doublecheck: Conferindo o arquivo final do Ep02 v3
 
 - REVOADA P2: estado 'renderizando' → 'doublecheck'
