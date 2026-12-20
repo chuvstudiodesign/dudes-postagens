@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-20 17:35 · Claude
+PÉ D'ÁGUA P1 → codigo: cenário: casarão em construção
+
+- PÉ D'ÁGUA P1: estado 'vozes' → 'codigo'
+
+## 2026-12-20 17:35 · Claude
 PÉ D'ÁGUA P1 → vozes: gerando vozes do Ep01
 
 - PÉ D'ÁGUA P1: estado 'codigo' → 'vozes'
