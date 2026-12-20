@@ -2,6 +2,14 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 14:18 · Lucas (Claude)
+JESUS hoje 21h: P13 no @lucas.inmotions e P14 no @duardo.odu
+
+- novo: JESUS P14 [duardo] em prontos
+- novo: JESUS P13 [lucas] em prontos
+- saiu: JESUS P14 (estava em criado)
+- saiu: JESUS P13 (estava em criado)
+
 ## 2026-12-20 14:18 · Claude
 REVOADA P2 → som: Ep02: cena 3D pronta em rascunho, montando o som
 

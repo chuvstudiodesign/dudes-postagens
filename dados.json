@@ -1819,26 +1819,30 @@
    ]
   },
   {
-   "secao": "criado",
+   "secao": "prontos",
    "serie": "JESUS",
    "parte": "P14",
    "titulo": "O FAROL",
    "cor": "#EE1844",
    "img": "img/jesus-p14-o-farol.jpg",
-   "estado": "criado",
+   "estado": "pronto",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-15/out/jesus-p14-o-farol.mp4",
-   "nota": "Pronto: mp4, leve e capa"
+   "nota": "Pronto: mp4, leve e capa",
+   "conta": "duardo",
+   "agenda": "2026-12-20T21:00"
   },
   {
-   "secao": "criado",
+   "secao": "prontos",
    "serie": "JESUS",
    "parte": "P13",
    "titulo": "O IPÊ",
    "cor": "#EE1844",
    "img": "img/jesus-p13-o-ipe.jpg",
-   "estado": "criado",
+   "estado": "pronto",
    "video": "/Volumes/PortableSSD/Animation/excecao/video-14/out/jesus-p13-o-ipe.mp4",
-   "nota": "Pronto: mp4, leve e capa"
+   "nota": "Pronto: mp4, leve e capa",
+   "conta": "lucas",
+   "agenda": "2026-12-20T21:00"
   },
   {
    "secao": "criado",
@@ -2285,7 +2289,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
