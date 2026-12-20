@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 19:03 · Claude
+A RAJADA P1 → som: mix completo do Ep01: efeitos reais 360° nos tempos da cena
+
+- A RAJADA P1: estado 'doublecheck' → 'som'
+
 ## 2026-12-20 19:00 · Claude
 PÉ D'ÁGUA P1 → esperando: pa01-v1 pronto (out/pa01-v1.mp4 + 720p); DOUBLE CHECK do vídeo feito
 
