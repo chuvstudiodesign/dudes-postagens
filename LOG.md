@@ -2,6 +2,17 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 17:00 · Agendador do Mac
+ÚLTIMA SESSÃO P2 postado no @lucas.inmotions (agendador)
+
+- saiu: ÚLTIMA SESSÃO P1 (estava em postadas)
+- ÚLTIMA SESSÃO P2 [lucas]: prontos → postadas
+- ÚLTIMA SESSÃO P2 [lucas]: agenda '2026-12-20T17:00' → ''
+- ÚLTIMA SESSÃO P2 [lucas]: postado '' → '2026-12-20'
+- ÚLTIMA SESSÃO P2 [lucas]: nota 'v4 · personagens e rua novos, final mais curto · AGENDADO pela API no @lucas.inmotions: 20/12 às 17h' → 'No Instagram 20/12 17:00 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhLtfvQzgxk/)'
+- ÚLTIMA SESSÃO P2 [lucas]: episódio P1 entrou na lista
+- ÚLTIMA SESSÃO P2 [lucas]: episódio P2 entrou na lista
+
 ## 2026-12-20 16:52 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 

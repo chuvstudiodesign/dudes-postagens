@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T16:52",
+ "atualizado": "2026-12-20T17:00",
  "itens": [
   {
    "secao": "criado",
@@ -794,27 +794,6 @@
   },
   {
    "secao": "postadas",
-   "serie": "ÚLTIMA SESSÃO",
-   "parte": "P1",
-   "titulo": "As Portas do Belvedere",
-   "estado": "postado",
-   "nota": "v6: porta e aceno corrigidos · no DUDE’S Play 02/12",
-   "img": "img/ultima-capa.jpg",
-   "cor": "#D9483B",
-   "video": "/Volumes/PortableSSD/Animation/cinema/out/ultima-sessao-ep01-as-portas-v6.mp4",
-   "eps": [
-    {
-     "parte": "P1",
-     "titulo": "As Portas do Belvedere",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/cinema/out/ultima-sessao-ep01-as-portas-v6-leve.mp4"
-    }
-   ],
-   "postado": "2026-12-02"
-  },
-  {
-   "secao": "postadas",
    "serie": "PLANTÃO",
    "parte": "P14",
    "titulo": "O Voo",
@@ -1542,17 +1521,33 @@
    "nota": "v3 FINAL refeito 16/12; esperando ok do CEO"
   },
   {
-   "secao": "prontos",
+   "secao": "postadas",
    "serie": "ÚLTIMA SESSÃO",
    "parte": "P2",
    "titulo": "O Desabamento",
    "cor": "#D9483B",
    "img": "img/ultima-p2-capa.jpg",
-   "estado": "pronto",
+   "estado": "postado",
    "video": "/Volumes/PortableSSD/Animation/cinema/out/ultima-sessao-ep02-o-desabamento-v4.mp4",
-   "nota": "v4 · personagens e rua novos, final mais curto · AGENDADO pela API no @lucas.inmotions: 20/12 às 17h",
-   "agenda": "2026-12-20T17:00",
-   "conta": "lucas"
+   "nota": "No Instagram 20/12 17:00 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhLtfvQzgxk/)",
+   "conta": "lucas",
+   "postado": "2026-12-20",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "As Portas do Belvedere",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/cinema/out/ultima-sessao-ep01-as-portas-v6-leve.mp4"
+    },
+    {
+     "parte": "P2",
+     "titulo": "O Desabamento",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/cinema/out/ultima-sessao-ep02-o-desabamento-v4.mp4"
+    }
+   ]
   },
   {
    "secao": "postadas",
