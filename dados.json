@@ -2285,7 +2285,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
@@ -2998,6 +2998,18 @@
    "img": "img/cal-naodesca-p02.jpg"
   },
   {
+   "quando": "2026-12-20T17:00",
+   "conta": "lucas",
+   "serie": "ÚLTIMA SESSÃO",
+   "parte": "P2",
+   "titulo": "O Desabamento",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "ultima-p02",
+   "img": "img/cal-ultima-p02.jpg"
+  },
+  {
    "quando": "2026-12-20T19:00",
    "conta": "duardo",
    "serie": "NÃO PARA",
@@ -3012,14 +3024,14 @@
   {
    "quando": "2026-12-20T19:00",
    "conta": "lucas",
-   "serie": "ÚLTIMA SESSÃO",
-   "parte": "P2",
-   "titulo": "O Desabamento",
+   "serie": "REVOADA",
+   "parte": "P1",
+   "titulo": "A Linha",
    "status": "agendado",
    "link": null,
    "origem": "agenda",
-   "id": "ultima-p02",
-   "img": "img/cal-ultima-p02.jpg"
+   "id": "revoada-p01",
+   "img": "img/cal-revoada-p01.jpg"
   }
  ]
 }
