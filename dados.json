@@ -2017,9 +2017,9 @@
    "titulo": "O GIZ",
    "cor": "#EE1844",
    "img": "img/jesus-p07-a-mala-semparte.jpg",
-   "estado": "renderizando",
-   "fazendo": "Blender EEVEE, 865 quadros",
-   "desde": "2026-12-20T03:26"
+   "estado": "criado",
+   "video": "/Volumes/PortableSSD/Animation/excecao/video-33/out/jesus-p32-o-giz.mp4",
+   "nota": "Pronto: mp4, leve e capa"
   },
   {
    "secao": "criado",
