@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 15:27 · Lucas (Claude)
+BLACKOUT P2 com capa nova, agendada 21/12 19h no @duardo.odu
+
+- novo: BLACKOUT P2 [duardo] em prontos
+- saiu: BLACKOUT P2 (estava em analise)
+
 ## 2026-12-20 15:23 · Lucas (Claude)
 OLHO DO FURACÃO P2 já saiu nas duas contas: sai de Pronto para postar
 

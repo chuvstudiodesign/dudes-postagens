@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T15:23",
+ "atualizado": "2026-12-20T15:27",
  "itens": [
   {
    "secao": "criado",
@@ -315,14 +315,17 @@
    "nota": "V3 em produção (19/12): ambiente, céu, árvores, lago, ônibus (rodas, interior, bancos, porta) e história revistos · V2: cercados-ep02/out/cercados-ep02-v2.mp4"
   },
   {
-   "secao": "analise",
+   "secao": "prontos",
    "serie": "BLACKOUT",
    "parte": "P2",
    "titulo": "O Elevador",
-   "estado": "producao",
-   "img": "img/blackout-p2-capa-v2.jpg",
+   "estado": "pronto",
+   "img": "img/blackout-p2-capa-v3.jpg",
    "cor": "#6096FF",
-   "nota": "V5 em produção (19/12): sem chiado, apagão azul igual ao do Ep01, conversa final mais curta, decisão \"quero ficar com a mamãe\", cartão A/B · depois vem o Ep03 · V4: QUANDO-AS-LUZES-SE-APAGARAM/series/luzes/out/ep02-luzes-v4.mp4"
+   "nota": "V5 do Matheus (Drive) · capa padrão v2 · AGENDADO pela API no @duardo.odu: 21/12 às 19h · ENTRAR NO CARRO × FICAR COM O LUCAS E A HELENA",
+   "agenda": "2026-12-21T19:00",
+   "conta": "duardo",
+   "video": "/Volumes/PortableSSD/Animation/novas-drive/serie-nova-0812/ep02.mp4"
   },
   {
    "secao": "prontos",
