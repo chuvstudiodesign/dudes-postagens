@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 02:32 · Lucas (Claude)
+NÃO PARA P2 v3: braços sem tremer → em análise
+
+- NÃO PARA P2 [lucas]: nota 'V2 (20/12) com os ajustes do Lucas: na batida a Neide pula de verdade (corpo e olhar para a ponte) e o Seu Juvenal, já na beira, cai no tranco; 45–50 s a Mel de frente para ele dá a mão ESQUERDA e ele a DIREITA; a Neide vira para ele. Aguardando o ok do dono (não agendado). Leve: out/naopara-ep02-v2-leve.mp4 · v1 guardado: out/naopara-ep02-v1.mp4' → 'V3 (20/12): braços sem tremer — trocado o cálculo de alcance dos braços (rig de todas as séries) e as trocas de gesto/olhar agora são suaves; a pose da Neide no 37 s fica como a do 38 s. Mantém os ajustes da V2 (Neide pula, Seu Juvenal cai na batida, Mel e o rapaz de verde de frente para ele, braços certos). Em análise.'
+
 ## 2026-12-20 01:51 · Claude
 REVOADA P1 → esperando: DOUBLE CHECK feito (15 bugs corrigidos); som pronto (−14 LUFS); esperando MUNDO e ELENCO para o render final
 
