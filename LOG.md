@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-20 19:06 · Claude
+PÉ D'ÁGUA P1 → capa: capa pronta
+
+- PÉ D'ÁGUA P1: estado 'esperando' → 'capa'
+
+## 2026-12-20 19:06 · Claude
 PÉ D'ÁGUA P1 O JANELÃO: capa padrão v2, miniatura, cor #C6B4FF e vídeo no cartão
 
 - PÉ D'ÁGUA P1: titulo '' → 'O JANELÃO'
