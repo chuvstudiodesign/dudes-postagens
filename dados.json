@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T13:15",
+ "atualizado": "2026-12-20T13:17",
  "itens": [
   {
    "secao": "criado",
@@ -2028,16 +2028,16 @@
    "conta": "duardo"
   },
   {
-   "secao": "analise",
+   "secao": "criado",
    "serie": "NÃO PARA",
    "parte": "P2",
    "titulo": "A Boca",
    "cor": "#FF7A1A",
    "img": "img/naopara-p2-capa.jpg",
-   "estado": "analise",
-   "conta": "lucas",
+   "estado": "criado",
+   "conta": "duardo",
    "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep02-v3.mp4",
-   "nota": "V3 (20/12): braços sem tremer — trocado o cálculo de alcance dos braços (rig de todas as séries) e as trocas de gesto/olhar agora são suaves; a pose da Neide no 37 s fica como a do 38 s. Mantém os ajustes da V2 (Neide pula, Seu Juvenal cai na batida, Mel e o rapaz de verde de frente para ele, braços certos). Em análise.",
+   "nota": "Agendado 20/12 às 19:00 no @duardo.odu (Play às 18:00) · V3 (20/12): braços sem tremer — trocado o cálculo de alcance dos braços (rig de todas as séries) e as trocas de gesto/olhar agora são suaves; a pose da Neide no 37 s fica como a do 38 s. Mantém os ajustes da V2 (Neide pula, Seu Juvenal cai na batida, Mel e o rapaz de verde de frente para ele, braços certos).",
    "eps": [
     {
      "parte": "P2",
@@ -2245,7 +2245,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",

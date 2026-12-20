@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 13:17 · Lucas (Claude)
+NÃO PARA P2 'A Boca' V3 agendado: 20/12 19h no @duardo.odu, Play 18h
+
+- novo: NÃO PARA P2 [duardo] em criado
+- saiu: NÃO PARA P2 [lucas] (estava em analise)
+
 ## 2026-12-20 13:15 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
