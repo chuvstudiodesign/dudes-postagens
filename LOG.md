@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 17:30 · Claude
+REVOADA P3 → esperando: Ep03 pronto no visualizador com voz + rascunho; render final só quando o Lucas liberar
+
+- REVOADA P3: estado 'renderizando' → 'esperando'
+
 ## 2026-12-20 17:22 · Claude
 REVOADA P3 → renderizando: Ep03: rascunho leve com som (não é o render final)
 
