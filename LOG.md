@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 06:54 · Claude
+JESUS P29 → criado: Pronto (1 dúvida: avião do plano 10 pode estar de cabeça pra baixo)
+
+- JESUS P29: estado 'renderizando' → 'criado'
+- JESUS P29: nota '' → 'Pronto (1 dúvida: avião do plano 10 pode estar de cabeça pra baixo)'
+
 ## 2026-12-20 05:16 · Claude
 JESUS P31 → renderizando: Blender EEVEE, 932 quadros
 
