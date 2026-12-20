@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 16:27 · Claude
+REVOADA P2 → doublecheck: Vítor, van estacionada, rua nova e falas prontas; conferindo em movimento
+
+- REVOADA P2: estado 'codigo' → 'doublecheck'
+
 ## 2026-12-20 16:06 · Claude
 REVOADA P2 → codigo: Ajustes do Lucas: Vítor, van estacionada, rua e falas novas
 
