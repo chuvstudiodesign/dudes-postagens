@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 14:39 · Claude
+REVOADA P2 → capa: Ep02: capa pronta, conferindo o visualizador
+
+- REVOADA P2: estado 'doublecheck' → 'capa'
+
 ## 2026-12-20 14:32 · Claude
 ÚLTIMA SESSÃO P2 → codigo: v4: final curto e som prontos (escolha em 68,4 s); personagens e rua nova em produção
 
