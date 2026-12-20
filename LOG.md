@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 18:17 · Claude
+PÉ D'ÁGUA P1 → som: montando SFX reais do Ep01
+
+- PÉ D'ÁGUA P1: estado 'vozes' → 'som'
+
 ## 2026-12-20 18:16 · Claude
 PÉ D'ÁGUA P1 → vozes: vozes prontas: 33 falas (Puck, Kore, Sadachbia), tempos.json + mix provisória com chuva
 
