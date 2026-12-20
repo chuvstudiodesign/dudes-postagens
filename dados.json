@@ -2299,7 +2299,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
@@ -3070,6 +3070,18 @@
    "origem": "agenda",
    "id": "ilha-p01",
    "img": "img/cal-ilha-p01.jpg"
+  },
+  {
+   "quando": "2026-12-21T19:00",
+   "conta": "duardo",
+   "serie": "BLACKOUT",
+   "parte": "P2",
+   "titulo": "O Elevador",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "blackout-p02",
+   "img": "img/cal-blackout-p02.jpg"
   },
   {
    "quando": "2026-12-21T19:00",
