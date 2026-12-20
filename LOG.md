@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-19 22:04 · Lucas (Claude)
+NÃO PARA P2 → codigo: Ep02: montando a cena 3D (Kombi no rio, Fusca da Neide, a ponte velha e a boca do córrego)
+
+- NÃO PARA P2: estado 'vozes' → 'codigo'
+
 ## 2026-12-19 21:52 · Claude
 NÃO DESÇA P2 → codigo: P2: vozes gerando; montando a cena 3D (salto, manivela, piche)
 
