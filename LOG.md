@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-20 17:35 · Claude
+PÉ D'ÁGUA P1 → codigo: elenco: começando Malu, Breno e Vicente
+
+- (sem mudança nos itens; só texto ou ordem)
+
+## 2026-12-20 17:35 · Claude
 PÉ D'ÁGUA P1 → codigo: cenário: casarão em construção
 
 - (sem mudança nos itens; só texto ou ordem)
