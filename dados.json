@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T17:35",
+ "atualizado": "2026-12-20T17:50",
  "itens": [
   {
    "secao": "criado",
@@ -2119,8 +2119,8 @@
    "cor": "#EE1844",
    "img": "",
    "estado": "codigo",
-   "fazendo": "elenco: começando Malu, Breno e Vicente",
-   "desde": "2026-12-20T17:35"
+   "fazendo": "elenco: Vicente, Malu e Breno prontos em src/gente (palco ElencoPA)",
+   "desde": "2026-12-20T17:50"
   }
  ],
  "responsaveis": {
