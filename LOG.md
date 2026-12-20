@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 11:57 · Agendador do Mac
+PLANTÃO P8 postado no @lucas.inmotions (agendador)
+
+- novo: PLANTÃO P8 [lucas] em postadas
+- saiu: PLANTÃO P7 [lucas] (estava em postadas)
+
 ## 2026-12-20 08:13 · Claude
 JESUS P31 → criado: Pronto: mp4, leve e capa
 

@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T08:13",
+ "atualizado": "2026-12-20T11:57",
  "itens": [
   {
    "secao": "criado",
@@ -905,14 +905,14 @@
   {
    "secao": "postadas",
    "serie": "PLANTÃO",
-   "parte": "P7",
-   "titulo": "A Estrada",
+   "parte": "P8",
+   "titulo": "A Barreira",
    "estado": "postado",
-   "nota": "No Instagram 18/12 16:57 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhGjlZYBXKo/)",
-   "img": "img/planto-p7-lucas.jpg",
+   "nota": "No Instagram 20/12 11:57 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhLK0yKCpIE/)",
+   "img": "img/planto-p8-lucas.jpg",
    "origem": "capas/padrao-novo/finais/duardo.odu/11-plantao-p05-a-laje.jpg",
    "cor": "#39FF88",
-   "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep07 - A Estrada.mp4",
+   "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep08 - A Barreira.mp4",
    "eps": [
     {
      "parte": "P1",
@@ -966,7 +966,7 @@
     {
      "parte": "P8",
      "titulo": "A Barreira",
-     "insta": false,
+     "insta": true,
      "dudes": true,
      "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep08 - A Barreira.mp4"
     },
@@ -1013,7 +1013,7 @@
      "video": "/Volumes/PortableSSD/Animation/plantao/out/PLANTÃO Ep14 V5.mp4"
     }
    ],
-   "postado": "2026-12-18",
+   "postado": "2026-12-20",
    "conta": "lucas"
   },
   {
@@ -2248,7 +2248,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-11-28T19:48",
