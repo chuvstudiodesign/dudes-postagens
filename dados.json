@@ -2295,7 +2295,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
@@ -3054,6 +3054,30 @@
    "origem": "agenda",
    "id": "natal-p02",
    "img": "img/cal-natal-p02.jpg"
+  },
+  {
+   "quando": "2026-12-21T14:00",
+   "conta": "lucas",
+   "serie": "ILHA SEM SAÍDA",
+   "parte": "P1",
+   "titulo": "Sempre Foram Cinco",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "ilha-p01",
+   "img": "img/cal-ilha-p01.jpg"
+  },
+  {
+   "quando": "2026-12-21T19:00",
+   "conta": "lucas",
+   "serie": "ILHA SEM SAÍDA",
+   "parte": "P2",
+   "titulo": "Todos Juntos de Novo",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "ilha-p02",
+   "img": "img/cal-ilha-p02.jpg"
   }
  ]
 }
