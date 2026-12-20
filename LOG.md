@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 08:13 · Claude
+JESUS P31 → criado: Pronto: mp4, leve e capa
+
+- JESUS P31: estado 'renderizando' → 'criado'
+- JESUS P31: nota '' → 'Pronto: mp4, leve e capa'
+
 ## 2026-12-20 06:54 · Claude
 JESUS P29 → criado: Pronto (1 dúvida: avião do plano 10 pode estar de cabeça pra baixo)
 
