@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 02:44 · Claude
+REVOADA P1 → doublecheck: DOUBLE CHECK com o centro novo (pouso no alto do Ed. Bela Baía)
+
+- REVOADA P1: estado 'esperando' → 'doublecheck'
+
 ## 2026-12-20 02:32 · Lucas (Claude)
 NÃO PARA P2 v3: braços sem tremer → em análise
 
