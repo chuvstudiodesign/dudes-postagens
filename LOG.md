@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 18:37 · Claude
+A RAJADA P1 → doublecheck: stills-chave do Ep01 (sem render final)
+
+- A RAJADA P1: estado 'som' → 'doublecheck'
+
 ## 2026-12-20 18:34 · Claude
 PÉ D'ÁGUA P1 → som: som real pronto: 46 eventos + 11 trechos Freesound CC0, -14 LUFS, voz ≥7,7 dB acima
 
