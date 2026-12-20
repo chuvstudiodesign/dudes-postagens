@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 03:23 · Claude
+REVOADA P1 → criado: Ep01 v1 pronto: render, som −14 LUFS, capa
+
+- REVOADA P1: titulo '' → 'A Linha'
+- REVOADA P1: estado 'capa' → 'criado'
+- REVOADA P1: nota '' → 'Ep01 v1 pronto: render, som −14 LUFS, capa'
+
 ## 2026-12-20 03:22 · Claude
 REVOADA P1 → capa: Render v1 pronto; fazendo a capa
 
