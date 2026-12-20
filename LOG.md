@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-19 22:17 · Claude
+NÃO DESÇA P2 → doublecheck: P2: double check pré-render (stills a cada 1 s / 0,5 s na ação)
+
+- NÃO DESÇA P2: estado 'codigo' → 'doublecheck'
+
 ## 2026-12-19 22:04 · Lucas (Claude)
 NÃO PARA P2 → codigo: Ep02: montando a cena 3D (Kombi no rio, Fusca da Neide, a ponte velha e a boca do córrego)
 
