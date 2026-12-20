@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-19 22:19 · Lucas (Claude)
+NÃO PARA P2 → doublecheck: Double check pré-render: varrendo quadros
+
+- NÃO PARA P2: titulo 'A Boca do Córrego' → 'A Boca'
+- NÃO PARA P2: estado 'codigo' → 'doublecheck'
+
 ## 2026-12-19 22:17 · Claude
 NÃO DESÇA P2 → doublecheck: P2: double check pré-render (stills a cada 1 s / 0,5 s na ação)
 

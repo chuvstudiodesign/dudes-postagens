@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-19T22:17",
+ "atualizado": "2026-12-19T22:19",
  "itens": [
   {
    "secao": "criado",
@@ -2036,12 +2036,12 @@
    "secao": "criado",
    "serie": "NÃO PARA",
    "parte": "P2",
-   "titulo": "A Boca do Córrego",
+   "titulo": "A Boca",
    "cor": "#FF7A1A",
    "img": "img/naopara-p1-capa-v2.jpg",
-   "estado": "codigo",
-   "fazendo": "Ep02: montando a cena 3D (Kombi no rio, Fusca da Neide, a ponte velha e a boca do córrego)",
-   "desde": "2026-12-19T22:04"
+   "estado": "doublecheck",
+   "fazendo": "Double check pré-render: varrendo quadros",
+   "desde": "2026-12-19T22:19"
   }
  ],
  "responsaveis": {
@@ -2228,7 +2228,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-28T19:48",
