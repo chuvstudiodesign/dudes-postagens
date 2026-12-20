@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-19 23:43 · Claude
+JESUS P27 → renderizando: Blender EEVEE, 953 quadros
+
+- JESUS P27: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-19 23:34 · Claude
 JESUS P28 → criado: Pronto: mp4, leve e capa
 
