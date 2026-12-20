@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 18:06 · Claude
+A RAJADA P1 → codigo: montando o set e a cena do Ep01
+
+- A RAJADA P1: estado 'vozes' → 'codigo'
+
 ## 2026-12-20 18:04 · Claude
 PÉ D'ÁGUA P1 → codigo: montando movimento, câmera e bichos do Ep01
 
