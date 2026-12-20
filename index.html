@@ -346,7 +346,7 @@ function caixinha(serie, secao, lista) {
 }
 function abrirGrupo(serie, secao) {
   if (TOCANDO) restaurar(TOCANDO);
-  const todos = comAgendados(ULTIMO), g = doGrupo(serie, secao, todos), j = document.getElementById("janela");
+  const todos = comAgendados(ULTIMO), g = doGrupo(serie, secao, todos.filter(x => daConta(x, CONTA))), j = document.getElementById("janela");
   if (!g.length) return;
   document.getElementById("jtit").innerHTML = `${esc(serie)}<span>${esc(faixa(g))}</span>`;
   document.getElementById("jcorpo").innerHTML = `<div class="grade">${g.map(x => cartao(x, [], todos.indexOf(x))).join("")}</div>`;
@@ -409,8 +409,8 @@ let CONTA = (new URLSearchParams(location.search).get("conta")) || localStorage.
 if (!NOMES_CONTA[CONTA]) CONTA = "duardo";
 let QUEM = (new URLSearchParams(location.search).get("quem")) || localStorage.getItem("quem") || "todos";
 const doQuem = (it, q) => q === "todos" || chave(RESP[chave(it.serie)] || "").toLowerCase() === q;
-// CEO 17/12: o que está em Criando ou Em análise aparece nas DUAS contas (ainda é trabalho de revisão).
-const daConta = (it, c) => (it.secao === "criado" || it.secao === "analise") ? true : it.conta ? it.conta === c : (CONTAS[chave(it.serie)] || ["duardo"]).includes(c);
+// CEO 20/12: em toda etapa a série só aparece na conta dela (campo "contas"; "conta" no cartão manda mais). Substitui a regra de 17/12.
+const daConta = (it, c) => it.conta ? it.conta === c : (CONTAS[chave(it.serie)] || ["duardo"]).includes(c);
 let ULTIMO = null;
 // Aba "Agendado" (só visual; os dados continuam em secao "prontos", como o agendador do Mac espera).
 // Regra do CEO 16/12 (2ª): NÃO existe aba Agendado. Pronto para postar = agendado; tudo agendado aparece só em "Pronto para postar".

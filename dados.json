@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T14:14",
+ "atualizado": "2026-12-20T14:16",
  "itens": [
   {
    "secao": "criado",
@@ -1043,7 +1043,30 @@
     }
    ],
    "postado": "2026-11-27",
-   "postadoAprox": true
+   "postadoAprox": true,
+   "conta": "lucas"
+  },
+  {
+   "secao": "postadas",
+   "serie": "CABANA",
+   "parte": "P1",
+   "titulo": "",
+   "estado": "postado",
+   "conta": "duardo",
+   "nota": "No @duardo.odu desde 18/11 (https://www.instagram.com/reel/Df4jI9Cpl6L/), 247 mil views em 20/12. A P2 só saiu no @lucas.inmotions.",
+   "img": "img/cabana-p1-capa.jpg",
+   "cor": "#C98A4B",
+   "video": "/Volumes/PortableSSD/Animation/reels/reel-02/out/reel-02-ptbr-v10.mp4",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "",
+     "insta": true,
+     "dudes": false,
+     "video": "/Volumes/PortableSSD/Animation/reels/reel-02/out/reel-02-ptbr-v10.mp4"
+    }
+   ],
+   "postado": "2026-11-18"
   },
   {
    "secao": "postadas",
@@ -2138,7 +2161,6 @@
    "lucas"
   ],
   "CABANA": [
-   "lucas",
    "duardo"
   ],
   "INTERFONE": [
@@ -2164,7 +2186,6 @@
    "lucas"
   ],
   "PLANTÃO": [
-   "lucas",
    "duardo"
   ],
   "NATAL SOMBRIO": [
@@ -2252,6 +2273,12 @@
    "duardo"
   ],
   "COPO CERTO": [
+   "duardo"
+  ],
+  "AS REGRAS": [
+   "duardo"
+  ],
+  "REVOADA": [
    "duardo"
   ]
  },

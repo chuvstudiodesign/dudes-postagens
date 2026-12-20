@@ -2,6 +2,17 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 14:16 · Lucas (Claude)
+Cada série só na conta dela em todas as etapas; PLANTÃO, RAIZ, AS REGRAS e CABANA no @duardo.odu
+
+- novo: CABANA P1 [duardo] em postadas
+- novo: CABANA P2 [lucas] em postadas
+- saiu: CABANA P2 (estava em postadas)
+- contas AS REGRAS: None → ['duardo']
+- contas CABANA: ['lucas', 'duardo'] → ['duardo']
+- contas PLANTÃO: ['lucas', 'duardo'] → ['duardo']
+- contas REVOADA: None → ['duardo']
+
 ## 2026-12-20 14:14 · Lucas (Claude)
 ZUMBIDO EP08 e EP09: de Em análise para Criando; capas nítidas
 
