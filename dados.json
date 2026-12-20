@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T16:51",
+ "atualizado": "2026-12-20T16:52",
  "itens": [
   {
    "secao": "criado",
@@ -2108,6 +2108,17 @@
    "estado": "esperando",
    "fazendo": "Final v3 conferido e capa pronta; falta agendar para 21/12",
    "desde": "2026-12-20T16:51"
+  },
+  {
+   "secao": "criado",
+   "serie": "REVOADA",
+   "parte": "P3",
+   "titulo": "",
+   "cor": "#2BC845",
+   "img": "img/revoada-p01-capa-v2.jpg",
+   "estado": "codigo",
+   "fazendo": "Ep03 As Gaiolas: montando vozes, tempos e cena",
+   "desde": "2026-12-20T16:52"
   }
  ],
  "responsaveis": {

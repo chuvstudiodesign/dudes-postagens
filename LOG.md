@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 16:52 · Claude
+REVOADA P3 → codigo: Ep03 As Gaiolas: montando vozes, tempos e cena
+
+- novo: REVOADA P3 em criado
+
 ## 2026-12-20 16:51 · Claude
 REVOADA P2 → esperando: Final v3 conferido e capa pronta; falta agendar para 21/12
 
