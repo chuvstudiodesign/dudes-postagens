@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 17:34 · Claude
+PÉ D'ÁGUA P1 → codigo: elenco e cenário do casarão (história e bichos aprovados)
+
+- novo: PÉ D'ÁGUA P1 em criado
+
 ## 2026-12-20 17:30 · Claude
 REVOADA P3 → esperando: Ep03 pronto no visualizador com voz + rascunho; render final só quando o Lucas liberar
 

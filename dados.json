@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T17:30",
+ "atualizado": "2026-12-20T17:34",
  "itens": [
   {
    "secao": "criado",
@@ -2110,6 +2110,17 @@
    "estado": "esperando",
    "fazendo": "Ep03 pronto no visualizador com voz + rascunho; render final só quando o Lucas liberar",
    "desde": "2026-12-20T17:30"
+  },
+  {
+   "secao": "criado",
+   "serie": "PÉ D'ÁGUA",
+   "parte": "P1",
+   "titulo": "",
+   "cor": "#EE1844",
+   "img": "",
+   "estado": "codigo",
+   "fazendo": "elenco e cenário do casarão (história e bichos aprovados)",
+   "desde": "2026-12-20T17:34"
   }
  ],
  "responsaveis": {
