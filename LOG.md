@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 18:32 · Claude
+A RAJADA P1 → som: vozes dos 3 eps prontas (69 falas); banco de efeitos reais do Ep01 baixando
+
+- A RAJADA P1: estado 'codigo' → 'som'
+
 ## 2026-12-20 18:28 · Matheus (Claude)
 Cercados P2: conta volta a ficar sem definir (igual ao P1)
 

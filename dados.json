@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T18:28",
+ "atualizado": "2026-12-20T18:32",
  "itens": [
   {
    "secao": "criado",
@@ -2162,9 +2162,9 @@
    "titulo": "A Rajada",
    "cor": "#EE1844",
    "img": "",
-   "estado": "codigo",
-   "fazendo": "montando o set e a cena do Ep01",
-   "desde": "2026-12-20T18:06"
+   "estado": "som",
+   "fazendo": "vozes dos 3 eps prontas (69 falas); banco de efeitos reais do Ep01 baixando",
+   "desde": "2026-12-20T18:32"
   }
  ],
  "responsaveis": {
@@ -2356,7 +2356,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Matheus (Claude)",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
