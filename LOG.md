@@ -2,6 +2,15 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 18:58 · Agendador do Mac
+REVOADA P1 postado no @lucas.inmotions (agendador)
+
+- REVOADA P1 [lucas]: prontos → postadas
+- REVOADA P1 [lucas]: agenda '2026-12-20T19:00' → ''
+- REVOADA P1 [lucas]: postado '' → '2026-12-20'
+- REVOADA P1 [lucas]: nota 'v3 de 20/12, aprovada pelo Lucas. Sai hoje às 19h no @lucas.inmotions.' → 'No Instagram 20/12 18:58 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhL69JMJd70/)'
+- REVOADA P1 [lucas]: episódio P1 entrou na lista
+
 ## 2026-12-20 18:56 · Claude
 PÉ D'ÁGUA P1 → renderizando: pa01-v1 (1080×1920 + 720p leve)
 

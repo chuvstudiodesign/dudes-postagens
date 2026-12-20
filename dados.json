@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T18:56",
+ "atualizado": "2026-12-20T18:58",
  "itens": [
   {
    "secao": "criado",
@@ -2108,17 +2108,26 @@
    "agenda": "2026-12-20T19:00"
   },
   {
-   "secao": "prontos",
+   "secao": "postadas",
    "serie": "REVOADA",
    "parte": "P1",
    "titulo": "A Linha",
    "cor": "#2BC845",
    "img": "img/revoada-p01-capa-v2.jpg",
-   "estado": "pronto",
+   "estado": "postado",
    "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep01-v3.mp4",
-   "nota": "v3 de 20/12, aprovada pelo Lucas. Sai hoje às 19h no @lucas.inmotions.",
+   "nota": "No Instagram 20/12 18:58 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhL69JMJd70/)",
    "conta": "lucas",
-   "agenda": "2026-12-20T19:00"
+   "postado": "2026-12-20",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "A Linha",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep01-v3.mp4"
+    }
+   ]
   },
   {
    "secao": "prontos",
@@ -2356,7 +2365,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
