@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 02:58 · Claude
+REVOADA P1 → renderizando: Render final v1 (1080×1920, 63,6 s)
+
+- REVOADA P1: estado 'doublecheck' → 'renderizando'
+
 ## 2026-12-20 02:44 · Claude
 REVOADA P1 → doublecheck: DOUBLE CHECK com o centro novo (pouso no alto do Ed. Bela Baía)
 
