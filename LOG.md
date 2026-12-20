@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 17:20 · Claude
+REVOADA P3 → doublecheck: Ep03: som pronto (−14 LUFS), montando visualizador com voz
+
+- REVOADA P3: estado 'som' → 'doublecheck'
+
 ## 2026-12-20 17:16 · Claude
 REVOADA P3 → som: Ep03: cena 3D montada, fazendo o som
 
