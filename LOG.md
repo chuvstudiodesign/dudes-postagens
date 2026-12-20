@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 18:02 · Claude
+PÉ D'ÁGUA P1 → codigo: elenco: Breno com colete social e cabelo em mechas; blazer próprio do Vicente
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-20 17:55 · Claude
 A RAJADA P1 → vozes: gerando as vozes dos 3 episódios
 
