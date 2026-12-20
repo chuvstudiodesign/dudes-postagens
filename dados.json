@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T19:04",
+ "atualizado": "2026-12-20T19:06",
  "itens": [
   {
    "secao": "criado",
@@ -2144,12 +2144,13 @@
    "secao": "criado",
    "serie": "PÉ D'ÁGUA",
    "parte": "P1",
-   "titulo": "",
-   "cor": "#EE1844",
-   "img": "",
+   "titulo": "O JANELÃO",
+   "cor": "#C6B4FF",
+   "img": "img/pedagua-ep01-capa.jpg",
    "estado": "esperando",
    "fazendo": "pa01-v1 pronto (out/pa01-v1.mp4 + 720p); DOUBLE CHECK do vídeo feito",
-   "desde": "2026-12-20T19:00"
+   "desde": "2026-12-20T19:00",
+   "video": "/Volumes/PortableSSD/Animation/casarao/out/pa01-v1.mp4"
   },
   {
    "secao": "criado",
@@ -2352,7 +2353,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
