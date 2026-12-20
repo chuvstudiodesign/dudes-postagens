@@ -2,6 +2,17 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 17:06 · Agendador do Mac
+NÃO DESÇA P2 postado no @duardo.odu (agendador)
+
+- saiu: NÃO DESÇA P1 [duardo] (estava em postadas)
+- NÃO DESÇA P2 [duardo]: prontos → postadas
+- NÃO DESÇA P2 [duardo]: agenda '2026-12-20T17:00' → ''
+- NÃO DESÇA P2 [duardo]: postado '' → '2026-12-20'
+- NÃO DESÇA P2 [duardo]: nota 'Agendado 20/12 às 17:00 no @duardo.odu (Play às 16:00) · V2 · ajustes do Lucas: salto sem entrar no corpo azul, lanterna do boné presa na mão e para frente, Vó sem atravessar o carrinho, mão do Tito sem tremer, olhar para trás volta pelo mesmo lado · 97 s · escolha PULAR PRA VÓ × FICAR COM O PAI · DOUBLE CHECK final: quadro a quadro nos trechos pedidos, 0 pendentes (V1 guardada)' → 'No Instagram 20/12 17:06 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhLuLfITsHX/)'
+- NÃO DESÇA P2 [duardo]: episódio P1 entrou na lista
+- NÃO DESÇA P2 [duardo]: episódio P2 entrou na lista
+
 ## 2026-12-20 17:00 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
