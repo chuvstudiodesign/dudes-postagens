@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 14:44 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-20 14:44 · Lucas (Claude)
 JESUS P13 e P14 saem das 21h e voltam para Criando; 2 posts por dia (14h e 19h)
 
