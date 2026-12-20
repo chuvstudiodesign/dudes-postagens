@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 01:36 · Claude
+REVOADA P1 → doublecheck: DOUBLE CHECK do rascunho inteiro (127 quadros)
+
+- REVOADA P1: estado 'vozes' → 'doublecheck'
+
 ## 2026-12-20 01:16 · Lucas (Claude)
 NÃO PARA P2 v2: ajustes do Lucas (pulo da Neide, queda do Seu Juvenal na batida, Mel e Neide de frente para ele) → em análise
 
