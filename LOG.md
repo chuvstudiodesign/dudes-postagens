@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 16:06 · Claude
+REVOADA P2 → codigo: Ajustes do Lucas: fala do gavião, rua e carros, van parada, vilão e falas do final
+
+- REVOADA P2: estado 'esperando' → 'codigo'
+
 ## 2026-12-20 15:27 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
