@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 18:39 · Claude
+A RAJADA P1 → som: vozes dos 3 eps prontas e conferidas; banco de efeitos reais do Ep01 pronto (41 sons); mix espera a cena
+
+- A RAJADA P1: estado 'doublecheck' → 'som'
+
 ## 2026-12-20 18:37 · Claude
 A RAJADA P1 → doublecheck: stills-chave do Ep01 (sem render final)
 
