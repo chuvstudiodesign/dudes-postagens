@@ -2,6 +2,14 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 16:39 · Lucas (Claude)
+ILHA SEM SAÍDA P1 vai para 21/12 19h e P2 para 22/12 14h, abrindo 21/12 14h para a REVOADA P2
+
+- ILHA SEM SAÍDA P1 [lucas]: agenda '2026-12-21T14:00' → '2026-12-21T19:00'
+- ILHA SEM SAÍDA P1 [lucas]: nota 'V4 do Matheus (Drive 20/12) · capa padrão v2 · AGENDADO pela API no @lucas.inmotions: 21/12 às 14h · CONTAR PRO GRUPO × ESCONDER A FOTO' → 'V4 do Matheus (Drive 20/12) · capa padrão v2 · AGENDADO pela API no @lucas.inmotions: 21/12 às 19h · CONTAR PRO GRUPO × ESCONDER A FOTO'
+- ILHA SEM SAÍDA P2 [lucas]: agenda '2026-12-21T19:00' → '2026-12-22T14:00'
+- ILHA SEM SAÍDA P2 [lucas]: nota 'V5 do Matheus (Drive 20/12) · capa padrão v2 · AGENDADO pela API no @lucas.inmotions: 21/12 às 19h · CONFRONTAR O NONATO × SEGUIR O BARCO' → 'V5 do Matheus (Drive 20/12) · capa padrão v2 · AGENDADO pela API no @lucas.inmotions: 22/12 às 14h · CONFRONTAR O NONATO × SEGUIR O BARCO'
+
 ## 2026-12-20 16:36 · Claude
 REVOADA P2 → esperando: Ajustes do Lucas prontos no visualizador com voz; falta ele ver e liberar o render
 
