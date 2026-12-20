@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 16:51 · Claude
+REVOADA P2 → doublecheck: Conferindo o arquivo final do Ep02 v3
+
+- REVOADA P2: estado 'renderizando' → 'doublecheck'
+
 ## 2026-12-20 16:39 · Claude
 REVOADA P2 → renderizando: Render final do Ep02 v3 liberado pelo Lucas
 
