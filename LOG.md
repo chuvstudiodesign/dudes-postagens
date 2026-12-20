@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 18:33 · Claude
+PÉ D'ÁGUA P1 → doublecheck: conferindo quadros do Ep01 no visualizador e no Remotion
+
+- PÉ D'ÁGUA P1: estado 'codigo' → 'doublecheck'
+
 ## 2026-12-20 18:32 · Claude
 A RAJADA P1 → som: vozes dos 3 eps prontas (69 falas); banco de efeitos reais do Ep01 baixando
 
