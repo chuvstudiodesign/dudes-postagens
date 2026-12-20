@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T05:00",
+ "atualizado": "2026-12-20T05:16",
  "itens": [
   {
    "secao": "criado",
@@ -1962,9 +1962,9 @@
    "titulo": "O RELÓGIO",
    "cor": "#EE1844",
    "img": "img/jesus-p07-a-mala-semparte.jpg",
-   "estado": "renderizando",
-   "fazendo": "Blender EEVEE, 953 quadros",
-   "desde": "2026-12-19T23:43"
+   "estado": "criado",
+   "video": "/Volumes/PortableSSD/Animation/excecao/video-28/out/jesus-p27-o-relogio.mp4",
+   "nota": "Pronto: mp4, leve e capa"
   },
   {
    "secao": "criado",
