@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 13:29 · Lucas (Claude)
+PLANTÃO P9 a P14 tirados da agenda do @lucas.inmotions a pedido do Lucas
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-20 13:26 · Claude
 REVOADA P1 → esperando: v2: asas e queda com som novo, gavião escondido e subida refeita no visualizador; espera o Lucas
 
