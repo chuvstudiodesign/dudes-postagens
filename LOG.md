@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-19 21:52 · Claude
+NÃO DESÇA P2 → codigo: P2: vozes gerando; montando a cena 3D (salto, manivela, piche)
+
+- NÃO DESÇA P2: estado 'roteiro' → 'codigo'
+
 ## 2026-12-19 21:49 · Lucas (Claude)
 NÃO PARA P2 → vozes: gerando as vozes do Ep02 (Igor, Mel, Juvenal e a nova Dona Neide)
 
