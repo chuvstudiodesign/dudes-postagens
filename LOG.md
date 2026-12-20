@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 15:23 · Lucas (Claude)
+OLHO DO FURACÃO P2 já saiu nas duas contas: sai de Pronto para postar
+
+- saiu: OLHO DO FURACÃO P2 [lucas] (estava em prontos)
+- OLHO DO FURACÃO P3 [duardo]: episódio P1 entrou na lista
+- OLHO DO FURACÃO P3 [duardo]: episódio P2 entrou na lista
+
 ## 2026-12-20 15:22 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 

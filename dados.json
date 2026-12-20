@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T15:22",
+ "atualizado": "2026-12-20T15:23",
  "itens": [
   {
    "secao": "criado",
@@ -198,6 +198,20 @@
    "conta": "duardo",
    "postado": "2026-12-19",
    "eps": [
+    {
+     "parte": "P1",
+     "titulo": "Cedo Demais",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/furacao/out/olho-do-furacao-ep01-antes-do-previsto.mp4"
+    },
+    {
+     "parte": "P2",
+     "titulo": "O Porão",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/furacao/out/olho-do-furacao-ep02.mp4"
+    },
     {
      "parte": "P3",
      "titulo": "O Olho",
@@ -1457,19 +1471,6 @@
    "desde": "2026-12-16T18:09"
   },
   {
-   "secao": "prontos",
-   "estado": "pronto",
-   "serie": "OLHO DO FURACÃO",
-   "parte": "P2",
-   "titulo": "O Porão",
-   "cor": "#3FB8B0",
-   "img": "img/furacao-p2-capa.jpg",
-   "conta": "lucas",
-   "agenda": "2026-12-19T12:00",
-   "video": "/Volumes/PortableSSD/Animation/furacao/out/olho-do-furacao-ep02.mp4",
-   "nota": "Só no @lucas.inmotions (no @duardo já saiu em 08/12) · AGENDADO 19/12 12h (sai 11h55) · antes da P3"
-  },
-  {
    "secao": "criado",
    "serie": "A NÉVOA",
    "parte": "P5",
@@ -2295,7 +2296,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
