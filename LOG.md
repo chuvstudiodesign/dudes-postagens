@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 18:16 · Claude
+PÉ D'ÁGUA P1 → vozes: vozes prontas: 33 falas (Puck, Kore, Sadachbia), tempos.json + mix provisória com chuva
+
+- PÉ D'ÁGUA P1: estado 'codigo' → 'vozes'
+
 ## 2026-12-20 18:12 · Claude
 PÉ D'ÁGUA P1 → codigo: cenário: casarão pronto (salão, hall, galeria, jardim) · CasaPA com 38 ângulos
 
