@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 14:18 · Claude
+REVOADA P2 → som: Ep02: cena 3D pronta em rascunho, montando o som
+
+- REVOADA P2: estado 'codigo' → 'som'
+
 ## 2026-12-20 14:17 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
