@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T18:27",
+ "atualizado": "2026-12-20T18:28",
  "itens": [
   {
    "secao": "criado",
@@ -345,8 +345,7 @@
    "estado": "analise",
    "img": "img/cercados-p2-capa-v3.jpg",
    "cor": "#FF4B1F",
-   "nota": "V3 pronta (19/12) para revisar · ambiente novo (céu, árvores, lago, ônibus) · escolha SÓ SEIS NO BARCO × TODOS NA ÁGUA · PC do Matheus: cercados-ep02/out/cercados-ep02-v3.mp4 · capa v3",
-   "conta": "duardo"
+   "nota": "V3 pronta (19/12) para revisar · ambiente novo (céu, árvores, lago, ônibus) · escolha SÓ SEIS NO BARCO × TODOS NA ÁGUA · PC do Matheus: cercados-ep02/out/cercados-ep02-v3.mp4 · capa v3"
   },
   {
    "secao": "prontos",

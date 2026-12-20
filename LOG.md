@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 18:28 · Matheus (Claude)
+Cercados P2: conta volta a ficar sem definir (igual ao P1)
+
+- novo: CERCADOS PELO FOGO P2 em analise
+- saiu: CERCADOS PELO FOGO P2 [duardo] (estava em analise)
+
 ## 2026-12-20 18:27 · Matheus (Claude)
 Varredura 20/12: Rocinha P4 V3.1, Cercados P2 V3, Última Noite P3 V2 e Furacão P4 para revisar; novos: Natal P3, Blackout P3, Floresta P2
 
