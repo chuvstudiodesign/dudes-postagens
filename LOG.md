@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 12:51 · Claude
+REVOADA P1 → doublecheck: v2: rascunho inteiro pronto, double check antes do render
+
+- REVOADA P1: estado 'som' → 'doublecheck'
+
 ## 2026-12-20 12:46 · Claude
 REVOADA P1 → som: v2: cena nova montada, som e chamado da mãe prontos; conferindo quadros
 
