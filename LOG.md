@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 13:55 · Claude
+REVOADA P2 → vozes: Ep02 'O Ninho': gravando as vozes e fechando os tempos
+
+- novo: REVOADA P2 em criado
+
 ## 2026-12-20 13:29 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
