@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 17:55 · Claude
+A RAJADA P1 → vozes: gerando as vozes dos 3 episódios
+
+- novo: A RAJADA P1 em criado
+
 ## 2026-12-20 17:50 · Claude
 PÉ D'ÁGUA P1 → codigo: elenco: Vicente, Malu e Breno prontos em src/gente (palco ElencoPA)
 
