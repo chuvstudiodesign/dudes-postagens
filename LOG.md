@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-19 21:46 · Claude
+NÃO DESÇA P2 → roteiro: P2: escrevendo roteiro (continua da A, pular com o pai)
+
+- novo: NÃO DESÇA P2 em criado
+
 ## 2026-12-19 21:05 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
