@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 18:46 · Claude
+PÉ D'ÁGUA P1 → doublecheck: View 3D no ar (5471/view3d-ep01.html); visuais nos tempos do som; folha 0,5 s conferida
+
+- PÉ D'ÁGUA P1: estado 'som' → 'doublecheck'
+
 ## 2026-12-20 18:39 · Claude
 A RAJADA P1 → som: vozes dos 3 eps prontas e conferidas; banco de efeitos reais do Ep01 pronto (41 sons); mix espera a cena
 
