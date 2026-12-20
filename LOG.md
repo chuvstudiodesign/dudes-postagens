@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 16:39 · Claude
+REVOADA P2 → renderizando: Render final do Ep02 v3 liberado pelo Lucas
+
+- REVOADA P2: estado 'esperando' → 'renderizando'
+
 ## 2026-12-20 16:39 · Lucas (Claude)
 ILHA SEM SAÍDA P1 vai para 21/12 19h e P2 para 22/12 14h, abrindo 21/12 14h para a REVOADA P2
 

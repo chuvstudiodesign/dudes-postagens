@@ -2105,9 +2105,9 @@
    "titulo": "",
    "cor": "#2BC845",
    "img": "img/revoada-p01-capa.jpg",
-   "estado": "esperando",
-   "fazendo": "Ajustes do Lucas prontos no visualizador com voz; falta ele ver e liberar o render",
-   "desde": "2026-12-20T16:36"
+   "estado": "renderizando",
+   "fazendo": "Render final do Ep02 v3 liberado pelo Lucas",
+   "desde": "2026-12-20T16:39"
   }
  ],
  "responsaveis": {
@@ -2299,7 +2299,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
