@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 14:45 · Lucas (Claude)
+Calendário: a partir de 21/12 só 14h e 19h
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-20 14:44 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 

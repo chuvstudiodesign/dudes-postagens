@@ -34,7 +34,7 @@ h1{font:400 clamp(30px,5vw,44px)/1 Anton,Impact,sans-serif;text-transform:upperc
 .sub{color:var(--tx2);font:500 13px Inter;margin-bottom:20px}
 .mais{margin:0 0 12px;font:700 12px Inter;letter-spacing:.06em;text-transform:uppercase;color:var(--tx2);border:1px dashed var(--ln);border-radius:var(--r2);padding:8px 12px}
 .mais:hover{color:var(--tx);border-color:var(--red)}
-.cab,.dia{display:grid;grid-template-columns:110px repeat(5,minmax(0,1fr));gap:8px}
+.cab,.dia{display:grid;grid-template-columns:110px repeat(var(--n,5),minmax(0,1fr));gap:8px}
 .cab{position:sticky;top:96px;z-index:5;background:var(--bg);padding:8px 0;font:800 11px Inter;letter-spacing:.08em;text-transform:uppercase;color:var(--tx2)}
 .cab span:not(:first-child){text-align:center;font:400 20px/1 Anton,Impact,sans-serif;letter-spacing:.02em;color:var(--tx)}
 .dia{padding:8px 0;border-top:1px solid var(--ln)}
@@ -157,6 +157,10 @@ function montar() {
     const [dia, h] = e.quando.split("T");
     ((porDia[dia] ||= {})[slotDe(h || "12:00")] ||= []).push(e);
   }
+  // coluna só aparece se é horário de postar (VAGAS) ou se tem post nela nas semanas à mostra
+  const de = ymd(seg), cols = SLOTS.filter(s => VAGAS.includes(s) || Object.entries(porDia).some(([k, v]) => k >= de && v[s]));
+  document.documentElement.style.setProperty("--n", cols.length);
+  document.querySelector(".cab").innerHTML = "<span>Dia</span>" + cols.map(s => `<span>${s}h</span>`).join("");
   let html = "";
   for (const d = new Date(seg); d <= fim; d.setDate(d.getDate() + 1)) {
     const k = ymd(d), cls = ["dia"];
@@ -164,7 +168,7 @@ function montar() {
     if (d < hoje) cls.push("passado");
     if (d.getDay() === 1) cls.push("semana");
     html += `<div class="${cls.join(" ")}"><div class="d"><b>${String(d.getDate()).padStart(2, "0")}/${String(d.getMonth() + 1).padStart(2, "0")}</b><small>${DIAS[d.getDay()]}</small></div>`;
-    for (const s of SLOTS) {
+    for (const s of cols) {
       const lista = ((porDia[k] || {})[s] || []).sort((a, b) => a.quando.localeCompare(b.quando));
       html += `<div class="cel" data-h="${s}h">`;
       for (const c of contas) {
