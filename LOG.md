@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-20 16:06 · Claude
+REVOADA P2 → codigo: Ajustes do Lucas: Vítor, van estacionada, rua e falas novas
+
+- (sem mudança nos itens; só texto ou ordem)
+
+## 2026-12-20 16:06 · Claude
 REVOADA P2 → codigo: Ajustes do Lucas: fala do gavião, rua e carros, van parada, vilão e falas do final
 
 - REVOADA P2: estado 'esperando' → 'codigo'
