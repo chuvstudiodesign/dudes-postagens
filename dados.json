@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T14:27",
+ "atualizado": "2026-12-20T14:32",
  "itens": [
   {
    "secao": "criado",
@@ -1539,8 +1539,8 @@
    "video": "/Volumes/PortableSSD/Animation/cinema/out/ultima-sessao-ep02-o-desabamento-v3.mp4",
    "nota": "v3 \"O Desabamento\" pronta 16/12 · ENTRAR NA PORTA × SUBIR A ESCADA · falta você ver",
    "agenda": "2026-12-20T17:00",
-   "fazendo": "v4: personagens novos, rua nova, final curto",
-   "desde": "2026-12-20T14:24"
+   "fazendo": "v4: final curto e som prontos (escolha em 68,4 s); personagens e rua nova em produção",
+   "desde": "2026-12-20T14:32"
   },
   {
    "secao": "postadas",

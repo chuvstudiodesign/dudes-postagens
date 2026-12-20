@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 14:32 · Claude
+ÚLTIMA SESSÃO P2 → codigo: v4: final curto e som prontos (escolha em 68,4 s); personagens e rua nova em produção
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-20 14:27 · Claude
 REVOADA P2 → doublecheck: Ep02: inspecionando o rascunho inteiro, com som
 
