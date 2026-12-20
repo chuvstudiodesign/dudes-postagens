@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 00:59 · Lucas (Claude)
+NÃO DESÇA P2 O Salto criado (v1 + capa)
+
+- NÃO DESÇA P2: estado 'capa' → 'criado'
+- NÃO DESÇA P2: nota '' → 'V1 · continua da escolha A (pular com o pai) · 97 s · escolha PULAR PRA VÓ × FICAR COM O PAI · DOUBLE CHECK final: 120 quadros, 0 pendentes'
+- NÃO DESÇA P2: img 'img/naodesca-p01-capa.jpg' → 'img/naodesca-p02-capa.jpg'
+
 ## 2026-12-20 00:54 · Claude
 NÃO DESÇA P2 → capa: still da capa (pai virando pedra)
 

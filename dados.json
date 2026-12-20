@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T00:54",
+ "atualizado": "2026-12-20T00:59",
  "itens": [
   {
    "secao": "criado",
@@ -2027,10 +2027,10 @@
    "parte": "P2",
    "titulo": "O Salto",
    "cor": "#EE1844",
-   "img": "img/naodesca-p01-capa.jpg",
-   "estado": "capa",
-   "fazendo": "still da capa (pai virando pedra)",
-   "desde": "2026-12-20T00:54"
+   "img": "img/naodesca-p02-capa.jpg",
+   "estado": "criado",
+   "video": "/Volumes/PortableSSD/Animation/roda/out/naodesca-ep02-v1.mp4",
+   "nota": "V1 · continua da escolha A (pular com o pai) · 97 s · escolha PULAR PRA VÓ × FICAR COM O PAI · DOUBLE CHECK final: 120 quadros, 0 pendentes"
   },
   {
    "secao": "criado",
@@ -2237,7 +2237,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-11-28T19:48",
