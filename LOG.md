@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 18:26 · Claude
+PÉ D'ÁGUA P1 → codigo: visualizador com voz no ar: http://127.0.0.1:5471/ep01.html (refinando movimento)
+
+- PÉ D'ÁGUA P1: estado 'som' → 'codigo'
+
 ## 2026-12-20 18:17 · Claude
 PÉ D'ÁGUA P1 → som: montando SFX reais do Ep01
 
