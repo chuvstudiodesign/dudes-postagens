@@ -2289,7 +2289,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
@@ -3036,6 +3036,18 @@
    "origem": "agenda",
    "id": "revoada-p01",
    "img": "img/cal-revoada-p01.jpg"
+  },
+  {
+   "quando": "2026-12-21T14:00",
+   "conta": "duardo",
+   "serie": "NATAL SOMBRIO",
+   "parte": "P2",
+   "titulo": "O Túnel",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "natal-p02",
+   "img": "img/cal-natal-p02.jpg"
   }
  ]
 }
