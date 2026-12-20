@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 14:03 · Claude
+REVOADA P2 → codigo: Ep02: vozes prontas; montando guindaste, ninho e orla em 3D
+
+- REVOADA P2: estado 'vozes' → 'codigo'
+
 ## 2026-12-20 14:02 · Lucas (Claude)
 JESUS numa caixinha só (P1 até P32) que abre janela com todos; NÃO DESÇA P2 e NÃO PARA P2 só no @duardo.odu
 

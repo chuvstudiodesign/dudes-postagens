@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T14:02",
+ "atualizado": "2026-12-20T14:03",
  "itens": [
   {
    "secao": "criado",
@@ -2066,9 +2066,9 @@
    "titulo": "",
    "cor": "#2BC845",
    "img": "img/revoada-p01-capa.jpg",
-   "estado": "vozes",
-   "fazendo": "Ep02 'O Ninho': gravando as vozes e fechando os tempos",
-   "desde": "2026-12-20T13:55"
+   "estado": "codigo",
+   "fazendo": "Ep02: vozes prontas; montando guindaste, ninho e orla em 3D",
+   "desde": "2026-12-20T14:03"
   }
  ],
  "responsaveis": {
@@ -2255,7 +2255,7 @@
    "duardo"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
