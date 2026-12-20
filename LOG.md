@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 18:34 · Claude
+PÉ D'ÁGUA P1 → som: som real pronto: 46 eventos + 11 trechos Freesound CC0, -14 LUFS, voz ≥7,7 dB acima
+
+- PÉ D'ÁGUA P1: estado 'doublecheck' → 'som'
+
 ## 2026-12-20 18:33 · Claude
 PÉ D'ÁGUA P1 → doublecheck: conferindo quadros do Ep01 no visualizador e no Remotion
 
