@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 14:13 · Lucas (Claude)
+Séries com 2+ episódios para postar viram uma caixinha (capa do primeiro, faixa, quem posta); capas do DESAPARECIDO P4 e P5
+
+- DESAPARECIDO P5: img 'img/play-posto.jpg' → 'img/desaparecido-p5-capa.jpg'
+- DESAPARECIDO P4: img 'img/play-posto.jpg' → 'img/desaparecido-p4-capa.jpg'
+
 ## 2026-12-20 14:05 · Lucas (Claude)
 REVOADA P1: vídeo v3 (botões mais altos, seta para a direita)
 

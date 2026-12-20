@@ -8,7 +8,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <!-- Página dinâmica: tudo vem de dados.json (veja o campo _como_editar lá dentro). -->
 <style>
-:root{--bg:#0b0809;--s1:#181114;--s2:#22181b;--ln:#3a282d;--tx:#F4ECE8;--tx2:#b8aba6;--red:#EE1844;--sh:#6E0C20;
+:root{color-scheme:dark;--bg:#0b0809;--s1:#181114;--s2:#22181b;--ln:#3a282d;--tx:#F4ECE8;--tx2:#b8aba6;--red:#EE1844;--sh:#6E0C20;
   --amb:#F4A63A;--ok:#4FD67A;--r:14px;--r2:8px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:120px}
@@ -181,10 +181,13 @@ footer{padding:32px 0 48px;color:var(--tx2);font-size:12px}
 .grupo{cursor:pointer;text-align:left;box-shadow:5px 5px 0 var(--s2),6px 6px 0 var(--ln),11px 11px 0 var(--s1),12px 12px 0 var(--ln)}
 .grupo:hover{border-color:var(--red)}
 .grupo:focus-visible{outline:2px solid var(--red);outline-offset:2px}
-.mosaico{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:3px}
-.mosaico img{min-width:0;min-height:0}
 .grupo .selo{font-size:24px}
-.vertodos{display:inline-flex;align-items:center;gap:6px;font:800 12px/1 Inter;padding:8px 11px;border-radius:var(--r2);background:var(--red);color:#fff}
+.ficha{display:flex;flex-direction:column;gap:8px;margin:8px 0 12px;padding-top:10px;border-top:1px solid var(--ln)}
+.ficha div{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.ficha dt{flex:none;font:600 12px/1 Inter;color:var(--tx2)}
+.ficha dd{display:flex;flex-direction:column;align-items:flex-end;gap:5px;font:700 12px/1.15 Inter;color:var(--tx);min-width:0;overflow-wrap:anywhere}
+.vertodos{margin-top:auto;text-align:center;font:800 12px/1 Inter;padding:11px 8px;border-radius:var(--r2);background:var(--red);color:#fff}
+@media(max-width:560px){.ficha div{flex-direction:column;align-items:flex-start;gap:5px}.ficha dd{align-items:flex-start}}
 .janela{position:fixed;inset:0;z-index:40;display:none;background:rgba(5,3,4,.9);padding:24px}
 .janela.aberta{display:flex;justify-content:center}
 .jcaixa{width:100%;max-width:1440px;display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--ln);border-radius:var(--r);box-shadow:6px 6px 0 var(--sh);overflow:hidden}
@@ -323,40 +326,30 @@ function cartao(it, todos, idx) {
 }
 
 
-// séries que viram UMA caixinha em "Criando" (clicar abre a janela com todos os episódios, do primeiro ao último)
-const JUNTAR = ["JESUS"];
+// série com 2 ou mais episódios ainda não postados na mesma etapa vira UMA caixinha (Lucas 20/12):
+// capa do primeiro que falta postar, "P13 até P32" e quem posta; clicar abre a janela só com esses episódios.
+// episódio ainda em produção não conta para juntar (o cartão dele continua mostrando a etapa ao vivo).
 const num = p => parseInt(String(p).replace(/\D/g, ""), 10) || 0;
-const doGrupo = (serie, todos) => {
-  const novos = todos.filter(o => o.serie === serie && o.secao !== "postadas").sort((a, b) => num(a.parte) - num(b.parte));
-  const cards = todos.filter(o => o.serie === serie && o.secao === "postadas"), vistos = new Map();
-  for (const c of cards) for (const e of [...(c.eps || []), c]) {
-    if (novos.some(n => n.parte === e.parte)) continue;
-    const antes = vistos.get(e.parte) || {};
-    vistos.set(e.parte, {...antes, serie, parte: e.parte, titulo: e.titulo || antes.titulo, video: e.video || antes.video, web: e.web || antes.web, cor: c.cor,
-      img: (e === c ? c.img : CAPAS_GRUPO[serie] && CAPAS_GRUPO[serie][e.parte]) || antes.img, secao: "postadas", estado: "postado", postado: e === c ? c.postado : antes.postado});
-  }
-  return {novos, postados: [...vistos.values()].sort((a, b) => num(a.parte) - num(b.parte))};
-};
-const CAPAS_GRUPO = {JESUS: {P1: "img/jesus-p01-o-elevador.jpg", P2: "img/jesus-p02-o-onibus.jpg", P3: "img/jesus-p03-a-conta-semparte.jpg", P4: "img/jesus-p04-carro-velho-semparte.jpg",
-  P5: "img/jesus-p05-a-mancha.jpg", P6: "img/jesus-p06-a-sala-semparte.jpg", P7: "img/jesus-p07-a-mala-semparte.jpg", P8: "img/jesus-p08-a-trilha-semparte.jpg",
-  P9: "img/jesus-p09-dois-cafes-semparte.jpg", P10: "img/jesus-p10-a-margarida.jpg", P11: "img/jesus-p11-fornada-nova-semparte.jpg", P12: "img/jesus-p12-a-pipa.jpg"}};
-const faixa = g => { const t = [...g.postados, ...g.novos]; const ns = t.map(o => num(o.parte)); return `P${Math.min(...ns)} até P${Math.max(...ns)}`; };
-function caixinha(serie, todos) {
-  const g = doGrupo(serie, todos), n = g.novos.length + g.postados.length, cor = (g.novos[0] || {}).cor || "#EE1844";
-  const capas = g.novos.filter(o => o.img).slice(0, 4), quem = RESP[chave(serie)] || "";
-  return `<article class="card grupo" style="--cor:${esc(cor)}" data-grupo="${esc(serie)}" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Abrir todos de ${esc(serie)}, ${faixa(g)}">
-    <div class="th"><div class="mosaico">${capas.map(o => `<img src="${esc(o.img)}" alt="" loading="lazy">`).join("")}</div><span class="selo">${faixa(g)}</span></div>
+const doGrupo = (serie, secao, lista) => lista.filter(o => o.secao === secao && chave(o.serie) === chave(serie)).sort((a, b) => num(a.parte) - num(b.parte));
+const junta = (serie, secao, lista) => (secao === "criado" || secao === "analise") && doGrupo(serie, secao, lista).filter(o => !AOVIVO.has(o.estado)).length > 1;
+const faixa = g => `${g[0].parte} até ${g[g.length - 1].parte}`;
+function caixinha(serie, secao, lista) {
+  const g = doGrupo(serie, secao, lista), p = g.find(o => o.img) || g[0], quem = RESP[chave(serie)] || "";
+  const contas = (p.conta ? [p.conta] : CONTAS[chave(serie)] || []).map(c => NOMES_CONTA[c]).filter(Boolean);
+  return `<article class="card grupo" style="--cor:${esc(p.cor || "#EE1844")}" data-grupo="${esc(serie)}" data-secao="${secao}" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Abrir ${esc(serie)}, ${esc(faixa(g))}">
+    <div class="th">${p.img ? `<img src="${esc(p.img)}" alt="" loading="lazy">` : `<div class="semcapa">${svg("play", 34)}<b>${esc(serie)}</b></div>`}<span class="selo">${esc(faixa(g))}</span></div>
     <div class="corpo"><div class="nome"><h3>${esc(serie)}</h3></div>
-      <p class="tit">${n} episódios · ${g.postados.length} no ar</p>
-      <div class="rodape"><span class="vertodos">Ver todos</span><span class="dir">${quem ? `<span class="quem q-${chave(quem).toLowerCase()}" title="Quem posta">${svg("pessoa", 12)}${esc(quem)}</span>` : ""}</span></div>
+      <p class="tit">${g.length} episódios para postar</p>
+      <dl class="ficha">${quem ? `<div><dt>Quem posta</dt><dd><span class="quem q-${chave(quem).toLowerCase()}">${svg("pessoa", 12)}${esc(quem)}</span></dd></div>` : ""}${contas.length ? `<div><dt>Sai em</dt><dd>${contas.map(c => `<span>${c}</span>`).join("")}</dd></div>` : ""}</dl>
+      <span class="vertodos">Ver os ${g.length} episódios</span>
     </div></article>`;
 }
-function abrirGrupo(serie) {
+function abrirGrupo(serie, secao) {
   if (TOCANDO) restaurar(TOCANDO);
-  const todos = comAgendados(ULTIMO), g = doGrupo(serie, todos), j = document.getElementById("janela");
-  document.getElementById("jtit").innerHTML = `${esc(serie)}<span>${faixa(g)}</span>`;
-  const parte = (nome, l) => l.length ? `<h5>${nome} (${l.length})</h5><div class="grade">${l.map(x => cartao(x, [], todos.indexOf(x))).join("")}</div>` : "";
-  document.getElementById("jcorpo").innerHTML = parte("Ainda não postados", g.novos) + parte("Já postados", g.postados);
+  const todos = comAgendados(ULTIMO), g = doGrupo(serie, secao, todos), j = document.getElementById("janela");
+  if (!g.length) return;
+  document.getElementById("jtit").innerHTML = `${esc(serie)}<span>${esc(faixa(g))}</span>`;
+  document.getElementById("jcorpo").innerHTML = `<div class="grade">${g.map(x => cartao(x, [], todos.indexOf(x))).join("")}</div>`;
   document.getElementById("jcorpo").scrollTop = 0;
   focoGrupo = serie; j.classList.add("aberta"); document.body.style.overflow = "hidden";
   document.getElementById("jfechar").focus({preventScroll: true});
@@ -467,7 +460,7 @@ function montar(d) {
     if (s.id === "prontos") lista.sort((a, b) => (a.agenda || "9999").localeCompare(b.agenda || "9999"));
     if (s.id === "postadas") lista.sort((a, b) => (b.postado || "").localeCompare(a.postado || ""));
     return `<section id="${s.id}" class="${s.id}"><h2><i class="nst">${s.n}</i>${s.nome}<small>${lista.length}</small></h2>
-      ${lista.length ? `<div class="grade">${lista.map((x, i) => s.id === "criado" && JUNTAR.includes(x.serie) ? (lista.findIndex(o => o.serie === x.serie) === i ? caixinha(x.serie, todosItens) : "") : cartao(x, itens, todosItens.indexOf(x))).join("")}</div>` : `<p class="vazio">Nada aqui agora.</p>`}</section>`;
+      ${lista.length ? `<div class="grade">${lista.map((x, i) => junta(x.serie, s.id, lista) ? (lista.findIndex(o => chave(o.serie) === chave(x.serie)) === i ? caixinha(x.serie, s.id, lista) : "") : cartao(x, itens, todosItens.indexOf(x))).join("")}</div>` : `<p class="vazio">Nada aqui agora.</p>`}</section>`;
   }).join("");
 
   if (window.__ouvintes) { onScrollAtual(); return; }
@@ -502,10 +495,10 @@ function montar(d) {
   });
 
   // caixinha da série: abre e fecha a janela grande
-  document.addEventListener("click", e => { const g = e.target.closest("[data-grupo]"); if (g) abrirGrupo(g.dataset.grupo); });
+  document.addEventListener("click", e => { const g = e.target.closest("[data-grupo]"); if (g) abrirGrupo(g.dataset.grupo, g.dataset.secao); });
   document.addEventListener("keydown", e => {
     const g = e.target.closest && e.target.closest("[data-grupo]");
-    if (g && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); abrirGrupo(g.dataset.grupo); }
+    if (g && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); abrirGrupo(g.dataset.grupo, g.dataset.secao); }
     if (e.key === "Escape") { if (document.fullscreenElement) return; if (TOCANDO && TOCANDO.closest("#janela")) restaurar(TOCANDO); else fecharGrupo(); }
   });
   document.getElementById("jfechar").addEventListener("click", fecharGrupo);

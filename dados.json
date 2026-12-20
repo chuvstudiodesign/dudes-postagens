@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T14:05",
+ "atualizado": "2026-12-20T14:13",
  "itens": [
   {
    "secao": "criado",
@@ -1590,7 +1590,7 @@
    "parte": "P4",
    "titulo": "Diesel",
    "cor": "#FF4FA3",
-   "img": "img/play-posto.jpg",
+   "img": "img/desaparecido-p4-capa.jpg",
    "estado": "esperando",
    "fazendo": "P4 Diesel pronta: vídeo leve + capa (não agendada)",
    "desde": "2026-12-17T12:37",
@@ -1614,7 +1614,7 @@
    "parte": "P5",
    "titulo": "6h12",
    "cor": "#FF4FA3",
-   "img": "img/play-posto.jpg",
+   "img": "img/desaparecido-p5-capa.jpg",
    "estado": "esperando",
    "fazendo": "P5 6H12 (final) pronta: VOCÊ VENCEU + pista + TEMPORADA 2?",
    "desde": "2026-12-17T12:46",
