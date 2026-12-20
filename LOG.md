@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 13:14 · Claude
+REVOADA P1 → esperando: v2 com atuação e vozes novas no visualizador; espera o ok do Lucas para o render
+
+- REVOADA P1: estado 'doublecheck' → 'esperando'
+
 ## 2026-12-20 12:51 · Claude
 REVOADA P1 → doublecheck: v2: rascunho inteiro pronto, double check antes do render
 
