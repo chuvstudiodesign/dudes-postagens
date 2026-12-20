@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 14:47 · Claude
+ÚLTIMA SESSÃO P2 → doublecheck: v4: rua e personagens novos já na cena; ajustando poses e conferindo quadros
+
+- ÚLTIMA SESSÃO P2: estado 'codigo' → 'doublecheck'
+
 ## 2026-12-20 14:45 · Lucas (Claude)
 Calendário: a partir de 21/12 só 14h e 19h
 
