@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-19T21:46",
+ "atualizado": "2026-12-19T21:49",
  "itens": [
   {
    "secao": "criado",
@@ -2039,9 +2039,9 @@
    "titulo": "A Boca do Córrego",
    "cor": "#FF7A1A",
    "img": "img/naopara-p1-capa-v2.jpg",
-   "estado": "roteiro",
-   "fazendo": "Ep02: continuando pela KOMBI, escrevendo roteiro com ganchos a cada 15–20 s",
-   "desde": "2026-12-19T21:46"
+   "estado": "vozes",
+   "fazendo": "gerando as vozes do Ep02 (Igor, Mel, Juvenal e a nova Dona Neide)",
+   "desde": "2026-12-19T21:49"
   }
  ],
  "responsaveis": {

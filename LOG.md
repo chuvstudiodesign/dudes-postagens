@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-19 21:49 · Lucas (Claude)
+NÃO PARA P2 → vozes: gerando as vozes do Ep02 (Igor, Mel, Juvenal e a nova Dona Neide)
+
+- NÃO PARA P2: estado 'roteiro' → 'vozes'
+
 ## 2026-12-19 21:46 · Lucas (Claude)
 NÃO PARA P2 → roteiro: Ep02: continuando pela KOMBI, escrevendo roteiro com ganchos a cada 15–20 s
 
