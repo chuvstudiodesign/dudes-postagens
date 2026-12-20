@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 00:25 · Claude
+NÃO DESÇA P2 → renderizando: retomando render do P2 (v1 parou com disco cheio)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-19 23:54 · Claude
 JESUS P25 → criado: Pronto: mp4, leve e capa
 
