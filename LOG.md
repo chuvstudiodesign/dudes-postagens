@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 17:35 · Claude
+PÉ D'ÁGUA P1 → vozes: gerando vozes do Ep01
+
+- PÉ D'ÁGUA P1: estado 'codigo' → 'vozes'
+
 ## 2026-12-20 17:34 · Claude
 PÉ D'ÁGUA P1 → codigo: elenco e cenário do casarão (história e bichos aprovados)
 
