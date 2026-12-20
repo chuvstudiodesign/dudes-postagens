@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-20 16:39 · Claude
+REVOADA P2 → renderizando: Render final do Ep02 v3 liberado pelo Lucas
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-20 16:39 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
