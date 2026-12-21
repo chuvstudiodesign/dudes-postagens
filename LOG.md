@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-21 16:09 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-21 16:08 · Lucas (Claude)
 Ilha Sem Saída P1 e P2 (@lucas) para 22/12 às 14h e 19h; Play 13h e 18h
 
