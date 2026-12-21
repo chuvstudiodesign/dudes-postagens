@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-21 20:20 · Claude
+PLANTÃO P15 → som: G2 até o pouso: represa, puxada e pouso no heliponto da usina (103 s, sem render)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-21 19:27 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 

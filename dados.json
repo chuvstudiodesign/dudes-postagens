@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-21T19:27",
+ "atualizado": "2026-12-21T20:20",
  "itens": [
   {
    "secao": "criado",
@@ -81,8 +81,8 @@
    "cor": "#39FF88",
    "nota": "V1 · escolha VOLTAR PRA REPRESA × POUSAR NO AEROCLUBE · 118 s · clímax 30 s pouco legível",
    "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep15-3d-gancho.mp4",
-   "fazendo": "G2 com vozes, legenda e som no View 3D (sem render)",
-   "desde": "2026-12-21T18:03"
+   "fazendo": "G2 até o pouso: represa, puxada e pouso no heliponto da usina (103 s, sem render)",
+   "desde": "2026-12-21T20:20"
   },
   {
    "secao": "criado",
@@ -2343,7 +2343,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
