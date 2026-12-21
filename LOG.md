@@ -2,6 +2,14 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-21 16:08 · Lucas (Claude)
+Ilha Sem Saída P1 e P2 (@lucas) para 22/12 às 14h e 19h; Play 13h e 18h
+
+- ILHA SEM SAÍDA P2 [lucas]: agenda '2026-12-22T14:00' → '2026-12-22T19:00'
+- ILHA SEM SAÍDA P2 [lucas]: nota 'V5 do Matheus (Drive 20/12) · capa padrão v2 · AGENDADO pela API no @lucas.inmotions: 22/12 às 14h · CONFRONTAR O NONATO × SEGUIR O BARCO' → 'V5 do Matheus (Drive 20/12) · capa padrão v2 · AGENDADO pela API no @lucas.inmotions: 22/12 às 19h (adiado pelo Lucas) · CONFRONTAR O NONATO × SEGUIR O BARCO'
+- ILHA SEM SAÍDA P1 [lucas]: agenda '2026-12-21T19:00' → '2026-12-22T14:00'
+- ILHA SEM SAÍDA P1 [lucas]: nota 'V4 do Matheus (Drive 20/12) · capa padrão v2 · AGENDADO pela API no @lucas.inmotions: 21/12 às 19h · CONTAR PRO GRUPO × ESCONDER A FOTO' → 'V4 do Matheus (Drive 20/12) · capa padrão v2 · AGENDADO pela API no @lucas.inmotions: 22/12 às 14h (adiado pelo Lucas) · CONTAR PRO GRUPO × ESCONDER A FOTO'
+
 ## 2026-12-21 14:03 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
