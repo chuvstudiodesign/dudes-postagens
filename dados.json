@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-21T13:40",
+ "atualizado": "2026-12-21T14:02",
  "itens": [
   {
    "secao": "criado",
@@ -2097,15 +2097,15 @@
   {
    "secao": "postadas",
    "serie": "REVOADA",
-   "parte": "P1",
-   "titulo": "A Linha",
+   "parte": "P2",
+   "titulo": "O Ninho",
    "cor": "#2BC845",
-   "img": "img/revoada-p01-capa-v2.jpg",
+   "img": "img/revoada-p02-capa.jpg",
    "estado": "postado",
-   "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep01-v3.mp4",
-   "nota": "No Instagram 20/12 18:58 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhL69JMJd70/)",
    "conta": "lucas",
-   "postado": "2026-12-20",
+   "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep02-v3.mp4",
+   "nota": "No Instagram 21/12 14:02 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhN93RRhmvv/)",
+   "postado": "2026-12-21",
    "eps": [
     {
      "parte": "P1",
@@ -2113,21 +2113,15 @@
      "insta": true,
      "dudes": true,
      "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep01-v3.mp4"
+    },
+    {
+     "parte": "P2",
+     "titulo": "O Ninho",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep02-v3.mp4"
     }
    ]
-  },
-  {
-   "secao": "prontos",
-   "serie": "REVOADA",
-   "parte": "P2",
-   "titulo": "O Ninho",
-   "cor": "#2BC845",
-   "img": "img/revoada-p02-capa.jpg",
-   "estado": "pronto",
-   "agenda": "2026-12-21T14:00",
-   "conta": "lucas",
-   "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep02-v3.mp4",
-   "nota": "v3 de 20/12, com os ajustes do Lucas · AGENDADO pela API no @lucas.inmotions: 21/12 às 14h · ENTRAR NA VAN × IR VOANDO"
   },
   {
    "secao": "criado",
@@ -2352,7 +2346,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",

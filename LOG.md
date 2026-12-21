@@ -2,6 +2,17 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-21 14:02 · Agendador do Mac
+REVOADA P2 postado no @lucas.inmotions (agendador)
+
+- saiu: REVOADA P1 [lucas] (estava em postadas)
+- REVOADA P2 [lucas]: prontos → postadas
+- REVOADA P2 [lucas]: agenda '2026-12-21T14:00' → ''
+- REVOADA P2 [lucas]: postado '' → '2026-12-21'
+- REVOADA P2 [lucas]: nota 'v3 de 20/12, com os ajustes do Lucas · AGENDADO pela API no @lucas.inmotions: 21/12 às 14h · ENTRAR NA VAN × IR VOANDO' → 'No Instagram 21/12 14:02 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhN93RRhmvv/)'
+- REVOADA P2 [lucas]: episódio P1 entrou na lista
+- REVOADA P2 [lucas]: episódio P2 entrou na lista
+
 ## 2026-12-21 13:40 · Lucas (Claude)
 Natal Sombrio P2 e Blackout P2 (@duardo) adiados de 21/12 para 22/12, mesmos horários (14h e 19h)
 
