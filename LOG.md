@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-21 19:13 · Claude
+REVOADA P3 → renderizando: Render final v1 do Ep03 As Gaiolas (liberado pelo Lucas)
+
+- REVOADA P3: titulo '' → 'AS GAIOLAS'
+- REVOADA P3: estado 'esperando' → 'renderizando'
+
 ## 2026-12-21 18:03 · Claude
 PLANTÃO P15 → som: G2 com vozes, legenda e som no View 3D (sem render)
 
