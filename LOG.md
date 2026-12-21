@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-21 19:21 · Claude
+REVOADA P3 → capa: Capa padrão v2 pronta (AS GAIOLAS)
+
+- REVOADA P3: titulo 'AS GAIOLAS' → 'As Gaiolas'
+- REVOADA P3: estado 'renderizando' → 'capa'
+- REVOADA P3: img 'img/revoada-p01-capa-v2.jpg' → 'img/revoada-p03-capa.jpg'
+
 ## 2026-12-21 19:13 · Claude
 REVOADA P3 → renderizando: Render final v1 do Ep03 As Gaiolas (liberado pelo Lucas)
 
