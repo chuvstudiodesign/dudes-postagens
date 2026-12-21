@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-21 19:21 · Claude
+REVOADA P3 → analise
+
+- REVOADA P3: criado → analise
+
+## 2026-12-21 19:21 · Claude
 REVOADA P3 → capa: Capa padrão v2 pronta (AS GAIOLAS)
 
 - REVOADA P3: titulo 'AS GAIOLAS' → 'As Gaiolas'

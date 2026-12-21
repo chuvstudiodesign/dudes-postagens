@@ -2126,15 +2126,14 @@
    ]
   },
   {
-   "secao": "criado",
+   "secao": "analise",
    "serie": "REVOADA",
    "parte": "P3",
    "titulo": "As Gaiolas",
    "cor": "#2BC845",
    "img": "img/revoada-p03-capa.jpg",
-   "estado": "capa",
-   "fazendo": "Capa padrão v2 pronta (AS GAIOLAS)",
-   "desde": "2026-12-21T19:21"
+   "estado": "analise",
+   "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep03-v1.mp4"
   },
   {
    "secao": "criado",
