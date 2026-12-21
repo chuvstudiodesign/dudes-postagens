@@ -66,8 +66,8 @@
    "titulo": "O Túnel",
    "cor": "#E0303C",
    "img": "img/natalsombrio-p2-capa-v4.jpg",
-   "nota": "V3 do Matheus (Drive 20/12) · capa padrão v2 · AGENDADO pela API no @duardo.odu: 21/12 às 14h · SUBIR COM O THEO × ABRIR A GRADE",
-   "agenda": "2026-12-21T14:00",
+   "nota": "V3 do Matheus (Drive 20/12) · capa padrão v2 · AGENDADO pela API no @duardo.odu: 22/12 às 14h (adiado pelo Lucas; o Play já saiu 21/12) · SUBIR COM O THEO × ABRIR A GRADE",
+   "agenda": "2026-12-22T14:00",
    "conta": "duardo",
    "video": "/Volumes/PortableSSD/Animation/novas-drive/natal-sombrio/ep02.mp4"
   },
@@ -355,8 +355,8 @@
    "estado": "pronto",
    "img": "img/blackout-p2-capa-v3.jpg",
    "cor": "#6096FF",
-   "nota": "V5 do Matheus (Drive) · capa padrão v2 · AGENDADO pela API no @duardo.odu: 21/12 às 19h · ENTRAR NO CARRO × FICAR COM O LUCAS E A HELENA",
-   "agenda": "2026-12-21T19:00",
+   "nota": "V5 do Matheus (Drive) · capa padrão v2 · AGENDADO pela API no @duardo.odu: 22/12 às 19h (adiado pelo Lucas) · ENTRAR NO CARRO × FICAR COM O LUCAS E A HELENA",
+   "agenda": "2026-12-22T19:00",
    "conta": "duardo",
    "video": "/Volumes/PortableSSD/Animation/novas-drive/serie-nova-0812/ep02.mp4"
   },
@@ -2352,7 +2352,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",

@@ -2,6 +2,14 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-21 13:40 · Lucas (Claude)
+Natal Sombrio P2 e Blackout P2 (@duardo) adiados de 21/12 para 22/12, mesmos horários (14h e 19h)
+
+- NATAL SOMBRIO P2 [duardo]: agenda '2026-12-21T14:00' → '2026-12-22T14:00'
+- NATAL SOMBRIO P2 [duardo]: nota 'V3 do Matheus (Drive 20/12) · capa padrão v2 · AGENDADO pela API no @duardo.odu: 21/12 às 14h · SUBIR COM O THEO × ABRIR A GRADE' → 'V3 do Matheus (Drive 20/12) · capa padrão v2 · AGENDADO pela API no @duardo.odu: 22/12 às 14h (adiado pelo Lucas; o Play já saiu 21/12) · SUBIR COM O THEO × ABRIR A GRADE'
+- BLACKOUT P2 [duardo]: agenda '2026-12-21T19:00' → '2026-12-22T19:00'
+- BLACKOUT P2 [duardo]: nota 'V5 do Matheus (Drive) · capa padrão v2 · AGENDADO pela API no @duardo.odu: 21/12 às 19h · ENTRAR NO CARRO × FICAR COM O LUCAS E A HELENA' → 'V5 do Matheus (Drive) · capa padrão v2 · AGENDADO pela API no @duardo.odu: 22/12 às 19h (adiado pelo Lucas) · ENTRAR NO CARRO × FICAR COM O LUCAS E A HELENA'
+
 ## 2026-12-21 13:40 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
