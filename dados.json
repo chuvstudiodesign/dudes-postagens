@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-20T19:06",
+ "atualizado": "2026-12-21T13:40",
  "itens": [
   {
    "secao": "criado",
@@ -2352,7 +2352,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
@@ -3102,18 +3102,6 @@
   },
   {
    "quando": "2026-12-21T14:00",
-   "conta": "duardo",
-   "serie": "NATAL SOMBRIO",
-   "parte": "P2",
-   "titulo": "O Túnel",
-   "status": "agendado",
-   "link": null,
-   "origem": "agenda",
-   "id": "natal-p02",
-   "img": "img/cal-natal-p02.jpg"
-  },
-  {
-   "quando": "2026-12-21T14:00",
    "conta": "lucas",
    "serie": "REVOADA",
    "parte": "P2",
@@ -3123,18 +3111,6 @@
    "origem": "agenda",
    "id": "revoada-p02",
    "img": "img/cal-revoada-p02.jpg"
-  },
-  {
-   "quando": "2026-12-21T19:00",
-   "conta": "duardo",
-   "serie": "BLACKOUT",
-   "parte": "P2",
-   "titulo": "O Elevador",
-   "status": "agendado",
-   "link": null,
-   "origem": "agenda",
-   "id": "blackout-p02",
-   "img": "img/cal-blackout-p02.jpg"
   },
   {
    "quando": "2026-12-21T19:00",
@@ -3150,6 +3126,18 @@
   },
   {
    "quando": "2026-12-22T14:00",
+   "conta": "duardo",
+   "serie": "NATAL SOMBRIO",
+   "parte": "P2",
+   "titulo": "O Túnel",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "natal-p02",
+   "img": "img/cal-natal-p02.jpg"
+  },
+  {
+   "quando": "2026-12-22T14:00",
    "conta": "lucas",
    "serie": "ILHA SEM SAÍDA",
    "parte": "P2",
@@ -3159,6 +3147,18 @@
    "origem": "agenda",
    "id": "ilha-p02",
    "img": "img/cal-ilha-p02.jpg"
+  },
+  {
+   "quando": "2026-12-22T19:00",
+   "conta": "duardo",
+   "serie": "BLACKOUT",
+   "parte": "P2",
+   "titulo": "O Elevador",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "blackout-p02",
+   "img": "img/cal-blackout-p02.jpg"
   }
  ]
 }

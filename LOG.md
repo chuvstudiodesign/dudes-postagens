@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-21 13:40 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-20 19:06 · Claude
 PÉ D'ÁGUA P1 → criado: Ep01 'O Janelão' pronto com capa (casarao/final/capa-ep01.png)
 
