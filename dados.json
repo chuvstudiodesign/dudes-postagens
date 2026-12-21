@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-21T19:21",
+ "atualizado": "2026-12-21T19:27",
  "itens": [
   {
    "secao": "criado",
@@ -2099,14 +2099,12 @@
   {
    "secao": "postadas",
    "serie": "REVOADA",
-   "parte": "P2",
-   "titulo": "O Ninho",
+   "parte": "P3",
+   "titulo": "As Gaiolas",
    "cor": "#2BC845",
-   "img": "img/revoada-p02-capa.jpg",
+   "img": "img/revoada-p03-capa.jpg",
    "estado": "postado",
-   "conta": "lucas",
-   "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep02-v3.mp4",
-   "nota": "No Instagram 21/12 14:02 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhN93RRhmvv/)",
+   "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep03-v1.mp4",
    "postado": "2026-12-21",
    "eps": [
     {
@@ -2122,18 +2120,16 @@
      "insta": true,
      "dudes": true,
      "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep02-v3.mp4"
+    },
+    {
+     "parte": "P3",
+     "titulo": "As Gaiolas",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep03-v1.mp4"
     }
-   ]
-  },
-  {
-   "secao": "analise",
-   "serie": "REVOADA",
-   "parte": "P3",
-   "titulo": "As Gaiolas",
-   "cor": "#2BC845",
-   "img": "img/revoada-p03-capa.jpg",
-   "estado": "analise",
-   "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep03-v1.mp4"
+   ],
+   "nota": "No Instagram 21/12 19:27 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhOjFtXJmiR/)"
   },
   {
    "secao": "criado",
@@ -2347,7 +2343,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",

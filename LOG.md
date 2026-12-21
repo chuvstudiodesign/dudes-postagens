@@ -2,6 +2,17 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-21 19:27 · Agendador do Mac
+REVOADA P3 postado no @lucas.inmotions (agendador)
+
+- saiu: REVOADA P2 [lucas] (estava em postadas)
+- REVOADA P3: analise → postadas
+- REVOADA P3: postado '' → '2026-12-21'
+- REVOADA P3: nota '' → 'No Instagram 21/12 19:27 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhOjFtXJmiR/)'
+- REVOADA P3: episódio P1 entrou na lista
+- REVOADA P3: episódio P2 entrou na lista
+- REVOADA P3: episódio P3 entrou na lista
+
 ## 2026-12-21 19:21 · Claude
 REVOADA P3 → analise
 
