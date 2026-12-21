@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-21 18:03 · Claude
+PLANTÃO P15 → som: G2 com vozes, legenda e som no View 3D (sem render)
+
+- PLANTÃO P15: estado 'criado' → 'som'
+
 ## 2026-12-21 16:09 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
