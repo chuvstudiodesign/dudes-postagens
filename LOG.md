@@ -2,6 +2,14 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 16:59 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- PLANTÃO P15: titulo 'O Gancho' → 'Episódio Final'
+- PLANTÃO P15: estado 'esperando' → 'pronto'
+- PLANTÃO P15: nota 'V1 · escolha VOLTAR PRA REPRESA × POUSAR NO AEROCLUBE · 118 s · clímax 30 s pouco legível' → 'AGENDADO hoje 22/12: DUDE'S Play 18h · Instagram @duardo.odu 19h · final da temporada (5:00)'
+- PLANTÃO P15: img 'img/plantao-p15-capa.jpg' → 'img/plantao-p15-final.jpg'
+
 ## 2026-12-22 16:55 · Claude
 REVOADA P4 → esperando: v4c no View 3D + prévia leve (92 s); esperando o Lucas (sem render)
 
