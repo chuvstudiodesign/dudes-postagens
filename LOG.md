@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 19:29 · Animação Oficial
+PLANTÃO P15 postado em 2 partes no @duardo.odu (19:11 e 19:27)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-22 19:29 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
