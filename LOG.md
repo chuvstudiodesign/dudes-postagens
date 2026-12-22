@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 03:57 · Claude
+REVOADA P4 → vozes: Vozes do Ep04 (mesmas do Ep03)
+
+- REVOADA P4: estado 'roteiro' → 'vozes'
+
 ## 2026-12-22 03:54 · Claude
 REVOADA P4 → roteiro: Roteiro do Ep04 (O bando carrega ele)
 
