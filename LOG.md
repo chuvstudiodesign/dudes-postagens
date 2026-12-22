@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 18:40 · Animação Oficial
+PLANTÃO P15: agendamento do Instagram cancelado; o Lucas posta à mão
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-22 18:40 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
