@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 14:06 · Lucas
+Tirou os agendamentos de 22/12 (Natal P2, Blackout P2, Ilha P2) e apagou a Ilha P1 do Instagram; todos sem data
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-22 14:03 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
