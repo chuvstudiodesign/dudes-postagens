@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 19:04 · Claude
+REVOADA P4 → analise: FINAL pronto: out/revoada-ep04-final.mp4 (89 s, 1080×1920) + capa O BANDO; NÃO agendado
+
+- REVOADA P4: estado 'esperando' → 'analise'
+- REVOADA P4: nota '' → 'FINAL pronto: out/revoada-ep04-final.mp4 (89 s, 1080×1920) + capa O BANDO; NÃO agendado'
+- REVOADA P4: img 'img/revoada-p03-capa.jpg' → 'img/revoada-p04-capa.jpg'
+
 ## 2026-12-22 18:43 · Claude
 REVOADA P4 → esperando: v4d aprovada + final novo (89 s) no View 3D; sem prévia/render até o Lucas pedir
 

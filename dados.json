@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-22T18:43",
+ "atualizado": "2026-12-22T19:04",
  "itens": [
   {
    "secao": "criado",
@@ -2175,10 +2175,10 @@
    "parte": "P4",
    "titulo": "O Bando",
    "cor": "#2BC845",
-   "img": "img/revoada-p03-capa.jpg",
-   "estado": "esperando",
-   "fazendo": "v4d aprovada + final novo (89 s) no View 3D; sem prévia/render até o Lucas pedir",
-   "desde": "2026-12-22T18:43"
+   "img": "img/revoada-p04-capa.jpg",
+   "estado": "analise",
+   "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep04-final.mp4",
+   "nota": "FINAL pronto: out/revoada-ep04-final.mp4 (89 s, 1080×1920) + capa O BANDO; NÃO agendado"
   }
  ],
  "responsaveis": {
