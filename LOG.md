@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-21 21:50 · Claude
+PLANTAO P15 → esperando: G2: gancho bate na lataria (2,63 s) e depois no bicho (2,95 s) — View 3D pronto
+
+- novo: PLANTAO P15 em criado
+
 ## 2026-12-21 20:20 · Claude
 PLANTÃO P15 → som: G2 até o pouso: represa, puxada e pouso no heliponto da usina (103 s, sem render)
 

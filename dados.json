@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-21T20:20",
+ "atualizado": "2026-12-21T21:50",
  "itens": [
   {
    "secao": "criado",
@@ -2152,6 +2152,17 @@
    "estado": "som",
    "fazendo": "mix completo do Ep01: efeitos reais 360° nos tempos da cena",
    "desde": "2026-12-20T19:03"
+  },
+  {
+   "secao": "criado",
+   "serie": "PLANTAO",
+   "parte": "P15",
+   "titulo": "",
+   "cor": "#EE1844",
+   "img": "",
+   "estado": "esperando",
+   "fazendo": "G2: gancho bate na lataria (2,63 s) e depois no bicho (2,95 s) — View 3D pronto",
+   "desde": "2026-12-21T21:50"
   }
  ],
  "responsaveis": {
