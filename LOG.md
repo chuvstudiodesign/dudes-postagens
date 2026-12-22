@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 15:34 · Claude
+REVOADA P4 → vozes: v4: falas novas (pedido do Lucas 22/12)
+
+- REVOADA P4: estado 'esperando' → 'vozes'
+
 ## 2026-12-22 14:06 · Lucas
 Tirou os agendamentos de 22/12 (Natal P2, Blackout P2, Ilha P2) e apagou a Ilha P1 do Instagram; todos sem data
 
