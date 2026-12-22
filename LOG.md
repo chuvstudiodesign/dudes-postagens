@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 04:00 · Claude
+REVOADA P4 → codigo: Cena 3D do Ep04 (vozes e som prontos)
+
+- REVOADA P4: estado 'vozes' → 'codigo'
+
 ## 2026-12-22 03:57 · Claude
 REVOADA P4 → vozes: Vozes do Ep04 (mesmas do Ep03)
 
