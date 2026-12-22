@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-22T14:02",
+ "atualizado": "2026-12-22T14:03",
  "itens": [
   {
    "secao": "criado",
@@ -66,8 +66,7 @@
    "titulo": "O Túnel",
    "cor": "#E0303C",
    "img": "img/natalsombrio-p2-capa-v4.jpg",
-   "nota": "V3 do Matheus (Drive 20/12) · capa padrão v2 · AGENDADO pela API no @duardo.odu: 22/12 às 14h (adiado pelo Lucas; o Play já saiu 21/12) · SUBIR COM O THEO × ABRIR A GRADE",
-   "agenda": "2026-12-22T14:00",
+   "nota": "V3 do Matheus (Drive 20/12) · capa padrão v2 · SEM DATA (agendamento de 22/12 no @duardo.odu tirado pelo Lucas) · SUBIR COM O THEO × ABRIR A GRADE",
    "conta": "duardo",
    "video": "/Volumes/PortableSSD/Animation/novas-drive/natal-sombrio/ep02.mp4"
   },
@@ -357,8 +356,7 @@
    "estado": "pronto",
    "img": "img/blackout-p2-capa-v3.jpg",
    "cor": "#6096FF",
-   "nota": "V5 do Matheus (Drive) · capa padrão v2 · AGENDADO pela API no @duardo.odu: 22/12 às 19h (adiado pelo Lucas) · ENTRAR NO CARRO × FICAR COM O LUCAS E A HELENA",
-   "agenda": "2026-12-22T19:00",
+   "nota": "V5 do Matheus (Drive) · capa padrão v2 · SEM DATA (agendamento de 22/12 no @duardo.odu tirado pelo Lucas) · ENTRAR NO CARRO × FICAR COM O LUCAS E A HELENA",
    "conta": "duardo",
    "video": "/Volumes/PortableSSD/Animation/novas-drive/serie-nova-0812/ep02.mp4"
   },
@@ -392,8 +390,7 @@
    "estado": "pronto",
    "img": "img/ilha-p2-capa-v5.jpg",
    "cor": "#2FD39A",
-   "nota": "V5 do Matheus (Drive 20/12) · capa padrão v2 · AGENDADO pela API no @lucas.inmotions: 22/12 às 19h (adiado pelo Lucas) · CONFRONTAR O NONATO × SEGUIR O BARCO",
-   "agenda": "2026-12-22T19:00",
+   "nota": "V5 do Matheus (Drive 20/12) · capa padrão v2 · SEM DATA (agendamento de 22/12 no @lucas.inmotions tirado pelo Lucas) · CONFRONTAR O NONATO × SEGUIR O BARCO",
    "conta": "lucas",
    "video": "/Volumes/PortableSSD/Animation/novas-drive/ilha/ep02.mp4"
   },
@@ -2449,7 +2446,7 @@
   {
    "quando": "2026-12-03T19:14",
    "conta": "lucas",
-   "serie": "PLANTÃO",
+   "serie": "PLANTAO",
    "parte": "P3",
    "titulo": "",
    "status": "publicado",
@@ -3148,18 +3145,6 @@
   },
   {
    "quando": "2026-12-22T14:00",
-   "conta": "duardo",
-   "serie": "NATAL SOMBRIO",
-   "parte": "P2",
-   "titulo": "O Túnel",
-   "status": "agendado",
-   "link": null,
-   "origem": "agenda",
-   "id": "natal-p02",
-   "img": "img/cal-natal-p02.jpg"
-  },
-  {
-   "quando": "2026-12-22T14:00",
    "conta": "lucas",
    "serie": "ILHA SEM SAÍDA",
    "parte": "P1",
@@ -3169,30 +3154,6 @@
    "origem": "agenda",
    "id": "ilha-p01",
    "img": "img/cal-ilha-p01.jpg"
-  },
-  {
-   "quando": "2026-12-22T19:00",
-   "conta": "duardo",
-   "serie": "BLACKOUT",
-   "parte": "P2",
-   "titulo": "O Elevador",
-   "status": "agendado",
-   "link": null,
-   "origem": "agenda",
-   "id": "blackout-p02",
-   "img": "img/cal-blackout-p02.jpg"
-  },
-  {
-   "quando": "2026-12-22T19:00",
-   "conta": "lucas",
-   "serie": "ILHA SEM SAÍDA",
-   "parte": "P2",
-   "titulo": "Todos Juntos de Novo",
-   "status": "agendado",
-   "link": null,
-   "origem": "agenda",
-   "id": "ilha-p02",
-   "img": "img/cal-ilha-p02.jpg"
   }
  ]
 }
