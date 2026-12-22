@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 18:13 · Claude
+REVOADA P4 → som: v4d: asas do Ep01 + vento na descida, escada e garagem; cena e topo com agentes
+
+- REVOADA P4: estado 'esperando' → 'som'
+
 ## 2026-12-22 16:59 · Animação Oficial
 PLANTÃO P15 Episódio Final agendado: Play 18h e @duardo.odu 19h (22/12)
 
