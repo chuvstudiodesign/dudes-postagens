@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-22T00:50",
+ "atualizado": "2026-12-22T01:41",
  "itens": [
   {
    "secao": "criado",
@@ -76,13 +76,13 @@
    "serie": "PLANTÃO",
    "parte": "P15",
    "titulo": "O Gancho",
-   "estado": "vozes",
+   "estado": "som",
    "img": "img/plantao-p15-capa.jpg",
    "cor": "#39FF88",
    "nota": "V1 · escolha VOLTAR PRA REPRESA × POUSAR NO AEROCLUBE · 118 s · clímax 30 s pouco legível",
    "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep15-3d-gancho.mp4",
-   "fazendo": "Ep15 FINAL: gerando vozes",
-   "desde": "2026-12-22T00:50"
+   "fazendo": "Ep15 FINAL: vozes e mix",
+   "desde": "2026-12-22T01:41"
   },
   {
    "secao": "criado",

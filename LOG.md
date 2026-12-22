@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 01:41 · Claude
+PLANTÃO P15 → som: Ep15 FINAL: vozes e mix
+
+- PLANTÃO P15: estado 'vozes' → 'som'
+
 ## 2026-12-22 00:50 · Claude
 PLANTÃO P15 → vozes: Ep15 FINAL: gerando vozes
 
