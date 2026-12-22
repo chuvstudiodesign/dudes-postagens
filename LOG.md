@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 18:43 · Claude
+REVOADA P4 → esperando: v4d aprovada + final novo (89 s) no View 3D; sem prévia/render até o Lucas pedir
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-22 18:40 · Animação Oficial
 PLANTÃO P15: agendamento do Instagram cancelado; o Lucas posta à mão
 
