@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 18:35 · Claude
+REVOADA P4 → esperando: v4d no View 3D (Zica de frente na subida); sem prévia nem render até o Lucas pedir
+
+- REVOADA P4: estado 'som' → 'esperando'
+
 ## 2026-12-22 18:13 · Claude
 REVOADA P4 → som: v4d: asas do Ep01 + vento na descida, escada e garagem; cena e topo com agentes
 
