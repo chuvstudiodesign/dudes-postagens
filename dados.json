@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-22T19:20",
+ "atualizado": "2026-12-22T19:29",
  "itens": [
   {
    "secao": "criado",
@@ -78,7 +78,7 @@
    "estado": "postado",
    "img": "img/plantao-p15-final.jpg",
    "cor": "#39FF88",
-   "nota": "No Instagram 22/12 19:11 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhRGC1mp5Ge/)",
+   "nota": "No @duardo.odu em 22/12, postado à mão pelo Lucas: parte 1 às 19:11 (https://www.instagram.com/reel/DhRGC1mp5Ge/) e parte 2 às 19:27 (https://www.instagram.com/reel/DhRH2HeptzU/)",
    "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep15-final-P1.mp4",
    "postado": "2026-12-22",
    "eps": [
@@ -3141,6 +3141,16 @@
    "titulo": "",
    "status": "publicado",
    "link": "https://www.instagram.com/reel/DhRGC1mp5Ge/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-22T19:27",
+   "conta": "duardo",
+   "serie": "PLANTAO",
+   "parte": "P15",
+   "titulo": "",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DhRH2HeptzU/",
    "origem": "instagram"
   }
  ]

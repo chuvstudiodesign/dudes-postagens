@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 19:29 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- PLANTÃO P15: nota 'No Instagram 22/12 19:11 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhRGC1mp5Ge/)' → 'No @duardo.odu em 22/12, postado à mão pelo Lucas: parte 1 às 19:11 (https://www.instagram.com/reel/DhRGC1mp5Ge/) e parte 2 às 19:27 (https://www.instagram.com/reel/DhRH2HeptzU/)'
+
 ## 2026-12-22 19:20 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
