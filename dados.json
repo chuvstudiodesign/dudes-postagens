@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-22T18:35",
+ "atualizado": "2026-12-22T18:40",
  "itens": [
   {
    "secao": "criado",
@@ -78,8 +78,8 @@
    "estado": "pronto",
    "img": "img/plantao-p15-final.jpg",
    "cor": "#39FF88",
-   "nota": "AGENDADO hoje 22/12: DUDE'S Play 18h · Instagram @duardo.odu 19h · final da temporada (5:00)",
-   "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep15-final-v1.mp4",
+   "nota": "No DUDE'S Play desde 22/12 18h · no Instagram o Lucas posta à mão (agendamento cancelado) · final da temporada (5:07)",
+   "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep15-final-v3-ig.mp4",
    "fazendo": "FINAL no View 3D (botão FINAL), 4:35 com voz; aguardando o Lucas ver antes do render",
    "desde": "2026-12-22T02:15"
   },
@@ -2370,7 +2370,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
@@ -3141,18 +3141,6 @@
    "origem": "agenda",
    "id": "revoada-p03",
    "img": "img/cal-revoada-p03.jpg"
-  },
-  {
-   "quando": "2026-12-22T19:00",
-   "conta": "duardo",
-   "serie": "PLANTÃO",
-   "parte": "P15",
-   "titulo": "Episódio Final",
-   "status": "agendado",
-   "link": null,
-   "origem": "agenda",
-   "id": "plantao-p15",
-   "img": "img/cal-plantao-p15.jpg"
   }
  ]
 }

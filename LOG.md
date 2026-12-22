@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 18:40 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- PLANTÃO P15: nota 'AGENDADO hoje 22/12: DUDE'S Play 18h · Instagram @duardo.odu 19h · final da temporada (5:00)' → 'No DUDE'S Play desde 22/12 18h · no Instagram o Lucas posta à mão (agendamento cancelado) · final da temporada (5:07)'
+
 ## 2026-12-22 18:35 · Claude
 REVOADA P4 → esperando: v4d no View 3D (Zica de frente na subida); sem prévia nem render até o Lucas pedir
 
