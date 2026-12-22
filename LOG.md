@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 00:50 · Claude
+PLANTÃO P15 → vozes: Ep15 FINAL: gerando vozes
+
+- PLANTÃO P15: estado 'som' → 'vozes'
+
 ## 2026-12-21 21:50 · Claude
 PLANTAO P15 → esperando: G2: gancho bate na lataria (2,63 s) e depois no bicho (2,95 s) — View 3D pronto
 
