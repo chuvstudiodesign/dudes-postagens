@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 04:41 · Claude
+REVOADA P4 → esperando: View 3D do Ep04 pronto com voz; esperando o Lucas ver (sem render)
+
+- REVOADA P4: estado 'codigo' → 'esperando'
+
 ## 2026-12-22 04:00 · Claude
 REVOADA P4 → codigo: Cena 3D do Ep04 (vozes e som prontos)
 
