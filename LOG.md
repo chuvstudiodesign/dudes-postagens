@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 16:55 · Claude
+REVOADA P4 → esperando: v4c no View 3D + prévia leve (92 s); esperando o Lucas (sem render)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-22 16:36 · Claude
 REVOADA P4 → esperando: v4b no View 3D + prévia leve (92 s); esperando o Lucas (sem render)
 

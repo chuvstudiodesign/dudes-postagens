@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-22T16:36",
+ "atualizado": "2026-12-22T16:55",
  "itens": [
   {
    "secao": "criado",
@@ -2177,8 +2177,8 @@
    "cor": "#2BC845",
    "img": "img/revoada-p03-capa.jpg",
    "estado": "esperando",
-   "fazendo": "v4b no View 3D + prévia leve (92 s); esperando o Lucas (sem render)",
-   "desde": "2026-12-22T16:36"
+   "fazendo": "v4c no View 3D + prévia leve (92 s); esperando o Lucas (sem render)",
+   "desde": "2026-12-22T16:55"
   }
  ],
  "responsaveis": {
