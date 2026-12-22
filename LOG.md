@@ -2,6 +2,15 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 14:02 · Agendador do Mac
+ILHA SEM SAÍDA P1 postado no @lucas.inmotions (agendador)
+
+- ILHA SEM SAÍDA P1 [lucas]: prontos → postadas
+- ILHA SEM SAÍDA P1 [lucas]: agenda '2026-12-22T14:00' → ''
+- ILHA SEM SAÍDA P1 [lucas]: postado '' → '2026-12-22'
+- ILHA SEM SAÍDA P1 [lucas]: nota 'V4 do Matheus (Drive 20/12) · capa padrão v2 · AGENDADO pela API no @lucas.inmotions: 22/12 às 14h (adiado pelo Lucas) · CONTAR PRO GRUPO × ESCONDER A FOTO' → 'No Instagram 22/12 14:02 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhQiorzRJG4/)'
+- ILHA SEM SAÍDA P1 [lucas]: episódio P1 entrou na lista
+
 ## 2026-12-22 04:41 · Claude
 REVOADA P4 → esperando: View 3D do Ep04 pronto com voz; esperando o Lucas ver (sem render)
 

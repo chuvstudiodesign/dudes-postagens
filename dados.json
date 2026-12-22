@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-22T04:41",
+ "atualizado": "2026-12-22T14:02",
  "itens": [
   {
    "secao": "criado",
@@ -363,17 +363,26 @@
    "video": "/Volumes/PortableSSD/Animation/novas-drive/serie-nova-0812/ep02.mp4"
   },
   {
-   "secao": "prontos",
+   "secao": "postadas",
    "serie": "ILHA SEM SAÍDA",
    "parte": "P1",
    "titulo": "Sempre Foram Cinco",
-   "estado": "pronto",
+   "estado": "postado",
    "img": "img/ilha-p1-capa-v5.jpg",
    "cor": "#2FD39A",
-   "nota": "V4 do Matheus (Drive 20/12) · capa padrão v2 · AGENDADO pela API no @lucas.inmotions: 22/12 às 14h (adiado pelo Lucas) · CONTAR PRO GRUPO × ESCONDER A FOTO",
-   "agenda": "2026-12-22T14:00",
+   "nota": "No Instagram 22/12 14:02 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhQiorzRJG4/)",
    "conta": "lucas",
-   "video": "/Volumes/PortableSSD/Animation/novas-drive/ilha/ep01.mp4"
+   "video": "/Volumes/PortableSSD/Animation/novas-drive/ilha/ep01.mp4",
+   "postado": "2026-12-22",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "Sempre Foram Cinco",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/novas-drive/ilha/ep01.mp4"
+    }
+   ]
   },
   {
    "secao": "prontos",
@@ -2365,7 +2374,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
