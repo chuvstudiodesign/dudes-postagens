@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 02:15 · Claude
+PLANTÃO P15 → esperando: FINAL no View 3D (botão FINAL), 4:35 com voz; aguardando o Lucas ver antes do render
+
+- PLANTÃO P15: estado 'codigo' → 'esperando'
+
 ## 2026-12-22 01:59 · Claude
 PLANTÃO P15 → codigo: FINAL no View 3D: animação montada, conferindo cenas
 
