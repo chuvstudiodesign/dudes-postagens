@@ -2,6 +2,18 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 19:45 · Agendador do Mac
+REVOADA P4 postado no @lucas.inmotions (agendador)
+
+- saiu: REVOADA P3 (estava em postadas)
+- REVOADA P4: criado → postadas
+- REVOADA P4: postado '' → '2026-12-22'
+- REVOADA P4: nota 'FINAL pronto: out/revoada-ep04-final.mp4 (89 s, 1080×1920) + capa O BANDO; NÃO agendado' → 'No Instagram 22/12 19:45 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhRJ7OVPT36/)'
+- REVOADA P4: episódio P1 entrou na lista
+- REVOADA P4: episódio P2 entrou na lista
+- REVOADA P4: episódio P3 entrou na lista
+- REVOADA P4: episódio P4 entrou na lista
+
 ## 2026-12-22 19:29 · Animação Oficial
 PLANTÃO P15 postado em 2 partes no @duardo.odu (19:11 e 19:27)
 

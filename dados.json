@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-22T19:29",
+ "atualizado": "2026-12-22T19:45",
  "itens": [
   {
    "secao": "criado",
@@ -2093,41 +2093,6 @@
    "postado": "2026-12-20"
   },
   {
-   "secao": "postadas",
-   "serie": "REVOADA",
-   "parte": "P3",
-   "titulo": "As Gaiolas",
-   "cor": "#2BC845",
-   "img": "img/revoada-p03-capa.jpg",
-   "estado": "postado",
-   "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep03-v1.mp4",
-   "postado": "2026-12-21",
-   "eps": [
-    {
-     "parte": "P1",
-     "titulo": "A Linha",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep01-v3.mp4"
-    },
-    {
-     "parte": "P2",
-     "titulo": "O Ninho",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep02-v3.mp4"
-    },
-    {
-     "parte": "P3",
-     "titulo": "As Gaiolas",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep03-v1.mp4"
-    }
-   ],
-   "nota": "No Instagram 21/12 19:27 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhOjFtXJmiR/)"
-  },
-  {
    "secao": "criado",
    "serie": "PÉ D'ÁGUA",
    "parte": "P1",
@@ -2161,15 +2126,46 @@
    "desde": "2026-12-21T21:50"
   },
   {
-   "secao": "criado",
+   "secao": "postadas",
    "serie": "REVOADA",
    "parte": "P4",
    "titulo": "O Bando",
    "cor": "#2BC845",
    "img": "img/revoada-p04-capa.jpg",
-   "estado": "analise",
+   "estado": "postado",
    "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep04-final.mp4",
-   "nota": "FINAL pronto: out/revoada-ep04-final.mp4 (89 s, 1080×1920) + capa O BANDO; NÃO agendado"
+   "nota": "No Instagram 22/12 19:45 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhRJ7OVPT36/)",
+   "postado": "2026-12-22",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "A Linha",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep01-v3.mp4"
+    },
+    {
+     "parte": "P2",
+     "titulo": "O Ninho",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep02-v3.mp4"
+    },
+    {
+     "parte": "P3",
+     "titulo": "As Gaiolas",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep03-v1.mp4"
+    },
+    {
+     "parte": "P4",
+     "titulo": "O Bando",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep04-final.mp4"
+    }
+   ]
   }
  ],
  "responsaveis": {
@@ -2361,7 +2357,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Animação Oficial",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",
