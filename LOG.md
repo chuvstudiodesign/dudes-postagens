@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-22 19:45 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- (sem mudança nos itens; só texto ou ordem)
+
+## 2026-12-22 19:45 · Agendador do Mac
 REVOADA P4 postado no @lucas.inmotions (agendador)
 
 - saiu: REVOADA P3 (estava em postadas)
