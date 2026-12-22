@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 15:36 · Claude
+REVOADA P4 → codigo: v4: roteiro, vozes e som prontos; cena 3D em andamento
+
+- REVOADA P4: estado 'vozes' → 'codigo'
+
 ## 2026-12-22 15:34 · Claude
 REVOADA P4 → vozes: v4: falas novas (pedido do Lucas 22/12)
 
