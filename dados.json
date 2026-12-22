@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-22T19:04",
+ "atualizado": "2026-12-22T19:20",
  "itens": [
   {
    "secao": "criado",
@@ -71,17 +71,123 @@
    "video": "/Volumes/PortableSSD/Animation/novas-drive/natal-sombrio/ep02.mp4"
   },
   {
-   "secao": "criado",
+   "secao": "postadas",
    "serie": "PLANTÃO",
    "parte": "P15",
    "titulo": "Episódio Final",
-   "estado": "pronto",
+   "estado": "postado",
    "img": "img/plantao-p15-final.jpg",
    "cor": "#39FF88",
-   "nota": "No DUDE'S Play desde 22/12 18h · no Instagram o Lucas posta à mão (agendamento cancelado) · final da temporada (5:07)",
-   "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep15-final-v3-ig.mp4",
-   "fazendo": "FINAL no View 3D (botão FINAL), 4:35 com voz; aguardando o Lucas ver antes do render",
-   "desde": "2026-12-22T02:15"
+   "nota": "No Instagram 22/12 19:11 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhRGC1mp5Ge/)",
+   "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep15-final-P1.mp4",
+   "postado": "2026-12-22",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "A Portinhola",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep01-3d-leve.mp4"
+    },
+    {
+     "parte": "P2",
+     "titulo": "A Câmera",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep02-3d-leve.mp4"
+    },
+    {
+     "parte": "P3",
+     "titulo": "A Viatura",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep03b-v5-3d-leve.mp4"
+    },
+    {
+     "parte": "P4",
+     "titulo": "A Lanterna",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep04 - A Lanterna.mp4"
+    },
+    {
+     "parte": "P5",
+     "titulo": "A Laje",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep05 - A Laje.mp4"
+    },
+    {
+     "parte": "P6",
+     "titulo": "A Escada",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep06 - A Escada.mp4"
+    },
+    {
+     "parte": "P7",
+     "titulo": "A Estrada",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep07 - A Estrada.mp4"
+    },
+    {
+     "parte": "P8",
+     "titulo": "A Barreira",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep08 - A Barreira.mp4"
+    },
+    {
+     "parte": "P9",
+     "titulo": "A Serra",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep09-3d.mp4"
+    },
+    {
+     "parte": "P10",
+     "titulo": "A Torre",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep10-3d-v6c.mp4"
+    },
+    {
+     "parte": "P11",
+     "titulo": "O Rádio",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep11-3d-v9.mp4"
+    },
+    {
+     "parte": "P12",
+     "titulo": "A Salva",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep12-3d-v7.mp4"
+    },
+    {
+     "parte": "P13",
+     "titulo": "No Escuro",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep13-3d-v5.mp4"
+    },
+    {
+     "parte": "P14",
+     "titulo": "O Voo",
+     "insta": true,
+     "dudes": false,
+     "video": "/Volumes/PortableSSD/Animation/plantao/out/PLANTÃO Ep14 V5.mp4"
+    },
+    {
+     "parte": "P15",
+     "titulo": "Episódio Final",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep15-final-P1.mp4"
+    }
+   ]
   },
   {
    "secao": "criado",
@@ -831,121 +937,6 @@
     }
    ],
    "postado": "2026-12-02"
-  },
-  {
-   "secao": "postadas",
-   "serie": "PLANTÃO",
-   "parte": "P14",
-   "titulo": "O Voo",
-   "estado": "postado",
-   "nota": "No Play só até a P13",
-   "img": "img/plantao-p14.jpg",
-   "origem": "ORGANIZACAO-POSTAGENS/miniaturas/plantao-p14.jpg",
-   "cor": "#39FF88",
-   "video": "/Volumes/PortableSSD/Animation/plantao/out/PLANTÃO Ep14 V5.mp4",
-   "eps": [
-    {
-     "parte": "P1",
-     "titulo": "A Portinhola",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep01-3d-leve.mp4"
-    },
-    {
-     "parte": "P2",
-     "titulo": "A Câmera",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep02-3d-leve.mp4"
-    },
-    {
-     "parte": "P3",
-     "titulo": "A Viatura",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep03b-v5-3d-leve.mp4"
-    },
-    {
-     "parte": "P4",
-     "titulo": "A Lanterna",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep04 - A Lanterna.mp4"
-    },
-    {
-     "parte": "P5",
-     "titulo": "A Laje",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep05 - A Laje.mp4"
-    },
-    {
-     "parte": "P6",
-     "titulo": "A Escada",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep06 - A Escada.mp4"
-    },
-    {
-     "parte": "P7",
-     "titulo": "A Estrada",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep07 - A Estrada.mp4"
-    },
-    {
-     "parte": "P8",
-     "titulo": "A Barreira",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep08 - A Barreira.mp4"
-    },
-    {
-     "parte": "P9",
-     "titulo": "A Serra",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep09-3d.mp4"
-    },
-    {
-     "parte": "P10",
-     "titulo": "A Torre",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep10-3d-v6c.mp4"
-    },
-    {
-     "parte": "P11",
-     "titulo": "O Rádio",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep11-3d-v9.mp4"
-    },
-    {
-     "parte": "P12",
-     "titulo": "A Salva",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep12-3d-v7.mp4"
-    },
-    {
-     "parte": "P13",
-     "titulo": "No Escuro",
-     "insta": true,
-     "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep13-3d-v5.mp4"
-    },
-    {
-     "parte": "P14",
-     "titulo": "O Voo",
-     "insta": true,
-     "dudes": false,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/PLANTÃO Ep14 V5.mp4"
-    }
-   ],
-   "postado": "2026-11-28",
-   "postadoAprox": true,
-   "conta": "duardo"
   },
   {
    "secao": "postadas",
@@ -2370,7 +2361,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",

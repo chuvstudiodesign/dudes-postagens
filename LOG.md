@@ -2,6 +2,29 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 19:20 · Agendador do Mac
+PLANTÃO P15 postado no @duardo.odu (agendador)
+
+- saiu: PLANTÃO P14 [duardo] (estava em postadas)
+- PLANTÃO P15: criado → postadas
+- PLANTÃO P15: postado '' → '2026-12-22'
+- PLANTÃO P15: nota 'No DUDE'S Play desde 22/12 18h · no Instagram o Lucas posta à mão (agendamento cancelado) · final da temporada (5:07)' → 'No Instagram 22/12 19:11 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhRGC1mp5Ge/)'
+- PLANTÃO P15: episódio P1 entrou na lista
+- PLANTÃO P15: episódio P2 entrou na lista
+- PLANTÃO P15: episódio P3 entrou na lista
+- PLANTÃO P15: episódio P4 entrou na lista
+- PLANTÃO P15: episódio P5 entrou na lista
+- PLANTÃO P15: episódio P6 entrou na lista
+- PLANTÃO P15: episódio P7 entrou na lista
+- PLANTÃO P15: episódio P8 entrou na lista
+- PLANTÃO P15: episódio P9 entrou na lista
+- PLANTÃO P15: episódio P10 entrou na lista
+- PLANTÃO P15: episódio P11 entrou na lista
+- PLANTÃO P15: episódio P12 entrou na lista
+- PLANTÃO P15: episódio P13 entrou na lista
+- PLANTÃO P15: episódio P14 entrou na lista
+- PLANTÃO P15: episódio P15 entrou na lista
+
 ## 2026-12-22 19:04 · Claude
 REVOADA P4 → analise: FINAL pronto: out/revoada-ep04-final.mp4 (89 s, 1080×1920) + capa O BANDO; NÃO agendado
 
