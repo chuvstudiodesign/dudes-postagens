@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 03:54 · Claude
+REVOADA P4 → roteiro: Roteiro do Ep04 (O bando carrega ele)
+
+- novo: REVOADA P4 em criado
+
 ## 2026-12-22 02:15 · Claude
 PLANTÃO P15 → esperando: FINAL no View 3D (botão FINAL), 4:35 com voz; aguardando o Lucas ver antes do render
 
