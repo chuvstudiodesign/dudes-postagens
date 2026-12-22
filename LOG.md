@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-22 16:59 · Animação Oficial
+PLANTÃO P15 Episódio Final agendado: Play 18h e @duardo.odu 19h (22/12)
+
+- (sem mudança nos itens; só texto ou ordem)
+
 ## 2026-12-22 16:59 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
