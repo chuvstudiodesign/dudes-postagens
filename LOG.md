@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-23 02:10 · Claude
+REVOADA P5 → esperando: Ep05 FINAL no View 3D com voz (99 s): abre.sh revoada 5; aguardando o Lucas liberar o render
+
+- REVOADA P5: estado 'vozes' → 'esperando'
+
 ## 2026-12-23 01:29 · Claude
 A RAJADA P1 → codigo: 18 correções do Lucas no Ep01
 
