@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-22T19:45",
+ "atualizado": "2026-12-23T01:11",
  "itens": [
   {
    "secao": "criado",
@@ -2166,6 +2166,17 @@
      "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep04-final.mp4"
     }
    ]
+  },
+  {
+   "secao": "criado",
+   "serie": "REVOADA",
+   "parte": "P5",
+   "titulo": "",
+   "cor": "#2BC845",
+   "img": "img/revoada-p04-capa.jpg",
+   "estado": "roteiro",
+   "fazendo": "Ep05 FINAL: roteiro v3 (pedido do Lucas 23/12)",
+   "desde": "2026-12-23T01:11"
   }
  ],
  "responsaveis": {
@@ -2357,7 +2368,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Claude",
  "calendario": [
   {
    "quando": "2026-12-01T19:12",

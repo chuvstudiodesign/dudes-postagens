@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-23 01:11 · Claude
+REVOADA P5 → roteiro: Ep05 FINAL: roteiro v3 (pedido do Lucas 23/12)
+
+- novo: REVOADA P5 em criado
+
 ## 2026-12-22 19:45 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
