@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-23T02:10",
+ "atualizado": "2026-12-23T14:41",
  "itens": [
   {
    "secao": "criado",
@@ -2110,9 +2110,9 @@
    "titulo": "A Rajada",
    "cor": "#EE1844",
    "img": "",
-   "estado": "codigo",
-   "fazendo": "18 correções do Lucas no Ep01",
-   "desde": "2026-12-23T01:29"
+   "estado": "renderizando",
+   "fazendo": "abertura nova no Blender (52 quadros)",
+   "desde": "2026-12-23T14:41"
   },
   {
    "secao": "criado",
