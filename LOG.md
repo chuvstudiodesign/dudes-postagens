@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-23 01:29 · Claude
+A RAJADA P1 → codigo: 18 correções do Lucas no Ep01
+
+- A RAJADA P1: estado 'som' → 'codigo'
+
 ## 2026-12-23 01:19 · Claude
 REVOADA P5 → vozes: Ep05 FINAL: roteiro v3 pronto (99 s); vozes, cena 3D e helicóptero em andamento
 
