@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-23 15:26 · Claude
+A RAJADA P1 → esperando: vídeo Blender 77 s pronto para comparar com o de 75 s
+
+- A RAJADA P1: estado 'renderizando' → 'esperando'
+
 ## 2026-12-23 14:41 · Claude
 A RAJADA P1 → renderizando: abertura nova no Blender (52 quadros)
 
