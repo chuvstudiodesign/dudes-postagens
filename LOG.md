@@ -2,6 +2,15 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-24 18:30 · Agendador do Mac
+O BALÃO P1 postado no @lucas.inmotions (agendador)
+
+- O BALÃO P1 [lucas]: prontos → postadas
+- O BALÃO P1 [lucas]: agenda '2026-12-24T18:30' → ''
+- O BALÃO P1 [lucas]: postado '' → '2026-12-24'
+- O BALÃO P1 [lucas]: nota 'Versão Lucas do BALÃO (falas, cor e final novos) · AGENDADO pela API no @lucas.inmotions: 24/12 às 18h30 (legenda: O Balão Epi: 01 #fyp #pov #viralreels)' → 'No Instagram 24/12 18:30 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhWJz46BloH/)'
+- O BALÃO P1 [lucas]: episódio P1 entrou na lista
+
 ## 2026-12-24 17:56 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
