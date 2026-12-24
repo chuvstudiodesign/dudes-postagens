@@ -2,6 +2,12 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-24 17:56 · Lucas (Claude)
+O BALÃO P1 (versão Lucas) agendado 24/12 18h30 no @lucas.inmotions
+
+- novo: O BALÃO P1 [lucas] em prontos
+- contas O BALÃO: None → ['lucas']
+
 ## 2026-12-24 14:36 · Agendador do Mac
 BALÃO P1 postado no @duardo.odu (agendador)
 

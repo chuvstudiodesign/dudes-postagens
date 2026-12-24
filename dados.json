@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-24T14:36",
+ "atualizado": "2026-12-24T17:56",
  "itens": [
   {
    "secao": "criado",
@@ -2188,6 +2188,19 @@
    "estado": "esperando",
    "fazendo": "Ep05 FINAL no View 3D com voz (99 s): abre.sh revoada 5; aguardando o Lucas liberar o render",
    "desde": "2026-12-23T02:10"
+  },
+  {
+   "secao": "prontos",
+   "serie": "O BALÃO",
+   "parte": "P1",
+   "titulo": "A Corda",
+   "cor": "#EE2830",
+   "img": "img/obalao-lucas-p01.jpg",
+   "estado": "pronto",
+   "agenda": "2026-12-24T18:30",
+   "conta": "lucas",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/A-RAJADA/VERSAO LUCAS/BALAO EP01 - VERSAO LUCAS V3.mp4",
+   "nota": "Versão Lucas do BALÃO (falas, cor e final novos) · AGENDADO pela API no @lucas.inmotions: 24/12 às 18h30 (legenda: O Balão Epi: 01 #fyp #pov #viralreels)"
   }
  ],
  "responsaveis": {
@@ -2377,9 +2390,12 @@
   ],
   "REVOADA": [
    "lucas"
+  ],
+  "O BALÃO": [
+   "lucas"
   ]
  },
- "atualizado_por": "Agendador do Mac",
+ "atualizado_por": "Lucas (Claude)",
  "calendario": [
   {
    "quando": "2026-12-03T14:12",
