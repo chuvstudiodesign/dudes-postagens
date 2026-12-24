@@ -3,6 +3,11 @@
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
 ## 2026-12-24 18:30 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- (sem mudança nos itens; só texto ou ordem)
+
+## 2026-12-24 18:30 · Agendador do Mac
 O BALÃO P1 postado no @lucas.inmotions (agendador)
 
 - O BALÃO P1 [lucas]: prontos → postadas
