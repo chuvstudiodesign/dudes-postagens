@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Servidor local da página de postagens (só biblioteca padrão).
 
-  /usr/bin/python3 /Volumes/PortableSSD/Animation/ORGANIZACAO-POSTAGENS/pagina/servidor.py [porta]
+  /usr/bin/python3 /Volumes/PortableSSD/Animation/SISTEMA/TABELAS-DE-POSTAGENS/pagina/servidor.py [porta]
 
 - Arquivos estáticos da pasta deste script.
 - GET  /video?id=<n>  transmite o "video" do item n de dados.json (com Range).

@@ -2,7 +2,7 @@
 """Atualiza AO VIVO o cartão de um episódio no painel (regra do CEO 16/12: o painel mostra o que cada sessão está fazendo agora).
 
 Uso (de qualquer pasta):
-  python3 /Volumes/PortableSSD/Animation/postagens-dudes/status.py "<SÉRIE>" <PARTE> <etapa> "<o que está fazendo, curto>" [--secao criado|analise] [--video caminho.mp4] [--titulo "Título"]
+  python3 /Volumes/PortableSSD/Animation/SISTEMA/PAINEL-DE-POSTAGENS/status.py "<SÉRIE>" <PARTE> <etapa> "<o que está fazendo, curto>" [--secao criado|analise] [--video caminho.mp4] [--titulo "Título"]
 
 Etapas (tag do cartão):
   roteiro       escrevendo/ajustando o roteiro

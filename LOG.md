@@ -2,6 +2,13 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-24 14:35 · Agendador do Mac
+Calendário atualizado (Instagram + agendas do publicador)
+
+- novo: BALÃO P1 [duardo] em prontos
+- saiu: A RAJADA P1 (estava em criado)
+- PÉ D'ÁGUA P1: nota 'Ep01 'O Janelão' pronto com capa (casarao/final/capa-ep01.png)' → 'Ep01 'O Janelão' pronto com capa (ANIMACOES/PE-DAGUA/final/capa-ep01.png)'
+
 ## 2026-12-23 15:26 · Claude
 A RAJADA P1 → esperando: vídeo Blender 77 s pronto para comparar com o de 75 s
 
@@ -318,10 +325,10 @@ Calendário atualizado (Instagram + agendas do publicador)
 - (sem mudança nos itens; só texto ou ordem)
 
 ## 2026-12-20 19:06 · Claude
-PÉ D'ÁGUA P1 → criado: Ep01 'O Janelão' pronto com capa (casarao/final/capa-ep01.png)
+PÉ D'ÁGUA P1 → criado: Ep01 'O Janelão' pronto com capa (ANIMACOES/PE-DAGUA/final/capa-ep01.png)
 
 - PÉ D'ÁGUA P1: estado 'capa' → 'criado'
-- PÉ D'ÁGUA P1: nota '' → 'Ep01 'O Janelão' pronto com capa (casarao/final/capa-ep01.png)'
+- PÉ D'ÁGUA P1: nota '' → 'Ep01 'O Janelão' pronto com capa (ANIMACOES/PE-DAGUA/final/capa-ep01.png)'
 
 ## 2026-12-20 19:06 · Claude
 PÉ D'ÁGUA P1 → capa: capa pronta
@@ -2490,16 +2497,16 @@ Calendário atualizado (Instagram + agendas do publicador)
 
 - JESUS P8 [duardo]: analise → prontos
 - JESUS P8 [duardo]: agenda '' → '2026-12-18T21:00'
-- JESUS P8 [duardo]: nota 'Pronto, em revisão · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p08-a-trilha.jpg' → 'Aprovado 17/12 · AGENDADO pela API no @duardo.odu: 18/12 às 21h (Play 20h)'
+- JESUS P8 [duardo]: nota 'Pronto, em revisão · @duardo.odu · capa: FERRAMENTAS/CRIADOR-DE-CAPAS/padrao-novo/finais/jesus/jesus-p08-a-trilha.jpg' → 'Aprovado 17/12 · AGENDADO pela API no @duardo.odu: 18/12 às 21h (Play 20h)'
 - JESUS P6 [duardo]: analise → prontos
 - JESUS P6 [duardo]: agenda '' → '2026-12-18T14:00'
-- JESUS P6 [duardo]: nota 'Pronto, em revisão · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p06-a-sala.jpg' → 'Aprovado 17/12 · AGENDADO pela API no @duardo.odu: 18/12 às 14h (Play 13h)'
+- JESUS P6 [duardo]: nota 'Pronto, em revisão · @duardo.odu · capa: FERRAMENTAS/CRIADOR-DE-CAPAS/padrao-novo/finais/jesus/jesus-p06-a-sala.jpg' → 'Aprovado 17/12 · AGENDADO pela API no @duardo.odu: 18/12 às 14h (Play 13h)'
 - JESUS P3 [lucas]: analise → prontos
 - JESUS P3 [lucas]: agenda '' → '2026-12-18T14:00'
 - JESUS P3 [lucas]: nota 'Não postado ainda (conferido no Instagram 17/12) · @lucas.inmotions' → 'Aprovado 17/12 · AGENDADO pela API no @lucas.inmotions: 18/12 às 14h (Play 13h)'
 - JESUS P4 [duardo]: analise → prontos
 - JESUS P4 [duardo]: agenda '' → '2026-12-17T21:00'
-- JESUS P4 [duardo]: nota 'Pronto, em revisão · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p04-carro-velho.jpg' → 'Aprovado 17/12 · AGENDADO pela API no @duardo.odu: hoje 17/12 às 21h (Play 20h)'
+- JESUS P4 [duardo]: nota 'Pronto, em revisão · @duardo.odu · capa: FERRAMENTAS/CRIADOR-DE-CAPAS/padrao-novo/finais/jesus/jesus-p04-carro-velho.jpg' → 'Aprovado 17/12 · AGENDADO pela API no @duardo.odu: hoje 17/12 às 21h (Play 20h)'
 
 ## 2026-12-17 20:00 · Claude
 NÃO DESÇA P1 → codigo: vozes prontas, conferindo a cena
@@ -2538,9 +2545,9 @@ Calendário atualizado (Instagram + agendas do publicador)
 - saiu: JESUS P1 [lucas] (estava em analise)
 - JESUS P7 [lucas]: analise → prontos
 - JESUS P7 [lucas]: agenda '' → '2026-12-17T21:00'
-- JESUS P7 [lucas]: nota 'Pronto, em revisão · @lucas.inmotions · capa: capas/padrao-novo/finais/jesus/jesus-p07-a-mala.jpg' → 'AGENDADO pela API no @lucas.inmotions: hoje 17/12 às 21h (Play 20h)'
+- JESUS P7 [lucas]: nota 'Pronto, em revisão · @lucas.inmotions · capa: FERRAMENTAS/CRIADOR-DE-CAPAS/padrao-novo/finais/jesus/jesus-p07-a-mala.jpg' → 'AGENDADO pela API no @lucas.inmotions: hoje 17/12 às 21h (Play 20h)'
 - JESUS P5 [lucas]: analise → postadas
-- JESUS P5 [lucas]: nota 'Pronto, em revisão · @lucas.inmotions · capa: capas/padrao-novo/finais/jesus/jesus-p05-a-mancha.jpg' → 'Já postados no @lucas.inmotions: P1 O ELEVADOR, P3 A CONTA, P5 A MANCHA · Play 17/12'
+- JESUS P5 [lucas]: nota 'Pronto, em revisão · @lucas.inmotions · capa: FERRAMENTAS/CRIADOR-DE-CAPAS/padrao-novo/finais/jesus/jesus-p05-a-mancha.jpg' → 'Já postados no @lucas.inmotions: P1 O ELEVADOR, P3 A CONTA, P5 A MANCHA · Play 17/12'
 - JESUS P5 [lucas]: episódio P1 entrou na lista
 - JESUS P5 [lucas]: episódio P3 entrou na lista
 - JESUS P5 [lucas]: episódio P5 entrou na lista
@@ -2576,21 +2583,21 @@ JESUS ganha responsável Lucas (sumia no filtro Quem posta)
 JESUS P1–P8 de análise para criado (em revisão)
 
 - JESUS P6 [duardo]: analise → criado
-- JESUS P6 [duardo]: nota 'Pronto, revisar · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p06-a-sala.jpg' → 'Pronto, em revisão · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p06-a-sala.jpg'
+- JESUS P6 [duardo]: nota 'Pronto, revisar · @duardo.odu · capa: FERRAMENTAS/CRIADOR-DE-CAPAS/padrao-novo/finais/jesus/jesus-p06-a-sala.jpg' → 'Pronto, em revisão · @duardo.odu · capa: FERRAMENTAS/CRIADOR-DE-CAPAS/padrao-novo/finais/jesus/jesus-p06-a-sala.jpg'
 - JESUS P3 [lucas]: analise → criado
-- JESUS P3 [lucas]: nota 'Pronto, revisar · @lucas.inmotions · capa: capas/padrao-novo/finais/jesus/jesus-p03-a-conta.jpg' → 'Pronto, em revisão · @lucas.inmotions · capa: capas/padrao-novo/finais/jesus/jesus-p03-a-conta.jpg'
+- JESUS P3 [lucas]: nota 'Pronto, revisar · @lucas.inmotions · capa: FERRAMENTAS/CRIADOR-DE-CAPAS/padrao-novo/finais/jesus/jesus-p03-a-conta.jpg' → 'Pronto, em revisão · @lucas.inmotions · capa: FERRAMENTAS/CRIADOR-DE-CAPAS/padrao-novo/finais/jesus/jesus-p03-a-conta.jpg'
 - JESUS P2 [duardo]: analise → criado
-- JESUS P2 [duardo]: nota 'Pronto, revisar · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p02-o-onibus.jpg' → 'Pronto, em revisão · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p02-o-onibus.jpg'
+- JESUS P2 [duardo]: nota 'Pronto, revisar · @duardo.odu · capa: FERRAMENTAS/CRIADOR-DE-CAPAS/padrao-novo/finais/jesus/jesus-p02-o-onibus.jpg' → 'Pronto, em revisão · @duardo.odu · capa: FERRAMENTAS/CRIADOR-DE-CAPAS/padrao-novo/finais/jesus/jesus-p02-o-onibus.jpg'
 - JESUS P1 [lucas]: analise → criado
-- JESUS P1 [lucas]: nota 'Pronto, revisar · @lucas.inmotions · capa: capas/padrao-novo/finais/jesus/jesus-p01-o-elevador.jpg' → 'Pronto, em revisão · @lucas.inmotions · capa: capas/padrao-novo/finais/jesus/jesus-p01-o-elevador.jpg'
+- JESUS P1 [lucas]: nota 'Pronto, revisar · @lucas.inmotions · capa: FERRAMENTAS/CRIADOR-DE-CAPAS/padrao-novo/finais/jesus/jesus-p01-o-elevador.jpg' → 'Pronto, em revisão · @lucas.inmotions · capa: FERRAMENTAS/CRIADOR-DE-CAPAS/padrao-novo/finais/jesus/jesus-p01-o-elevador.jpg'
 - JESUS P5 [lucas]: analise → criado
-- JESUS P5 [lucas]: nota 'Pronto, revisar · @lucas.inmotions · capa: capas/padrao-novo/finais/jesus/jesus-p05-a-mancha.jpg' → 'Pronto, em revisão · @lucas.inmotions · capa: capas/padrao-novo/finais/jesus/jesus-p05-a-mancha.jpg'
+- JESUS P5 [lucas]: nota 'Pronto, revisar · @lucas.inmotions · capa: FERRAMENTAS/CRIADOR-DE-CAPAS/padrao-novo/finais/jesus/jesus-p05-a-mancha.jpg' → 'Pronto, em revisão · @lucas.inmotions · capa: FERRAMENTAS/CRIADOR-DE-CAPAS/padrao-novo/finais/jesus/jesus-p05-a-mancha.jpg'
 - JESUS P4 [duardo]: analise → criado
-- JESUS P4 [duardo]: nota 'Pronto, revisar · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p04-carro-velho.jpg' → 'Pronto, em revisão · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p04-carro-velho.jpg'
+- JESUS P4 [duardo]: nota 'Pronto, revisar · @duardo.odu · capa: FERRAMENTAS/CRIADOR-DE-CAPAS/padrao-novo/finais/jesus/jesus-p04-carro-velho.jpg' → 'Pronto, em revisão · @duardo.odu · capa: FERRAMENTAS/CRIADOR-DE-CAPAS/padrao-novo/finais/jesus/jesus-p04-carro-velho.jpg'
 - JESUS P7 [lucas]: analise → criado
-- JESUS P7 [lucas]: nota 'Pronto, revisar · @lucas.inmotions · capa: capas/padrao-novo/finais/jesus/jesus-p07-a-mala.jpg' → 'Pronto, em revisão · @lucas.inmotions · capa: capas/padrao-novo/finais/jesus/jesus-p07-a-mala.jpg'
+- JESUS P7 [lucas]: nota 'Pronto, revisar · @lucas.inmotions · capa: FERRAMENTAS/CRIADOR-DE-CAPAS/padrao-novo/finais/jesus/jesus-p07-a-mala.jpg' → 'Pronto, em revisão · @lucas.inmotions · capa: FERRAMENTAS/CRIADOR-DE-CAPAS/padrao-novo/finais/jesus/jesus-p07-a-mala.jpg'
 - JESUS P8 [duardo]: analise → criado
-- JESUS P8 [duardo]: nota 'Pronto, revisar · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p08-a-trilha.jpg' → 'Pronto, em revisão · @duardo.odu · capa: capas/padrao-novo/finais/jesus/jesus-p08-a-trilha.jpg'
+- JESUS P8 [duardo]: nota 'Pronto, revisar · @duardo.odu · capa: FERRAMENTAS/CRIADOR-DE-CAPAS/padrao-novo/finais/jesus/jesus-p08-a-trilha.jpg' → 'Pronto, em revisão · @duardo.odu · capa: FERRAMENTAS/CRIADOR-DE-CAPAS/padrao-novo/finais/jesus/jesus-p08-a-trilha.jpg'
 
 ## 2026-12-17 19:43 · Lucas (Claude)
 JESUS P1–P8 em análise: ímpares no @lucas.inmotions, pares no @duardo.odu
@@ -4982,7 +4989,7 @@ Calendário atualizado (Instagram + agendas do publicador)
 - (sem mudança nos itens; só texto ou ordem)
 
 ## 2026-12-15 21:05 · Lucas (Claude)
-Calendário novo (botão "Calendário" no topo → calendario.html): dias × 12h/17h/19h, por conta. Lê "calendario" no dados.json (o que saiu no Instagram nos últimos 21 dias + agendas da API, atualizado sozinho pelo plantao/conexoes/calendario.py depois de cada post) e os cartões em "Pronto para postar" com "agenda" (aparecem como planejados).
+Calendário novo (botão "Calendário" no topo → calendario.html): dias × 12h/17h/19h, por conta. Lê "calendario" no dados.json (o que saiu no Instagram nos últimos 21 dias + agendas da API, atualizado sozinho pelo SISTEMA/CONEXAO-META/calendario.py depois de cada post) e os cartões em "Pronto para postar" com "agenda" (aparecem como planejados).
 
 ## 2026-12-15 21:02 · Lucas (Claude)
 A NÉVOA: P3 postada no @duardo.odu hoje às 21h (API); P4 agendada para 16/12 12h
@@ -4994,7 +5001,7 @@ A NÉVOA: P3 postada no @duardo.odu hoje às 21h (API); P4 agendada para 16/12 1
 - A NÉVOA P4: agenda '' → '2026-12-16T12:00'
 
 ## 2026-12-15 20:27 · Lucas (Claude)
-GRAVIDADE ZERO P3: vídeo ligado ao cartão (parque/out/gravidade-ep03.mp4, 07/12)
+GRAVIDADE ZERO P3: vídeo ligado ao cartão (ANIMACOES/GRAVIDADE-ZERO/out/gravidade-ep03.mp4, 07/12)
 
 - (sem mudança nos itens; só texto ou ordem)
 

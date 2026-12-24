@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-23T15:26",
+ "atualizado": "2026-12-24T14:35",
  "itens": [
   {
    "secao": "criado",
@@ -68,7 +68,7 @@
    "img": "img/natalsombrio-p2-capa-v4.jpg",
    "nota": "V3 do Matheus (Drive 20/12) · capa padrão v2 · SEM DATA (agendamento de 22/12 no @duardo.odu tirado pelo Lucas) · SUBIR COM O THEO × ABRIR A GRADE",
    "conta": "duardo",
-   "video": "/Volumes/PortableSSD/Animation/novas-drive/natal-sombrio/ep02.mp4"
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/SERIES-VINDAS-DRIVE-MATEUS/natal-sombrio/ep02.mp4"
   },
   {
    "secao": "postadas",
@@ -79,7 +79,7 @@
    "img": "img/plantao-p15-final.jpg",
    "cor": "#39FF88",
    "nota": "No @duardo.odu em 22/12, postado à mão pelo Lucas: parte 1 às 19:11 (https://www.instagram.com/reel/DhRGC1mp5Ge/) e parte 2 às 19:27 (https://www.instagram.com/reel/DhRH2HeptzU/)",
-   "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep15-final-P1.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/out/plantao-ep15-final-P1.mp4",
    "postado": "2026-12-22",
    "eps": [
     {
@@ -87,105 +87,105 @@
      "titulo": "A Portinhola",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep01-3d-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/out/plantao-ep01-3d-leve.mp4"
     },
     {
      "parte": "P2",
      "titulo": "A Câmera",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep02-3d-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/out/plantao-ep02-3d-leve.mp4"
     },
     {
      "parte": "P3",
      "titulo": "A Viatura",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep03b-v5-3d-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/out/plantao-ep03b-v5-3d-leve.mp4"
     },
     {
      "parte": "P4",
      "titulo": "A Lanterna",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep04 - A Lanterna.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/DUDES PLANTAO/PLANTAO Ep04 - A Lanterna.mp4"
     },
     {
      "parte": "P5",
      "titulo": "A Laje",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep05 - A Laje.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/DUDES PLANTAO/PLANTAO Ep05 - A Laje.mp4"
     },
     {
      "parte": "P6",
      "titulo": "A Escada",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep06 - A Escada.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/DUDES PLANTAO/PLANTAO Ep06 - A Escada.mp4"
     },
     {
      "parte": "P7",
      "titulo": "A Estrada",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep07 - A Estrada.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/DUDES PLANTAO/PLANTAO Ep07 - A Estrada.mp4"
     },
     {
      "parte": "P8",
      "titulo": "A Barreira",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep08 - A Barreira.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/DUDES PLANTAO/PLANTAO Ep08 - A Barreira.mp4"
     },
     {
      "parte": "P9",
      "titulo": "A Serra",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep09-3d.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/out/plantao-ep09-3d.mp4"
     },
     {
      "parte": "P10",
      "titulo": "A Torre",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep10-3d-v6c.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/out/plantao-ep10-3d-v6c.mp4"
     },
     {
      "parte": "P11",
      "titulo": "O Rádio",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep11-3d-v9.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/out/plantao-ep11-3d-v9.mp4"
     },
     {
      "parte": "P12",
      "titulo": "A Salva",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep12-3d-v7.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/out/plantao-ep12-3d-v7.mp4"
     },
     {
      "parte": "P13",
      "titulo": "No Escuro",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep13-3d-v5.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/out/plantao-ep13-3d-v5.mp4"
     },
     {
      "parte": "P14",
      "titulo": "O Voo",
      "insta": true,
      "dudes": false,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/PLANTÃO Ep14 V5.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/out/PLANTÃO Ep14 V5.mp4"
     },
     {
      "parte": "P15",
      "titulo": "Episódio Final",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep15-final-P1.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/out/plantao-ep15-final-P1.mp4"
     }
    ]
   },
@@ -198,7 +198,7 @@
    "nota": "A série vai ser refeita",
    "img": "img/raiz-p1.jpg",
    "cor": "#7FD06A",
-   "video": "/Volumes/PortableSSD/Animation/raiz/out/raiz-p1v3b-ponte-jardim.mp4"
+   "video": "/Volumes/PortableSSD/Animation/DAS-SERIES-APAGADAS/raiz/out/raiz-p1v3b-ponte-jardim.mp4"
   },
   {
    "secao": "criado",
@@ -209,7 +209,7 @@
    "img": "img/gravidade-p3-borda.jpg",
    "cor": "#46C4FF",
    "nota": "v2 começo novo · DOUBLE CHECK: 269 quadros, 8 bugs corrigidos, 0 pendentes",
-   "video": "/Volumes/PortableSSD/Animation/parque/out/gravidade-p3-borda-v2-leve.mp4"
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/GRAVIDADE-ZERO/out/gravidade-p3-borda-v2-leve.mp4"
   },
   {
    "secao": "criado",
@@ -220,7 +220,7 @@
    "nota": "penúltimo episódio",
    "img": "img/fimdalinha-ep06.jpg",
    "cor": "#FF9A2E",
-   "video": "/Volumes/PortableSSD/Animation/linha/out/fim-da-linha-ep06.mp4"
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/FIM-DA-LINHA/out/fim-da-linha-ep06.mp4"
   },
   {
    "secao": "criado",
@@ -231,7 +231,7 @@
    "nota": "episódio final da série",
    "img": "img/fimdalinha-ep07.jpg",
    "cor": "#FF9A2E",
-   "video": "/Volumes/PortableSSD/Animation/linha/out/fim-da-linha-ep07.mp4"
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/FIM-DA-LINHA/out/fim-da-linha-ep07.mp4"
   },
   {
    "secao": "postadas",
@@ -243,7 +243,7 @@
    "cor": "#6ED6F0",
    "nota": "No Instagram 19/12 21:04 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhJkheCJnzO/)",
    "conta": "duardo",
-   "video": "/Volumes/PortableSSD/Animation/novas-drive/ultima-noite-quente/drive-1612/ep02.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/SERIES-VINDAS-DRIVE-MATEUS/ultima-noite-quente/drive-1612/ep02.mp4",
    "postado": "2026-12-19",
    "eps": [
     {
@@ -251,14 +251,14 @@
      "titulo": "21:55",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/novas-drive/ultima-noite-quente/ep01.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/SERIES-VINDAS-DRIVE-MATEUS/ultima-noite-quente/ep01.mp4"
     },
     {
      "parte": "P2",
      "titulo": "O Cinema",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/novas-drive/ultima-noite-quente/drive-1612/ep02.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/SERIES-VINDAS-DRIVE-MATEUS/ultima-noite-quente/drive-1612/ep02.mp4"
     }
    ]
   },
@@ -281,7 +281,7 @@
    "estado": "postado",
    "img": "img/nevoa-p4.jpg",
    "cor": "#E3A24A",
-   "video": "/Volumes/PortableSSD/Animation/duardo/out/nevoa-ep04-3d-leve.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/A-NEVOA/out/nevoa-ep04-3d-leve.mp4",
    "postado": "2026-12-16",
    "eps": [
     {
@@ -289,28 +289,28 @@
      "titulo": "A Cheia",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/duardo/out/cerracao-ep01-3d-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/A-NEVOA/out/cerracao-ep01-3d-leve.mp4"
     },
     {
      "parte": "P2",
      "titulo": "O Cabo",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/duardo/out/cerracao-ep02-3d-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/A-NEVOA/out/cerracao-ep02-3d-leve.mp4"
     },
     {
      "parte": "P3",
      "titulo": "A Matriz",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/duardo/out/nevoa-ep03-v3-3d-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/A-NEVOA/out/nevoa-ep03-v3-3d-leve.mp4"
     },
     {
      "parte": "P4",
      "titulo": "A Espiral",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/duardo/out/nevoa-ep04-3d-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/A-NEVOA/out/nevoa-ep04-3d-leve.mp4"
     }
    ],
    "nota": "No Instagram 16/12 12:05 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhA4gd9Myvc/)"
@@ -334,7 +334,7 @@
    "img": "img/furacao-p3-capa-v4.jpg",
    "cor": "#3FB8B0",
    "nota": "No Instagram 19/12 19:05 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhJW-OQN3K9/)",
-   "video": "/Volumes/PortableSSD/Animation/novas-drive/furacao/drive-1612/ep03.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/SERIES-VINDAS-DRIVE-MATEUS/furacao/drive-1612/ep03.mp4",
    "conta": "duardo",
    "postado": "2026-12-19",
    "eps": [
@@ -357,7 +357,7 @@
      "titulo": "O Olho",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/novas-drive/furacao/drive-1612/ep03.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/SERIES-VINDAS-DRIVE-MATEUS/furacao/drive-1612/ep03.mp4"
     }
    ]
   },
@@ -370,7 +370,7 @@
    "img": "img/furacao-p3-capa-v4.jpg",
    "cor": "#3FB8B0",
    "nota": "No Instagram 19/12 19:01 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhJWgW5BX2a/)",
-   "video": "/Volumes/PortableSSD/Animation/novas-drive/furacao/drive-1612/ep03.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/SERIES-VINDAS-DRIVE-MATEUS/furacao/drive-1612/ep03.mp4",
    "conta": "lucas",
    "postado": "2026-12-19",
    "eps": [
@@ -393,7 +393,7 @@
      "titulo": "O Olho",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/novas-drive/furacao/drive-1612/ep03.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/SERIES-VINDAS-DRIVE-MATEUS/furacao/drive-1612/ep03.mp4"
     }
    ]
   },
@@ -407,7 +407,7 @@
    "cor": "#FF6B2C",
    "nota": "No Instagram 18/12 17:03 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhGkKD4B7Th/)",
    "conta": "duardo",
-   "video": "/Volumes/PortableSSD/Animation/novas-drive/rocinha/drive-1612/ep03.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/SERIES-VINDAS-DRIVE-MATEUS/rocinha/drive-1612/ep03.mp4",
    "postado": "2026-12-18",
    "eps": [
     {
@@ -415,21 +415,21 @@
      "titulo": "O Apagão",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/rocinha/out-drive/rocinha-ep01.mp4"
+     "video": "/Volumes/PortableSSD/Animation/DAS-SERIES-APAGADAS/rocinha/out-drive/rocinha-ep01.mp4"
     },
     {
      "parte": "P2",
      "titulo": "Pezinho",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/rocinha/out-drive/rocinha-ep02.mp4"
+     "video": "/Volumes/PortableSSD/Animation/DAS-SERIES-APAGADAS/rocinha/out-drive/rocinha-ep02.mp4"
     },
     {
      "parte": "P3",
      "titulo": "A Fuga",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/novas-drive/rocinha/drive-1612/ep03.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/SERIES-VINDAS-DRIVE-MATEUS/rocinha/drive-1612/ep03.mp4"
     }
    ]
   },
@@ -464,7 +464,7 @@
    "cor": "#6096FF",
    "nota": "V5 do Matheus (Drive) · capa padrão v2 · SEM DATA (agendamento de 22/12 no @duardo.odu tirado pelo Lucas) · ENTRAR NO CARRO × FICAR COM O LUCAS E A HELENA",
    "conta": "duardo",
-   "video": "/Volumes/PortableSSD/Animation/novas-drive/serie-nova-0812/ep02.mp4"
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/SERIES-VINDAS-DRIVE-MATEUS/serie-nova-0812/ep02.mp4"
   },
   {
    "secao": "prontos",
@@ -476,14 +476,14 @@
    "cor": "#2FD39A",
    "nota": "V5 do Matheus (Drive 20/12) · capa padrão v2 · SEM DATA (saiu 22/12 14:02 no @lucas.inmotions e o Lucas apagou) · já está no Play",
    "conta": "lucas",
-   "video": "/Volumes/PortableSSD/Animation/novas-drive/ilha/ep01.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/SERIES-VINDAS-DRIVE-MATEUS/ilha/ep01.mp4",
    "eps": [
     {
      "parte": "P1",
      "titulo": "Sempre Foram Cinco",
      "insta": false,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/novas-drive/ilha/ep01.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/SERIES-VINDAS-DRIVE-MATEUS/ilha/ep01.mp4"
     }
    ]
   },
@@ -497,7 +497,7 @@
    "cor": "#2FD39A",
    "nota": "V5 do Matheus (Drive 20/12) · capa padrão v2 · SEM DATA (agendamento de 22/12 no @lucas.inmotions tirado pelo Lucas) · CONFRONTAR O NONATO × SEGUIR O BARCO",
    "conta": "lucas",
-   "video": "/Volumes/PortableSSD/Animation/novas-drive/ilha/ep02.mp4"
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/SERIES-VINDAS-DRIVE-MATEUS/ilha/ep02.mp4"
   },
   {
    "secao": "criado",
@@ -539,7 +539,7 @@
    "cor": "#FFA31A",
    "nota": "No Instagram 19/12 20:58 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhJj4CIuge4/)",
    "conta": "lucas",
-   "video": "/Volumes/PortableSSD/Animation/novas-drive/floresta/drive-1912/a-caverna.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/SERIES-VINDAS-DRIVE-MATEUS/floresta/drive-1912/a-caverna.mp4",
    "postado": "2026-12-19",
    "eps": [
     {
@@ -547,7 +547,7 @@
      "titulo": "A Caverna",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/novas-drive/floresta/drive-1912/a-caverna.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/SERIES-VINDAS-DRIVE-MATEUS/floresta/drive-1912/a-caverna.mp4"
     }
    ]
   },
@@ -580,7 +580,7 @@
    "img": "img/migalha-p6.jpg",
    "cor": "#FFB627",
    "nota": "No Instagram 17/12 19:00 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhEMvtJKCtw/)",
-   "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep06-v7b.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/MIGALHA/out/migalha-ep06-v7b.mp4",
    "conta": "lucas",
    "postado": "2026-12-17",
    "eps": [
@@ -589,42 +589,42 @@
      "titulo": "O Céu Xadrez",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep01-v3-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/MIGALHA/out/migalha-ep01-v3-leve.mp4"
     },
     {
      "parte": "P2",
      "titulo": "O Palito",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep02-v9-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/MIGALHA/out/migalha-ep02-v9-leve.mp4"
     },
     {
      "parte": "P3",
      "titulo": "O Lacre",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep03-v5-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/MIGALHA/out/migalha-ep03-v5-leve.mp4"
     },
     {
      "parte": "P4",
      "titulo": "A Rainha",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep04-v4.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/MIGALHA/out/migalha-ep04-v4.mp4"
     },
     {
      "parte": "P5",
      "titulo": "O Túnel Velho",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep05-v2.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/MIGALHA/out/migalha-ep05-v2.mp4"
     },
     {
      "parte": "P6",
      "titulo": "A Colônia",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/formiga/out/migalha-ep06-v7b.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/MIGALHA/out/migalha-ep06-v7b.mp4"
     }
    ]
   },
@@ -637,7 +637,7 @@
    "img": "img/altofalante-p2.jpg",
    "cor": "#6FD3FF",
    "nota": "No Instagram 18/12 12:01 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhGBoChJb4k/)",
-   "video": "/Volumes/PortableSSD/Animation/gelo/out/alto-falante-ep02-a-rua-vai-fechar-v2.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/ALTO-FALANTE/out/alto-falante-ep02-a-rua-vai-fechar-v2.mp4",
    "conta": "lucas",
    "postado": "2026-12-18",
    "eps": [
@@ -646,14 +646,14 @@
      "titulo": "Corredor Dois",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/gelo/out/alto-falante-ep01-corredor-dois-v2.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/ALTO-FALANTE/out/alto-falante-ep01-corredor-dois-v2.mp4"
     },
     {
      "parte": "P2",
      "titulo": "A Rua",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/gelo/out/alto-falante-ep02-a-rua-vai-fechar-v2.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/ALTO-FALANTE/out/alto-falante-ep02-a-rua-vai-fechar-v2.mp4"
     }
    ]
   },
@@ -717,14 +717,14 @@
    "nota": "Série nova · escolha TODOS NO ÔNIBUS × BUSCAR AJUDA · 2:25 · no DUDE’S Play 14/12 · capa padrão v2 (título na capa: SEM SAÍDA) · trocar a capa no Instagram",
    "img": "img/cercados-p1-capa-v2.jpg",
    "postado": "2026-12-13",
-   "video": "/Volumes/PortableSSD/Animation/novas-drive/cercados-pelo-fogo/ep01.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/SERIES-VINDAS-DRIVE-MATEUS/cercados-pelo-fogo/ep01.mp4",
    "eps": [
     {
      "parte": "P1",
      "titulo": "Não Existe Mais Saída",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/novas-drive/cercados-pelo-fogo/ep01.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/SERIES-VINDAS-DRIVE-MATEUS/cercados-pelo-fogo/ep01.mp4"
     }
    ]
   },
@@ -737,14 +737,14 @@
    "img": "img/natalsombrio-p1-capa-v2.jpg",
    "cor": "#E0303C",
    "nota": "Série nova · escolha ENTRAR NO TÚNEL DE MANUTENÇÃO × SE ESCONDER NA SALA DO PAPAI NOEL · 2:18 · no DUDE’S Play 14/12 · capa padrão v2 (título na capa: NO SHOPPING) · trocar a capa no Instagram",
-   "video": "/Volumes/PortableSSD/Animation/novas-drive/natal-sombrio/ep01.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/SERIES-VINDAS-DRIVE-MATEUS/natal-sombrio/ep01.mp4",
    "eps": [
     {
      "parte": "P1",
      "titulo": "Ele Está no Shopping",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/novas-drive/natal-sombrio/ep01.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/SERIES-VINDAS-DRIVE-MATEUS/natal-sombrio/ep01.mp4"
     }
    ],
    "postado": "2026-12-12"
@@ -758,7 +758,7 @@
    "img": "img/enchente-p4-capa.jpg",
    "cor": "#E3342F",
    "nota": "No Instagram 10/12 e no DUDE’S Play 14/12",
-   "video": "/Volumes/PortableSSD/Animation/reels/reel-06-enchente/out/reel-06-enchente-parte4.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/BAIRRO-ALAGADO/out/reel-06-enchente-parte4.mp4",
    "postado": "2026-12-10",
    "eps": [
     {
@@ -766,28 +766,28 @@
      "titulo": "Enchente",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/reels/reel-06-enchente/out/reel-06-enchente-v2.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/BAIRRO-ALAGADO/out/reel-06-enchente-v2.mp4"
     },
     {
      "parte": "P2",
      "titulo": "O Ferro",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/reels/reel-06-enchente/out/reel-06-enchente-parte2-v3.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/BAIRRO-ALAGADO/out/reel-06-enchente-parte2-v3.mp4"
     },
     {
      "parte": "P3",
      "titulo": "A Lanterna",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/reels/reel-06-enchente/out/reel-06-enchente-parte3-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/BAIRRO-ALAGADO/out/reel-06-enchente-parte3-leve.mp4"
     },
     {
      "parte": "P4",
      "titulo": "A Viga",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/reels/reel-06-enchente/out/reel-06-enchente-parte4-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/BAIRRO-ALAGADO/out/reel-06-enchente-parte4-leve.mp4"
     }
    ]
   },
@@ -800,7 +800,7 @@
    "img": "img/zumbido-ep07-capa.jpg",
    "cor": "#E8323C",
    "nota": "No Instagram 10/12 e no DUDE’S Play 14/12",
-   "video": "/Volumes/PortableSSD/Animation/zumbido/out/zumbido-ep07-v4-insta.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/ZUMBIDO/out/zumbido-ep07-v4-insta.mp4",
    "postado": "2026-12-10",
    "eps": [
     {
@@ -808,49 +808,49 @@
      "titulo": "Alerta",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/zumbido/out/zumbido-ep01-3d-v2-25fps-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/ZUMBIDO/out/zumbido-ep01-3d-v2-25fps-leve.mp4"
     },
     {
      "parte": "EP02",
      "titulo": "O Túnel",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/zumbido/out/zumbido-ep02-3d-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/ZUMBIDO/out/zumbido-ep02-3d-leve.mp4"
     },
     {
      "parte": "EP03",
      "titulo": "A Passarela",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/zumbido/out/zumbido-ep03-3d-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/ZUMBIDO/out/zumbido-ep03-3d-leve.mp4"
     },
     {
      "parte": "EP04",
      "titulo": "A Porta Vermelha",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/zumbido/out/zumbido-ep04-3d-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/ZUMBIDO/out/zumbido-ep04-3d-leve.mp4"
     },
     {
      "parte": "EP05",
      "titulo": "O Ônibus Fantasma",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/zumbido/out/zumbido-ep05-3d-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/ZUMBIDO/out/zumbido-ep05-3d-leve.mp4"
     },
     {
      "parte": "EP06",
      "titulo": "A Estrada",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/zumbido/out/zumbido-ep06-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/ZUMBIDO/out/zumbido-ep06-leve.mp4"
     },
     {
      "parte": "EP07",
      "titulo": "O Ônibus de 98",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/zumbido/out/zumbido-ep07-v4-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/ZUMBIDO/out/zumbido-ep07-v4-leve.mp4"
     }
    ]
   },
@@ -863,14 +863,14 @@
    "img": "img/blackout-p1-capa-v2.jpg",
    "cor": "#6096FF",
    "nota": "No Instagram e no DUDE’S Play 09/12 · capa padrão v2 · trocar a capa no Instagram",
-   "video": "/Volumes/PortableSSD/Animation/novas-drive/serie-nova-0812/ep01.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/SERIES-VINDAS-DRIVE-MATEUS/serie-nova-0812/ep01.mp4",
    "eps": [
     {
      "parte": "P1",
      "titulo": "Quando as Luzes se Apagaram",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/novas-drive/serie-nova-0812/ep01.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/SERIES-VINDAS-DRIVE-MATEUS/serie-nova-0812/ep01.mp4"
     }
    ],
    "postado": "2026-12-09"
@@ -884,28 +884,28 @@
    "img": "img/boia-p3-capa.jpg",
    "cor": "#00B2BE",
    "nota": "V3 · no Instagram e no DUDE’S Play 09/12 · escolha PULAR PRO SEU DEDÉ × FICAR NA BOIA",
-   "video": "/Volumes/PortableSSD/Animation/boia/out/boia-ep03-v3.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/BOIA/out/boia-ep03-v3.mp4",
    "eps": [
     {
      "parte": "P1",
      "titulo": "À Deriva",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/boia/out/boia-ep01-v4.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/BOIA/out/boia-ep01-v4.mp4"
     },
     {
      "parte": "P2",
      "titulo": "O Navio",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/boia/out/boia-ep02-v3-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/BOIA/out/boia-ep02-v3-leve.mp4"
     },
     {
      "parte": "P3",
      "titulo": "O Apito",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/boia/out/boia-ep03-v3-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/BOIA/out/boia-ep03-v3-leve.mp4"
     }
    ],
    "postado": "2026-12-09"
@@ -918,7 +918,7 @@
    "estado": "postado",
    "img": "img/gravidade-p2-capa.jpg",
    "cor": "#46C4FF",
-   "video": "/Volumes/PortableSSD/Animation/parque/out/gravidade-ep02-B4.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/GRAVIDADE-ZERO/out/gravidade-ep02-B4.mp4",
    "nota": "B4: física e pescoço corrigidos · no DUDE’S Play 02/12",
    "eps": [
     {
@@ -926,14 +926,14 @@
      "titulo": "Meio Segundo",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/parque/out/gravidade-ep01-meio-segundo-v5.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/GRAVIDADE-ZERO/out/gravidade-ep01-meio-segundo-v5.mp4"
     },
     {
      "parte": "P2",
      "titulo": "Um Braço Só",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/parque/out/gravidade-ep02-B4-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/GRAVIDADE-ZERO/out/gravidade-ep02-B4-leve.mp4"
     }
    ],
    "postado": "2026-12-02"
@@ -946,107 +946,107 @@
    "estado": "postado",
    "nota": "No Instagram 20/12 11:57 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhLK0yKCpIE/)",
    "img": "img/planto-p8-lucas.jpg",
-   "origem": "capas/padrao-novo/finais/duardo.odu/11-plantao-p05-a-laje.jpg",
+   "origem": "FERRAMENTAS/CRIADOR-DE-CAPAS/padrao-novo/finais/duardo.odu/11-plantao-p05-a-laje.jpg",
    "cor": "#39FF88",
-   "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep08 - A Barreira.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/DUDES PLANTAO/PLANTAO Ep08 - A Barreira.mp4",
    "eps": [
     {
      "parte": "P1",
      "titulo": "A Portinhola",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep01-3d-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/out/plantao-ep01-3d-leve.mp4"
     },
     {
      "parte": "P2",
      "titulo": "A Câmera",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep02-3d-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/out/plantao-ep02-3d-leve.mp4"
     },
     {
      "parte": "P3",
      "titulo": "A Viatura",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep03b-v5-3d-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/out/plantao-ep03b-v5-3d-leve.mp4"
     },
     {
      "parte": "P4",
      "titulo": "A Lanterna",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep04 - A Lanterna.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/DUDES PLANTAO/PLANTAO Ep04 - A Lanterna.mp4"
     },
     {
      "parte": "P5",
      "titulo": "A Laje",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep05 - A Laje.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/DUDES PLANTAO/PLANTAO Ep05 - A Laje.mp4"
     },
     {
      "parte": "P6",
      "titulo": "A Escada",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep06 - A Escada.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/DUDES PLANTAO/PLANTAO Ep06 - A Escada.mp4"
     },
     {
      "parte": "P7",
      "titulo": "A Estrada",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep07 - A Estrada.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/DUDES PLANTAO/PLANTAO Ep07 - A Estrada.mp4"
     },
     {
      "parte": "P8",
      "titulo": "A Barreira",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/DUDES PLANTAO/PLANTAO Ep08 - A Barreira.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/DUDES PLANTAO/PLANTAO Ep08 - A Barreira.mp4"
     },
     {
      "parte": "P9",
      "titulo": "A Serra",
      "insta": false,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep09-3d.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/out/plantao-ep09-3d.mp4"
     },
     {
      "parte": "P10",
      "titulo": "A Torre",
      "insta": false,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep10-3d-v6c.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/out/plantao-ep10-3d-v6c.mp4"
     },
     {
      "parte": "P11",
      "titulo": "O Rádio",
      "insta": false,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep11-3d-v9.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/out/plantao-ep11-3d-v9.mp4"
     },
     {
      "parte": "P12",
      "titulo": "A Salva",
      "insta": false,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep12-3d-v7.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/out/plantao-ep12-3d-v7.mp4"
     },
     {
      "parte": "P13",
      "titulo": "No Escuro",
      "insta": false,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/plantao-ep13-3d-v5.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/out/plantao-ep13-3d-v5.mp4"
     },
     {
      "parte": "P14",
      "titulo": "O Voo",
      "insta": false,
      "dudes": false,
-     "video": "/Volumes/PortableSSD/Animation/plantao/out/PLANTÃO Ep14 V5.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PLANTAO/out/PLANTÃO Ep14 V5.mp4"
     }
    ],
    "postado": "2026-12-20",
@@ -1062,7 +1062,7 @@
    "img": "img/cabana-p2.jpg",
    "origem": "PARA-POSTAR-27-11/1-prontos-hoje/reel-02-parte2-capa-v2.jpg",
    "cor": "#C98A4B",
-   "video": "/Volumes/PortableSSD/Animation/reels/reel-02/out/reel-02-parte2-v3.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/CABANA/out/reel-02-parte2-v3.mp4",
    "eps": [
     {
      "parte": "P1",
@@ -1075,7 +1075,7 @@
      "titulo": "Dois Max",
      "insta": true,
      "dudes": false,
-     "video": "/Volumes/PortableSSD/Animation/reels/reel-02/out/reel-02-parte2-v3.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/CABANA/out/reel-02-parte2-v3.mp4"
     }
    ],
    "postado": "2026-11-27",
@@ -1092,14 +1092,14 @@
    "nota": "No @duardo.odu desde 18/11 (https://www.instagram.com/reel/Df4jI9Cpl6L/), 247 mil views em 20/12. A P2 só saiu no @lucas.inmotions.",
    "img": "img/cabana-p1-capa.jpg",
    "cor": "#C98A4B",
-   "video": "/Volumes/PortableSSD/Animation/reels/reel-02/out/reel-02-ptbr-v10.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/CABANA/out/reel-02-ptbr-v10.mp4",
    "eps": [
     {
      "parte": "P1",
      "titulo": "",
      "insta": true,
      "dudes": false,
-     "video": "/Volumes/PortableSSD/Animation/reels/reel-02/out/reel-02-ptbr-v10.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/CABANA/out/reel-02-ptbr-v10.mp4"
     }
    ],
    "postado": "2026-11-18"
@@ -1112,14 +1112,14 @@
    "estado": "postado",
    "img": "img/play-estatua.jpg",
    "cor": "#9CE03C",
-   "video": "/Volumes/PortableSSD/Animation/estatua/out/estatua-ep01-o-ovo-v4.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/ESTATUA/out/estatua-ep01-o-ovo-v4.mp4",
    "eps": [
     {
      "parte": "P1",
      "titulo": "O Ovo",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/estatua/out/estatua-ep01-o-ovo-v4.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/ESTATUA/out/estatua-ep01-o-ovo-v4.mp4"
     }
    ],
    "postado": "2026-11-26",
@@ -1133,14 +1133,14 @@
    "estado": "postado",
    "img": "img/play-interfone.jpg",
    "cor": "#FF6A00",
-   "video": "/Volumes/PortableSSD/Animation/apagao/out/interfone-ep01-doze-zero-quatro-v3.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/INTERFONE/out/interfone-ep01-doze-zero-quatro-v3.mp4",
    "eps": [
     {
      "parte": "P1",
      "titulo": "Doze Zero Quatro",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/apagao/out/interfone-ep01-doze-zero-quatro-v3.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/INTERFONE/out/interfone-ep01-doze-zero-quatro-v3.mp4"
     }
    ],
    "postado": "2026-11-26",
@@ -1155,14 +1155,14 @@
    "nota": "Reel 05",
    "img": "img/play-debaixo.jpg",
    "cor": "#5446BE",
-   "video": "/Volumes/PortableSSD/Animation/reels/reel-05/out/reel-05-ptbr-v4.mp4",
+   "video": "/Volumes/PortableSSD/Animation/FERRAMENTAS/CONTROLE-DE-RENDER/reel-05/out/reel-05-ptbr-v4.mp4",
    "eps": [
     {
      "parte": "P1",
      "titulo": "Não Se Mexe",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/reels/reel-05/out/reel-05-ptbr-v4.mp4"
+     "video": "/Volumes/PortableSSD/Animation/FERRAMENTAS/CONTROLE-DE-RENDER/reel-05/out/reel-05-ptbr-v4.mp4"
     }
    ],
    "postado": "2026-11-25",
@@ -1176,14 +1176,14 @@
    "estado": "postado",
    "img": "img/play-replay.jpg",
    "cor": "#FFD23A",
-   "video": "/Volumes/PortableSSD/Animation/semchao/out/replay-ep01-strike-v2.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/REPLAY/out/replay-ep01-strike-v2.mp4",
    "eps": [
     {
      "parte": "P1",
      "titulo": "Strike",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/semchao/out/replay-ep01-strike-v2.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/REPLAY/out/replay-ep01-strike-v2.mp4"
     }
    ],
    "postado": "2026-11-25",
@@ -1197,42 +1197,42 @@
    "estado": "postado",
    "img": "img/play-linha.jpg",
    "cor": "#FF9A2E",
-   "video": "/Volumes/PortableSSD/Animation/linha/final/leves/FIM-DA-LINHA-Parte5-leve.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/FIM-DA-LINHA/final/leves/FIM-DA-LINHA-Parte5-leve.mp4",
    "eps": [
     {
      "parte": "P1",
      "titulo": "A Circular 00",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/linha/final/leves/FIM-DA-LINHA-Parte1-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/FIM-DA-LINHA/final/leves/FIM-DA-LINHA-Parte1-leve.mp4"
     },
     {
      "parte": "P2",
      "titulo": "A Ponte",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/linha/final/leves/FIM-DA-LINHA-Parte2-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/FIM-DA-LINHA/final/leves/FIM-DA-LINHA-Parte2-leve.mp4"
     },
     {
      "parte": "P3",
      "titulo": "Meia-noite",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/linha/final/leves/FIM-DA-LINHA-Parte3-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/FIM-DA-LINHA/final/leves/FIM-DA-LINHA-Parte3-leve.mp4"
     },
     {
      "parte": "P4",
      "titulo": "A Final",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/linha/final/leves/FIM-DA-LINHA-Parte4-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/FIM-DA-LINHA/final/leves/FIM-DA-LINHA-Parte4-leve.mp4"
     },
     {
      "parte": "P5",
      "titulo": "A Sirene",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/linha/final/leves/FIM-DA-LINHA-Parte5-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/FIM-DA-LINHA/final/leves/FIM-DA-LINHA-Parte5-leve.mp4"
     }
    ],
    "postado": "2026-11-24",
@@ -1246,21 +1246,21 @@
    "estado": "postado",
    "img": "img/play-posto.jpg",
    "cor": "#FF4FA3",
-   "video": "/Volumes/PortableSSD/Animation/posto/out/desaparecido-ep02-eevee-leve.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/DESAPARECIDO/out/desaparecido-ep02-eevee-leve.mp4",
    "eps": [
     {
      "parte": "P1",
      "titulo": "PINHAL 24H",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/posto/out/km47-ep01-eevee-v2-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/DESAPARECIDO/out/km47-ep01-eevee-v2-leve.mp4"
     },
     {
      "parte": "P2",
      "titulo": "LANTERNAS",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/posto/out/desaparecido-ep02-eevee-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/DESAPARECIDO/out/desaparecido-ep02-eevee-leve.mp4"
     }
    ],
    "postado": "2026-11-17",
@@ -1274,21 +1274,21 @@
    "estado": "postado",
    "img": "img/play-rocinha.jpg",
    "cor": "#FF6A3D",
-   "video": "/Volumes/PortableSSD/Animation/rocinha/out/rocinha-ep02-3d-leve.mp4",
+   "video": "/Volumes/PortableSSD/Animation/DAS-SERIES-APAGADAS/rocinha/out/rocinha-ep02-3d-leve.mp4",
    "eps": [
     {
      "parte": "P1",
      "titulo": "A Pipa Cortada",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/rocinha/out/rocinha-ep01-3d-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/DAS-SERIES-APAGADAS/rocinha/out/rocinha-ep01-3d-leve.mp4"
     },
     {
      "parte": "P2",
      "titulo": "A Casa da Vó",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/rocinha/out/rocinha-ep02-3d-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/DAS-SERIES-APAGADAS/rocinha/out/rocinha-ep02-3d-leve.mp4"
     }
    ],
    "postado": "2026-11-16",
@@ -1324,14 +1324,14 @@
    "nota": "Série encerrada · tudo no DUDE’S Play · falta 1 episódio no Instagram",
    "img": "img/play-tabuleiro.jpg",
    "cor": "#FF2440",
-   "video": "/Volumes/PortableSSD/Animation/tabuleiro/out/setima-porta-ep01-3d-leve.mp4",
+   "video": "/Volumes/PortableSSD/Animation/DAS-SERIES-APAGADAS/tabuleiro/out/setima-porta-ep01-3d-leve.mp4",
    "eps": [
     {
      "parte": "P1",
      "titulo": "Canal Sete",
      "insta": false,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/tabuleiro/out/setima-porta-ep01-3d-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/DAS-SERIES-APAGADAS/tabuleiro/out/setima-porta-ep01-3d-leve.mp4"
     }
    ],
    "postado": "2026-11-09",
@@ -1469,7 +1469,7 @@
    "cor": "#E3A24A",
    "img": "img/nevoa-p5.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/duardo/out/nevoa-ep05-v2-3d.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/A-NEVOA/out/nevoa-ep05-v2-3d.mp4",
    "nota": "v2 entregue 16/12 · 1:45 · escolha CORTAR A ESCADA × PUXAR O SÍNDICO · falta você ver"
   },
   {
@@ -1480,7 +1480,7 @@
    "cor": "#EE1844",
    "img": "img/cabana-p3-capa.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/reels/reel-02/out/reel-02-parte3-v2-leve.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/CABANA/out/reel-02-parte3-v2-leve.mp4",
    "nota": "v2 pronta (mata em camadas + o Esguio longe) · falta você ver"
   },
   {
@@ -1491,7 +1491,7 @@
    "cor": "#EE1844",
    "img": "img/cabana-p4-capa.jpg",
    "estado": "esperando",
-   "video": "/Volumes/PortableSSD/Animation/reels/reel-02/out/reel-02-parte4-leve.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/CABANA/out/reel-02-parte4-leve.mp4",
    "nota": "pronta 17/12 · 50 s · ENTRAR NO BARCO × CORRER PELA MARGEM · falta você ver",
    "fazendo": "P4 v2 entregue (roteiro novo)",
    "desde": "2026-12-17T12:55"
@@ -1504,7 +1504,7 @@
    "cor": "#E3A24A",
    "img": "img/nevoa-p6.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/duardo/out/nevoa-ep06-v2-3d.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/A-NEVOA/out/nevoa-ep06-v2-3d.mp4",
    "nota": "v2 entregue 16/12 · 1:56 · final da série (TEMPORADA 2?) · falta você ver"
   },
   {
@@ -1515,7 +1515,7 @@
    "cor": "#E8323C",
    "img": "img/zumbido-ep08-capa-v2.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/zumbido/out/zumbido-ep08-v2.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/ZUMBIDO/out/zumbido-ep08-v2.mp4",
    "nota": "v2 refeito 16/12: cópias imitando vocês; esperando ok do CEO"
   },
   {
@@ -1526,7 +1526,7 @@
    "cor": "#E8323C",
    "img": "img/zumbido-ep09-capa-v2.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/zumbido/out/zumbido-ep09-v3.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/ZUMBIDO/out/zumbido-ep09-v3.mp4",
    "nota": "v3 FINAL refeito 16/12; esperando ok do CEO"
   },
   {
@@ -1537,7 +1537,7 @@
    "cor": "#D9483B",
    "img": "img/ultima-p2-capa.jpg",
    "estado": "postado",
-   "video": "/Volumes/PortableSSD/Animation/cinema/out/ultima-sessao-ep02-o-desabamento-v4.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/ULTIMA-SESSAO/out/ultima-sessao-ep02-o-desabamento-v4.mp4",
    "nota": "No Instagram 20/12 17:00 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhLtfvQzgxk/)",
    "conta": "lucas",
    "postado": "2026-12-20",
@@ -1547,14 +1547,14 @@
      "titulo": "As Portas do Belvedere",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/cinema/out/ultima-sessao-ep01-as-portas-v6-leve.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/ULTIMA-SESSAO/out/ultima-sessao-ep01-as-portas-v6-leve.mp4"
     },
     {
      "parte": "P2",
      "titulo": "O Desabamento",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/cinema/out/ultima-sessao-ep02-o-desabamento-v4.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/ULTIMA-SESSAO/out/ultima-sessao-ep02-o-desabamento-v4.mp4"
     }
    ]
   },
@@ -1566,7 +1566,7 @@
    "cor": "#F0BE3C",
    "img": "img/cadeira-p01-capa.jpg",
    "estado": "postado",
-   "video": "/Volumes/PortableSSD/Animation/cadeira/out/cadeira-ep01-v3.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/A-CADEIRA/out/cadeira-ep01-v3.mp4",
    "conta": "lucas",
    "nota": "No Instagram 17/12 17:01 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhD_RRnvqkj/)",
    "postado": "2026-12-17",
@@ -1576,7 +1576,7 @@
      "titulo": "O Maestro",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/cadeira/out/cadeira-ep01-v3.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/A-CADEIRA/out/cadeira-ep01-v3.mp4"
     }
    ]
   },
@@ -1588,7 +1588,7 @@
    "cor": "#FF2EAA",
    "img": "img/tinta-p01-capa.jpg",
    "estado": "postado",
-   "video": "/Volumes/PortableSSD/Animation/tintaviva/out/tintaviva-ep01-v3.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/TINTA/out/tintaviva-ep01-v3.mp4",
    "postado": "2026-12-17",
    "eps": [
     {
@@ -1596,7 +1596,7 @@
      "titulo": "A Mancha",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/tintaviva/out/tintaviva-ep01-v3.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/TINTA/out/tintaviva-ep01-v3.mp4"
     }
    ],
    "nota": "No Instagram 17/12 19:04 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhENVmLOAep/)"
@@ -1609,7 +1609,7 @@
    "cor": "#FF4FA3",
    "img": "img/desaparecido-p3-capa.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/posto/out/desaparecido-ep03-a-porta-leve.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/DESAPARECIDO/out/desaparecido-ep03-a-porta-leve.mp4",
    "nota": "pronta 17/12 · 80 s · SAIR AGORA × FICAR NO ESCURO · falta você ver"
   },
   {
@@ -1620,7 +1620,7 @@
    "cor": "#EE1844",
    "img": "img/cabana-p5-capa.jpg",
    "estado": "esperando",
-   "video": "/Volumes/PortableSSD/Animation/reels/reel-02/out/reel-02-parte5-leve.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/CABANA/out/reel-02-parte5-leve.mp4",
    "nota": "FINAL da série · pronta 17/12 · 57 s · VOCÊ VENCEU + TEMPORADA 2? · falta você ver",
    "fazendo": "P5 v2 FINAL entregue (holofotes + fuga de van)",
    "desde": "2026-12-17T12:59"
@@ -1635,7 +1635,7 @@
    "estado": "esperando",
    "fazendo": "P4 Diesel pronta: vídeo leve + capa (não agendada)",
    "desde": "2026-12-17T12:37",
-   "video": "/Volumes/PortableSSD/Animation/posto/out/desaparecido-ep04-diesel-leve.mp4"
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/DESAPARECIDO/out/desaparecido-ep04-diesel-leve.mp4"
   },
   {
    "secao": "criado",
@@ -1647,7 +1647,7 @@
    "estado": "esperando",
    "fazendo": "Ep01 v1 pronto com capa; aguardando ok do CEO",
    "desde": "2026-12-17T13:25",
-   "video": "/Volumes/PortableSSD/Animation/piscina/out/regras-ep01-v1.mp4"
+   "video": "/Volumes/PortableSSD/Animation/VIDEO-AINDA-NAO-POSTADO/regras-ep01-v1.mp4"
   },
   {
    "secao": "criado",
@@ -1659,7 +1659,7 @@
    "estado": "esperando",
    "fazendo": "P5 6H12 (final) pronta: VOCÊ VENCEU + pista + TEMPORADA 2?",
    "desde": "2026-12-17T12:46",
-   "video": "/Volumes/PortableSSD/Animation/posto/out/desaparecido-ep05-6h12-leve.mp4"
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/DESAPARECIDO/out/desaparecido-ep05-6h12-leve.mp4"
   },
   {
    "secao": "postadas",
@@ -1669,7 +1669,7 @@
    "cor": "#FF5C14",
    "img": "img/gincana-p01-capa.jpg",
    "estado": "postado",
-   "video": "/Volumes/PortableSSD/Animation/gincana/out/gincana-ep01-v2.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/A-GINCANA/out/gincana-ep01-v2.mp4",
    "conta": "duardo",
    "nota": "No Instagram 18/12 21:05 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhG_0bwsF2c/)",
    "postado": "2026-12-18",
@@ -1679,7 +1679,7 @@
      "titulo": "A Gincana",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/gincana/out/gincana-ep01-v2.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/A-GINCANA/out/gincana-ep01-v2.mp4"
     }
    ]
   },
@@ -1691,7 +1691,7 @@
    "cor": "#EE1844",
    "img": "img/jesus-p10-a-margarida.jpg",
    "estado": "postado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-11/out/jesus-p10-a-margarida.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-11/out/jesus-p10-a-margarida.mp4",
    "nota": "No Instagram 20/12 12:03 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhLLgkPAWKk/)",
    "conta": "duardo",
    "postado": "2026-12-20",
@@ -1705,7 +1705,7 @@
      "titulo": "Carro Velho",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/excecao/video-04/out/video-excecao-04.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-04/out/video-excecao-04.mp4"
     },
     {
      "parte": "P5",
@@ -1716,28 +1716,28 @@
      "titulo": "A Sala",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/excecao/video-07/out/video-excecao-07.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-07/out/video-excecao-07.mp4"
     },
     {
      "parte": "P8",
      "titulo": "A Trilha",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/excecao/video-09/out/jesus-p08-a-trilha.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-09/out/jesus-p08-a-trilha.mp4"
     },
     {
      "parte": "P10",
      "titulo": "A Margarida",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/excecao/video-11/out/jesus-p10-a-margarida.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-11/out/jesus-p10-a-margarida.mp4"
     },
     {
      "parte": "P11",
      "titulo": "Fornada Nova",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/excecao/video-12/out/jesus-p11-fornada-nova.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-12/out/jesus-p11-fornada-nova.mp4"
     }
    ]
   },
@@ -1749,7 +1749,7 @@
    "cor": "#EE1844",
    "img": "img/jesus-p12-a-pipa.jpg",
    "estado": "postado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-13/out/jesus-p12-a-pipa.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-13/out/jesus-p12-a-pipa.mp4",
    "nota": "No Instagram 19/12 13:58 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhIzz7xBJ8X/)",
    "conta": "lucas",
    "postado": "2026-12-19",
@@ -1767,28 +1767,28 @@
      "titulo": "A Conta",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/excecao/video-03/out/video-excecao-03.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-03/out/video-excecao-03.mp4"
     },
     {
      "parte": "P7",
      "titulo": "A Mala",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/excecao/video-08/out/jesus-p07-a-mala.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-08/out/jesus-p07-a-mala.mp4"
     },
     {
      "parte": "P9",
      "titulo": "Dois Cafés",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/excecao/video-10/out/jesus-p09-dois-cafes.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-10/out/jesus-p09-dois-cafes.mp4"
     },
     {
      "parte": "P12",
      "titulo": "A Pipa",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/excecao/video-13/out/jesus-p12-a-pipa.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-13/out/jesus-p12-a-pipa.mp4"
     }
    ]
   },
@@ -1801,7 +1801,7 @@
    "img": "img/copocerto-p01-capa.jpg",
    "estado": "postado",
    "nota": "No Instagram 18/12 12:06 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhGCRflOcaI/)",
-   "video": "/Volumes/PortableSSD/Animation/copos/out/copo-certo-p1-final-v2.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/COPO-CERTO/out/copo-certo-p1-final-v2.mp4",
    "conta": "duardo",
    "postado": "2026-12-18",
    "eps": [
@@ -1810,7 +1810,7 @@
      "titulo": "A Troca",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/copos/out/copo-certo-p1-final-v2.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/COPO-CERTO/out/copo-certo-p1-final-v2.mp4"
     }
    ]
   },
@@ -1822,7 +1822,7 @@
    "cor": "#EE1844",
    "img": "img/jesus-p14-o-farol.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-15/out/jesus-p14-o-farol.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-15/out/jesus-p14-o-farol.mp4",
    "nota": "Pronto: mp4, leve e capa"
   },
   {
@@ -1833,7 +1833,7 @@
    "cor": "#EE1844",
    "img": "img/jesus-p13-o-ipe.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-14/out/jesus-p13-o-ipe.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-14/out/jesus-p13-o-ipe.mp4",
    "nota": "Pronto: mp4, leve e capa"
   },
   {
@@ -1844,7 +1844,7 @@
    "cor": "#EE1844",
    "img": "img/jesus-p16-a-poda.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-17/out/jesus-p16-a-poda.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-17/out/jesus-p16-a-poda.mp4",
    "nota": "Pronto: mp4, leve e capa"
   },
   {
@@ -1855,7 +1855,7 @@
    "cor": "#EE1844",
    "img": "img/jesus-p15-a-bicicleta.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-16/out/jesus-p15-a-bicicleta.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-16/out/jesus-p15-a-bicicleta.mp4",
    "nota": "Pronto: mp4, leve e capa"
   },
   {
@@ -1866,7 +1866,7 @@
    "cor": "#EE1844",
    "img": "img/jesus-p17-a-costura.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-18/out/jesus-p17-a-costura.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-18/out/jesus-p17-a-costura.mp4",
    "nota": "Pronto: mp4, leve e capa"
   },
   {
@@ -1877,7 +1877,7 @@
    "cor": "#EE1844",
    "img": "img/jesus-p19-o-colete.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-20/out/jesus-p19-o-colete.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-20/out/jesus-p19-o-colete.mp4",
    "nota": "Pronto: mp4, leve e capa"
   },
   {
@@ -1888,7 +1888,7 @@
    "cor": "#EE1844",
    "img": "img/jesus-p18-a-pilha.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-19/out/jesus-p18-a-pilha.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-19/out/jesus-p18-a-pilha.mp4",
    "nota": "Pronto: mp4, leve e capa"
   },
   {
@@ -1899,7 +1899,7 @@
    "cor": "#EE1844",
    "img": "img/jesus-p20-tres-da-manha.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-21/out/jesus-p20-tres-da-manha.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-21/out/jesus-p20-tres-da-manha.mp4",
    "nota": "Pronto: mp4, leve e capa"
   },
   {
@@ -1910,7 +1910,7 @@
    "cor": "#EE1844",
    "img": "img/jesus-p21-o-radio.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-22/out/jesus-p21-o-radio.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-22/out/jesus-p21-o-radio.mp4",
    "nota": "Pronto: mp4, leve e capa"
   },
   {
@@ -1921,7 +1921,7 @@
    "cor": "#EE1844",
    "img": "img/jesus-p22-o-lago.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-23/out/jesus-p22-o-lago.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-23/out/jesus-p22-o-lago.mp4",
    "nota": "Pronto: mp4, leve e capa"
   },
   {
@@ -1932,7 +1932,7 @@
    "cor": "#EE1844",
    "img": "img/jesus-p23-o-barro.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-24/out/jesus-p23-o-barro.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-24/out/jesus-p23-o-barro.mp4",
    "nota": "Pronto: mp4, leve e capa"
   },
   {
@@ -1943,7 +1943,7 @@
    "cor": "#EE1844",
    "img": "img/jesus-p24-a-raia.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-25/out/jesus-p24-a-raia.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-25/out/jesus-p24-a-raia.mp4",
    "nota": "Pronto: mp4, leve e capa"
   },
   {
@@ -1954,7 +1954,7 @@
    "cor": "#EE1844",
    "img": "img/jesus-p25-a-chave.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-26/out/jesus-p25-a-chave.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-26/out/jesus-p25-a-chave.mp4",
    "nota": "Pronto: mp4, leve e capa"
   },
   {
@@ -1965,7 +1965,7 @@
    "cor": "#EE1844",
    "img": "img/jesus-p26-a-tomada.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-27/out/jesus-p26-a-tomada.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-27/out/jesus-p26-a-tomada.mp4",
    "nota": "Pronto: mp4, leve e capa"
   },
   {
@@ -1976,7 +1976,7 @@
    "cor": "#EE1844",
    "img": "img/jesus-p27-o-relogio.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-28/out/jesus-p27-o-relogio.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-28/out/jesus-p27-o-relogio.mp4",
    "nota": "Pronto: mp4, leve e capa"
   },
   {
@@ -1987,7 +1987,7 @@
    "cor": "#EE1844",
    "img": "img/jesus-p28-o-alicerce.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-29/out/jesus-p28-o-alicerce.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-29/out/jesus-p28-o-alicerce.mp4",
    "nota": "Pronto: mp4, leve e capa"
   },
   {
@@ -1998,7 +1998,7 @@
    "cor": "#EE1844",
    "img": "img/jesus-p29-o-aviao.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-30/out/jesus-p29-o-aviao.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-30/out/jesus-p29-o-aviao.mp4",
    "nota": "Pronto (1 dúvida: avião do plano 10 pode estar de cabeça pra baixo)"
   },
   {
@@ -2009,7 +2009,7 @@
    "cor": "#EE1844",
    "img": "img/jesus-p30-as-estrelas.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-31/out/jesus-p30-as-estrelas.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-31/out/jesus-p30-as-estrelas.mp4",
    "nota": "Pronto: mp4, leve e capa"
   },
   {
@@ -2020,7 +2020,7 @@
    "cor": "#EE1844",
    "img": "img/jesus-p31-o-violao.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-32/out/jesus-p31-o-violao.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-32/out/jesus-p31-o-violao.mp4",
    "nota": "Pronto: mp4, leve e capa"
   },
   {
@@ -2031,7 +2031,7 @@
    "cor": "#EE1844",
    "img": "img/jesus-p32-o-giz.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/excecao/video-33/out/jesus-p32-o-giz.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/JESUS/video-33/out/jesus-p32-o-giz.mp4",
    "nota": "Pronto: mp4, leve e capa"
   },
   {
@@ -2042,7 +2042,7 @@
    "cor": "#EE1844",
    "img": "img/naodesca-p02-capa.jpg",
    "estado": "postado",
-   "video": "/Volumes/PortableSSD/Animation/roda/out/naodesca-ep02-v2.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/NAO-DESCA/out/naodesca-ep02-v2.mp4",
    "nota": "No Instagram 20/12 17:06 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhLuLfITsHX/)",
    "conta": "duardo",
    "postado": "2026-12-20",
@@ -2052,14 +2052,14 @@
      "titulo": "O Alerta",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/roda/out/naodesca-ep01-v2.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/NAO-DESCA/out/naodesca-ep01-v2.mp4"
     },
     {
      "parte": "P2",
      "titulo": "O Salto",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/roda/out/naodesca-ep02-v2.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/NAO-DESCA/out/naodesca-ep02-v2.mp4"
     }
    ]
   },
@@ -2072,7 +2072,7 @@
    "img": "img/naopara-p2-capa.jpg",
    "estado": "postado",
    "conta": "duardo",
-   "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep02-v3.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/NAO-PARA/out/naopara-ep02-v3.mp4",
    "nota": "No Instagram 20/12 19:04 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhL7pMGhLs7/)",
    "eps": [
     {
@@ -2080,14 +2080,14 @@
      "titulo": "Meio-Dia",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep01-v2.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/NAO-PARA/out/naopara-ep01-v2.mp4"
     },
     {
      "parte": "P2",
      "titulo": "A Boca",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/asfalto/out/naopara-ep02-v3.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/NAO-PARA/out/naopara-ep02-v3.mp4"
     }
    ],
    "postado": "2026-12-20"
@@ -2100,19 +2100,21 @@
    "cor": "#C6B4FF",
    "img": "img/pedagua-ep01-capa.jpg",
    "estado": "criado",
-   "video": "/Volumes/PortableSSD/Animation/casarao/out/pa01-v1.mp4",
-   "nota": "Ep01 'O Janelão' pronto com capa (casarao/final/capa-ep01.png)"
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/PE-DAGUA/out/pa01-v1.mp4",
+   "nota": "Ep01 'O Janelão' pronto com capa (ANIMACOES/PE-DAGUA/final/capa-ep01.png)"
   },
   {
-   "secao": "criado",
-   "serie": "A RAJADA",
+   "secao": "prontos",
+   "serie": "BALÃO",
    "parte": "P1",
-   "titulo": "A Rajada",
-   "cor": "#EE1844",
-   "img": "",
-   "estado": "esperando",
-   "fazendo": "vídeo Blender 77 s pronto para comparar com o de 75 s",
-   "desde": "2026-12-23T15:26"
+   "titulo": "A Corda",
+   "cor": "#EE2830",
+   "img": "img/balao-p01-capa.jpg",
+   "estado": "pronto",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/A-RAJADA/blender/imagens/ep01-blender-77s-24fps.mp4",
+   "agenda": "2026-12-24T14:30",
+   "conta": "duardo",
+   "nota": "24 fps aprovado · AGENDADO pela API no @conta: 24/12 às 14h30 (legenda: Balão Epi: 01 #fyp #pov #viralreels)"
   },
   {
    "secao": "criado",
@@ -2133,7 +2135,7 @@
    "cor": "#2BC845",
    "img": "img/revoada-p04-capa.jpg",
    "estado": "postado",
-   "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep04-final.mp4",
+   "video": "/Volumes/PortableSSD/Animation/ANIMACOES/REVOADA/out/revoada-ep04-final.mp4",
    "nota": "No Instagram 22/12 19:45 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhRJ7OVPT36/)",
    "postado": "2026-12-22",
    "eps": [
@@ -2142,28 +2144,28 @@
      "titulo": "A Linha",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep01-v3.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/REVOADA/out/revoada-ep01-v3.mp4"
     },
     {
      "parte": "P2",
      "titulo": "O Ninho",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep02-v3.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/REVOADA/out/revoada-ep02-v3.mp4"
     },
     {
      "parte": "P3",
      "titulo": "As Gaiolas",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep03-v1.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/REVOADA/out/revoada-ep03-v1.mp4"
     },
     {
      "parte": "P4",
      "titulo": "O Bando",
      "insta": true,
      "dudes": true,
-     "video": "/Volumes/PortableSSD/Animation/revoada/out/revoada-ep04-final.mp4"
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/REVOADA/out/revoada-ep04-final.mp4"
     }
    ]
   },
@@ -2368,48 +2370,8 @@
    "lucas"
   ]
  },
- "atualizado_por": "Claude",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
-  {
-   "quando": "2026-12-01T19:12",
-   "conta": "duardo",
-   "serie": "OLHO DO FURACÃO",
-   "parte": "P1",
-   "titulo": "",
-   "status": "publicado",
-   "link": "https://www.instagram.com/reel/DgbBUzXpcs0/",
-   "origem": "instagram"
-  },
-  {
-   "quando": "2026-12-01T19:15",
-   "conta": "lucas",
-   "serie": "MIGALHA",
-   "parte": "P4",
-   "titulo": "",
-   "status": "publicado",
-   "link": "https://www.instagram.com/reel/DgbBxJMRz9p/",
-   "origem": "instagram"
-  },
-  {
-   "quando": "2026-12-02T19:11",
-   "conta": "duardo",
-   "serie": "GRAVIDADE ZERO",
-   "parte": "P2",
-   "titulo": "",
-   "status": "publicado",
-   "link": "https://www.instagram.com/reel/DgdmAvmJ-tv/",
-   "origem": "instagram"
-  },
-  {
-   "quando": "2026-12-02T19:13",
-   "conta": "lucas",
-   "serie": "ENCHENTE",
-   "parte": "P3",
-   "titulo": "",
-   "status": "publicado",
-   "link": "https://www.instagram.com/reel/DgdmVGvBrQf/",
-   "origem": "instagram"
-  },
   {
    "quando": "2026-12-03T14:12",
    "conta": "duardo",
@@ -2443,7 +2405,7 @@
   {
    "quando": "2026-12-03T19:14",
    "conta": "lucas",
-   "serie": "PLANTÃO",
+   "serie": "PLANTAO",
    "parte": "P3",
    "titulo": "",
    "status": "publicado",
@@ -2659,8 +2621,7 @@
    "status": "publicado",
    "link": "https://www.instagram.com/reel/DhBazDEKmG9/",
    "origem": "agenda",
-   "id": "entreestacoes-p04",
-   "img": "img/cal-entreestacoes-p04.jpg"
+   "id": "entreestacoes-p04"
   },
   {
    "quando": "2026-12-16T17:00",
@@ -2683,8 +2644,7 @@
    "status": "publicado",
    "link": "https://www.instagram.com/reel/DhBoTiDTgjH/",
    "origem": "agenda",
-   "id": "pontocego-p04",
-   "img": "img/cal-pontocego-p04.jpg"
+   "id": "pontocego-p04"
   },
   {
    "quando": "2026-12-16T19:00",
@@ -2695,8 +2655,7 @@
    "status": "publicado",
    "link": "https://www.instagram.com/reel/DhBnyeNhLAX/",
    "origem": "agenda",
-   "id": "batatinha-p02",
-   "img": "img/cal-batatinha-p02.jpg"
+   "id": "batatinha-p02"
   },
   {
    "quando": "2026-12-17T12:00",
@@ -2707,8 +2666,7 @@
    "status": "publicado",
    "link": "https://www.instagram.com/reel/DhDdf_BqNEX/",
    "origem": "agenda",
-   "id": "pontocego-p05",
-   "img": "img/cal-pontocego-p05.jpg"
+   "id": "pontocego-p05"
   },
   {
    "quando": "2026-12-17T12:00",
@@ -2719,8 +2677,7 @@
    "status": "publicado",
    "link": "https://www.instagram.com/reel/DhDc5x0tbuK/",
    "origem": "agenda",
-   "id": "batatinha-p03",
-   "img": "img/cal-batatinha-p03.jpg"
+   "id": "batatinha-p03"
   },
   {
    "quando": "2026-12-17T17:00",
@@ -2731,8 +2688,7 @@
    "status": "publicado",
    "link": "https://www.instagram.com/reel/DhD_2-btU8F/",
    "origem": "agenda",
-   "id": "entreestacoes-p05",
-   "img": "img/cal-entreestacoes-p05.jpg"
+   "id": "entreestacoes-p05"
   },
   {
    "quando": "2026-12-17T17:00",
@@ -2887,8 +2843,7 @@
    "status": "publicado",
    "link": "https://www.instagram.com/reel/DhGxn00B2D9/",
    "origem": "agenda",
-   "id": "batatinha-p04",
-   "img": "img/cal-batatinha-p04.jpg"
+   "id": "batatinha-p04"
   },
   {
    "quando": "2026-12-18T21:00",
@@ -2935,8 +2890,7 @@
    "status": "publicado",
    "link": "https://www.instagram.com/reel/DhImUFihqYV/",
    "origem": "agenda",
-   "id": "furacao-p02",
-   "img": "img/cal-furacao-p02.jpg"
+   "id": "furacao-p02"
   },
   {
    "quando": "2026-12-19T14:00",
@@ -2983,8 +2937,7 @@
    "status": "publicado",
    "link": "https://www.instagram.com/reel/DhJIsJxOA0d/",
    "origem": "agenda",
-   "id": "batatinha-p05",
-   "img": "img/cal-batatinha-p05.jpg"
+   "id": "batatinha-p05"
   },
   {
    "quando": "2026-12-19T19:00",
@@ -3143,7 +3096,7 @@
   {
    "quando": "2026-12-22T19:11",
    "conta": "duardo",
-   "serie": "PLANTÃO",
+   "serie": "PLANTAO",
    "parte": "P15",
    "titulo": "",
    "status": "publicado",
@@ -3153,7 +3106,7 @@
   {
    "quando": "2026-12-22T19:27",
    "conta": "duardo",
-   "serie": "PLANTÃO",
+   "serie": "PLANTAO",
    "parte": "P15",
    "titulo": "",
    "status": "publicado",
@@ -3171,6 +3124,18 @@
    "origem": "agenda",
    "id": "revoada-p04",
    "img": "img/cal-revoada-p04.jpg"
+  },
+  {
+   "quando": "2026-12-24T14:30",
+   "conta": "duardo",
+   "serie": "BALÃO",
+   "parte": "P1",
+   "titulo": "A Corda",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DhVwG6jptsx/",
+   "origem": "agenda",
+   "id": "balao-p01",
+   "img": "img/cal-balao-p01.jpg"
   }
  ]
 }

@@ -56,11 +56,11 @@ Todo episódio que já tem vídeo TEM que ter capa no cartão (`img`). O último
 
 ## Painel AO VIVO (regra do CEO 16/12)
 Toda sessão atualiza o cartão do episódio no painel a CADA troca de etapa, para o CEO ver em tempo real o que está acontecendo:
-`python3 /Volumes/PortableSSD/Animation/postagens-dudes/status.py "<SÉRIE>" <PARTE> <etapa> "<frase curta>"`
+`python3 /Volumes/PortableSSD/Animation/SISTEMA/PAINEL-DE-POSTAGENS/status.py "<SÉRIE>" <PARTE> <etapa> "<frase curta>"`
 Etapas: roteiro · vozes · codigo (cena 3D) · som · doublecheck · renderizando · capa · esperando (diga o quê) · criado/analise (entregou; limpa a linha ao vivo).
 Ao entregar: `... analise "" --video <mp4>` (ou `criado` se for a 1ª versão). Nunca deixar o cartão dizendo "renderizando" depois que acabou.
 
 ## DUDE'S Play 1 h antes (16/12)
 @lucas.inmotions publica 5 min antes do horário (evita colisão com @duardo): agendado 12h sai 11:55; o @duardo.odu sai no horário. Os dois publicadores rodam a cada 5 min.
 
-Todo episódio agendado no Instagram entra também no Play 1 hora antes: item em `/Volumes/PortableSSD/Animation/plantao/conexoes/play-fila.json` (o launchd `play_publicar.py` publica sozinho).
+Todo episódio agendado no Instagram entra também no Play 1 hora antes: item em `/Volumes/PortableSSD/Animation/SISTEMA/CONEXAO-META/play-fila.json` (o launchd `play_publicar.py` publica sozinho).
