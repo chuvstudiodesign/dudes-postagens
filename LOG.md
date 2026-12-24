@@ -2,6 +2,15 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-24 14:36 · Agendador do Mac
+BALÃO P1 postado no @duardo.odu (agendador)
+
+- BALÃO P1 [duardo]: prontos → postadas
+- BALÃO P1 [duardo]: agenda '2026-12-24T14:30' → ''
+- BALÃO P1 [duardo]: postado '' → '2026-12-24'
+- BALÃO P1 [duardo]: nota '24 fps aprovado · AGENDADO pela API no @conta: 24/12 às 14h30 (legenda: Balão Epi: 01 #fyp #pov #viralreels)' → 'No Instagram 24/12 14:35 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhVwG6jptsx/)'
+- BALÃO P1 [duardo]: episódio P1 entrou na lista
+
 ## 2026-12-24 14:35 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 

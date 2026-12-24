@@ -12,7 +12,7 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-24T14:35",
+ "atualizado": "2026-12-24T14:36",
  "itens": [
   {
    "secao": "criado",
@@ -2104,17 +2104,26 @@
    "nota": "Ep01 'O Janelão' pronto com capa (ANIMACOES/PE-DAGUA/final/capa-ep01.png)"
   },
   {
-   "secao": "prontos",
+   "secao": "postadas",
    "serie": "BALÃO",
    "parte": "P1",
    "titulo": "A Corda",
    "cor": "#EE2830",
    "img": "img/balao-p01-capa.jpg",
-   "estado": "pronto",
+   "estado": "postado",
    "video": "/Volumes/PortableSSD/Animation/ANIMACOES/A-RAJADA/blender/imagens/ep01-blender-77s-24fps.mp4",
-   "agenda": "2026-12-24T14:30",
    "conta": "duardo",
-   "nota": "24 fps aprovado · AGENDADO pela API no @conta: 24/12 às 14h30 (legenda: Balão Epi: 01 #fyp #pov #viralreels)"
+   "nota": "No Instagram 24/12 14:35 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhVwG6jptsx/)",
+   "postado": "2026-12-24",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "A Corda",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/A-RAJADA/blender/imagens/ep01-blender-77s-24fps.mp4"
+    }
+   ]
   },
   {
    "secao": "criado",
