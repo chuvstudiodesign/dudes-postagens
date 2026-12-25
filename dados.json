@@ -2417,58 +2417,8 @@
    "lucas"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
-  {
-   "quando": "2026-12-03T14:12",
-   "conta": "duardo",
-   "serie": "BOIA",
-   "parte": "P2",
-   "titulo": "",
-   "status": "publicado",
-   "link": "https://www.instagram.com/reel/Dgfoq6TJ_oL/",
-   "origem": "instagram"
-  },
-  {
-   "quando": "2026-12-03T14:13",
-   "conta": "lucas",
-   "serie": "ÚLTIMA SESSÃO",
-   "parte": "P1",
-   "titulo": "",
-   "status": "publicado",
-   "link": "https://www.instagram.com/reel/DgfozxItQkv/",
-   "origem": "instagram"
-  },
-  {
-   "quando": "2026-12-03T19:05",
-   "conta": "duardo",
-   "serie": "PONTO CEGO",
-   "parte": "P3",
-   "titulo": "",
-   "status": "publicado",
-   "link": "https://www.instagram.com/reel/DggKPLepLT5/",
-   "origem": "instagram"
-  },
-  {
-   "quando": "2026-12-03T19:14",
-   "conta": "lucas",
-   "serie": "PLANTAO",
-   "parte": "P3",
-   "titulo": "",
-   "status": "publicado",
-   "link": "https://www.instagram.com/reel/DggLNENB9Ba/",
-   "origem": "instagram"
-  },
-  {
-   "quando": "2026-12-03T21:33",
-   "conta": "lucas",
-   "serie": "OLHO DO FURACÃO",
-   "parte": "P1",
-   "titulo": "",
-   "status": "publicado",
-   "link": "https://www.instagram.com/reel/DggbIwTNb0j/",
-   "origem": "instagram"
-  },
   {
    "quando": "2026-12-06T16:33",
    "conta": "duardo",
@@ -3143,7 +3093,7 @@
   {
    "quando": "2026-12-22T19:11",
    "conta": "duardo",
-   "serie": "PLANTAO",
+   "serie": "PLANTÃO",
    "parte": "P15",
    "titulo": "",
    "status": "publicado",
@@ -3153,7 +3103,7 @@
   {
    "quando": "2026-12-22T19:27",
    "conta": "duardo",
-   "serie": "PLANTAO",
+   "serie": "PLANTÃO",
    "parte": "P15",
    "titulo": "",
    "status": "publicado",
@@ -3195,6 +3145,28 @@
    "origem": "agenda",
    "id": "obalao-lucas-p01",
    "img": "img/cal-obalao-lucas-p01.jpg"
+  },
+  {
+   "quando": "2026-12-24T18:43",
+   "conta": "duardo",
+   "serie": "(sem série)",
+   "parte": "",
+   "titulo": "Comenta Grupo. 🍿\nPlantão 15 já está disponível completo no p",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DhWMKmgpczh/",
+   "origem": "instagram"
+  },
+  {
+   "quando": "2026-12-25T19:00",
+   "conta": "duardo",
+   "serie": "RODOVIA PARADA",
+   "parte": "P1",
+   "titulo": "Sua Placa",
+   "status": "agendado",
+   "link": null,
+   "origem": "agenda",
+   "id": "rodovia-p01",
+   "img": "img/cal-rodovia-p01.jpg"
   }
  ]
 }
