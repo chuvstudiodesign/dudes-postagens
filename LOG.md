@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-25 18:25 · Lucas (Claude)
+RODOVIA PARADA P1 agendado no @duardo.odu hoje às 19h
+
+- novo: RODOVIA PARADA P1 [duardo] em prontos
+
 ## 2026-12-24 18:30 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
