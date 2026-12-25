@@ -2,6 +2,15 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-25 19:04 · Agendador do Mac
+RODOVIA PARADA P1 postado no @duardo.odu (agendador)
+
+- RODOVIA PARADA P1 [duardo]: prontos → postadas
+- RODOVIA PARADA P1 [duardo]: agenda '2026-12-25T19:00' → ''
+- RODOVIA PARADA P1 [duardo]: postado '' → '2026-12-25'
+- RODOVIA PARADA P1 [duardo]: nota 'V2 (Blender) aprovada · AGENDADO pela API no @duardo.odu: 25/12 às 19h (legenda: Rodovia Parada Epi: 01 #fyp #pov #viralreels)' → 'No Instagram 25/12 19:04 no @duardo.odu pelo agendador do Mac (https://www.instagram.com/reel/DhYzpoJOYxb/)'
+- RODOVIA PARADA P1 [duardo]: episódio P1 entrou na lista
+
 ## 2026-12-25 18:25 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
