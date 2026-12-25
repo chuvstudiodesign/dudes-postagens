@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-25 19:06 · Lucas (Claude)
+DOIS ANOS DE CHUVA P1 indo para o @lucas.inmotions agora
+
+- novo: DOIS ANOS DE CHUVA P1 [lucas] em prontos
+
 ## 2026-12-25 19:04 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
