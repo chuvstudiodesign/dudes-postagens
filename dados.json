@@ -12,19 +12,29 @@
   "eps: lista de episódios do botão +. Os cartões de produção/análise/prontos usam a lista do cartão postado da mesma série e conta.",
   "A aba 'Agendado' é só visual e se monta sozinha: mostra os cartões de 'prontos' que têm 'agenda' ou que estão agendados no 'calendario' (agendador do Mac), e também os episódios agendados no 'calendario' que não têm cartão (ex.: PLANTÃO P6–P14). Não existe secao 'agendado': quem agenda continua usando 'prontos' + 'agenda', como antes."
  ],
- "atualizado": "2026-12-25T19:06",
+ "atualizado": "2026-12-25T19:08",
  "itens": [
   {
-   "secao": "prontos",
+   "secao": "postadas",
    "serie": "DOIS ANOS DE CHUVA",
    "parte": "P1",
    "titulo": "O Dilúvio",
    "cor": "#40B0E8",
    "img": "img/doisanos-p01-capa.jpg",
-   "estado": "pronto",
+   "estado": "postado",
    "video": "/Volumes/PortableSSD/Animation/ANIMACOES/DOIS-ANOS-DE-CHUVA/final/dois-anos-de-chuva-ep01-v1.mp4",
    "conta": "lucas",
-   "nota": "Aprovada pelo Lucas · publicando pela API no @lucas.inmotions 25/12 (legenda: Dois Anos de Chuva Epi: 01 #fyp #pov #viralreels)"
+   "nota": "No Instagram 25/12 19:08 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhY0EBTh7JP/)",
+   "postado": "2026-12-25",
+   "eps": [
+    {
+     "parte": "P1",
+     "titulo": "O Dilúvio",
+     "insta": true,
+     "dudes": true,
+     "video": "/Volumes/PortableSSD/Animation/ANIMACOES/DOIS-ANOS-DE-CHUVA/final/dois-anos-de-chuva-ep01-v1.mp4"
+    }
+   ]
   },
   {
    "secao": "postadas",
@@ -2438,7 +2448,7 @@
    "lucas"
   ]
  },
- "atualizado_por": "Lucas (Claude)",
+ "atualizado_por": "Agendador do Mac",
  "calendario": [
   {
    "quando": "2026-12-06T16:33",

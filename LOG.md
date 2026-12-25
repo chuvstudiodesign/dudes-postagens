@@ -2,6 +2,14 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-25 19:08 · Agendador do Mac
+DOIS ANOS DE CHUVA P1 postado no @lucas.inmotions (agendador)
+
+- DOIS ANOS DE CHUVA P1 [lucas]: prontos → postadas
+- DOIS ANOS DE CHUVA P1 [lucas]: postado '' → '2026-12-25'
+- DOIS ANOS DE CHUVA P1 [lucas]: nota 'Aprovada pelo Lucas · publicando pela API no @lucas.inmotions 25/12 (legenda: Dois Anos de Chuva Epi: 01 #fyp #pov #viralreels)' → 'No Instagram 25/12 19:08 no @lucas.inmotions pelo agendador do Mac (https://www.instagram.com/reel/DhY0EBTh7JP/)'
+- DOIS ANOS DE CHUVA P1 [lucas]: episódio P1 entrou na lista
+
 ## 2026-12-25 19:06 · Lucas (Claude)
 DOIS ANOS DE CHUVA P1 indo para o @lucas.inmotions agora
 
