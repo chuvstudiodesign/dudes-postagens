@@ -2,6 +2,11 @@
 
 O mais novo fica em cima. Cada entrada é escrita pelo `registrar.py`.
 
+## 2026-12-25 19:22 · Lucas (Claude)
+FUNDO FALSO P1 aprovado (vídeo e capa), sem data
+
+- novo: FUNDO FALSO P1 em prontos
+
 ## 2026-12-25 19:08 · Agendador do Mac
 Calendário atualizado (Instagram + agendas do publicador)
 
